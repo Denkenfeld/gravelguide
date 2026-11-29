@@ -1,0 +1,2020 @@
+<!doctype html>
+<html lang="de">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="Wortinsel">
+<title>Wortinsel</title>
+<link rel="apple-touch-icon" href="data:image/png;base64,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">
+<link rel="icon" href="data:image/png;base64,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">
+<style>
+:root{padding:env(safe-area-inset-top,0px) 0 0;height:100%;box-sizing:border-box}
+[hidden]{display:none!important}
+/* Wortinsel: Meer als Grund, Inseln als Flächen, ein Blau für Handeln, Sonnengelb für Belohnung.
+   Layout: Leiste unten (Handy, iPad hoch), links (iPad quer, Desktop). Alles Weitere als Overlay, eine Ebene tief. */
+:root{
+  --bg:#e8f5fb; --card:#ffffff; --card2:#f3f9fd; --ink:#13304d; --soft:#54708c; --line:#d3e4f0;
+  --pri:#1565e0; --pri-d:#0c479f; --pri-soft:#e1edff; --on-pri:#ffffff;
+  --sun:#ffc633; --sun-d:#d29500; --sun-soft:#fff2c9; --on-sun:#3b2a00;
+  --good:#157f46; --good-soft:#d9f5e5; --bad:#c23b27; --bad-soft:#ffe3de;
+  --sea:#bfe6f7; --sea2:#9ed6ef; --land:#8fd06f; --land2:#6fb853; --sand:#f6df9f; --fog:rgba(222,232,240,.82);
+  --shadow:0 6px 20px rgba(19,48,77,.10);
+  --font:ui-rounded,"SF Pro Rounded","Nunito","Varela Round",system-ui,-apple-system,"Segoe UI",sans-serif;
+}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){
+  --bg:#0c1a2b; --card:#152941; --card2:#1b3350; --ink:#eaf4ff; --soft:#9db8d3; --line:#2a466a;
+  --pri:#5c9dff; --pri-d:#2f6fd0; --pri-soft:#1c3a66; --on-pri:#06142a;
+  --sun:#ffd052; --sun-d:#bf8b00; --sun-soft:#4a3b0f; --on-sun:#2b1e00;
+  --good:#5fdc97; --good-soft:#103d2a; --bad:#ff8d7a; --bad-soft:#4a1f19;
+  --sea:#10304d; --sea2:#163f62; --land:#2f6b3d; --land2:#245431; --sand:#6d5d34; --fog:rgba(30,46,66,.84);
+  --shadow:0 6px 20px rgba(0,0,0,.35); color-scheme:dark}}
+:root[data-theme="dark"]{
+  --bg:#0c1a2b; --card:#152941; --card2:#1b3350; --ink:#eaf4ff; --soft:#9db8d3; --line:#2a466a;
+  --pri:#5c9dff; --pri-d:#2f6fd0; --pri-soft:#1c3a66; --on-pri:#06142a;
+  --sun:#ffd052; --sun-d:#bf8b00; --sun-soft:#4a3b0f; --on-sun:#2b1e00;
+  --good:#5fdc97; --good-soft:#103d2a; --bad:#ff8d7a; --bad-soft:#4a1f19;
+  --sea:#10304d; --sea2:#163f62; --land:#2f6b3d; --land2:#245431; --sand:#6d5d34; --fog:rgba(30,46,66,.84);
+  --shadow:0 6px 20px rgba(0,0,0,.35); color-scheme:dark}
+
+*{box-sizing:border-box;-webkit-tap-highlight-color:transparent}
+html,body{height:100%;margin:0}
+body{background:var(--bg);color:var(--ink);font-family:var(--font);font-size:1.0625rem;line-height:1.4;overflow:hidden;-webkit-user-select:none;user-select:none;touch-action:manipulation}
+input,textarea{-webkit-user-select:text;user-select:text;font-family:inherit}
+button{font:inherit;color:inherit;cursor:pointer;border:0;background:none;padding:0}
+button:disabled{cursor:default}
+:focus-visible{outline:3px solid var(--pri);outline-offset:2px}
+h1,h2,h3,p{margin:0}
+h1,h2,h3{text-wrap:balance;line-height:1.15;font-weight:800}
+h2{font-size:1.5rem} h3{font-size:1.15rem}
+.soft{color:var(--soft)} .small{font-size:.86rem} .center{text-align:center}
+.row{display:flex;gap:10px;align-items:center;flex-wrap:wrap}
+.col{display:flex;flex-direction:column;gap:12px;min-width:0}
+.grow{flex:1;min-width:0}
+
+#app{height:100%;display:grid;grid-template-rows:auto 1fr auto;grid-template-columns:minmax(0,1fr);grid-template-areas:"top" "view" "nav"}
+#top{grid-area:top;display:flex;align-items:center;gap:8px;padding-block:8px;padding-left:max(16px,env(safe-area-inset-left,0px));padding-right:max(16px,env(safe-area-inset-right,0px))}
+#view{grid-area:view;overflow-y:auto;overflow-x:hidden;-webkit-overflow-scrolling:touch;padding-left:max(16px,env(safe-area-inset-left,0px));padding-right:max(16px,env(safe-area-inset-right,0px));padding-block:4px 32px}
+.wrap{max-width:1100px;margin:0 auto;display:flex;flex-direction:column;gap:18px}
+#nav{grid-area:nav;display:flex;justify-content:space-around;background:var(--card);border-top:1px solid var(--line);padding:6px max(8px,env(safe-area-inset-right,0px)) 6px max(8px,env(safe-area-inset-left,0px))}
+#nav button{flex:1;max-width:150px;display:flex;flex-direction:column;align-items:center;gap:2px;padding:6px;border-radius:16px;font-weight:700;font-size:.82rem;color:var(--soft)}
+#nav button span{font-size:1.7rem;line-height:1.1}
+#nav button[aria-current="page"]{background:var(--pri-soft);color:var(--ink)}
+@media (min-width:960px){
+  #app{grid-template-columns:110px minmax(0,1fr);grid-template-rows:auto 1fr;grid-template-areas:"nav top" "nav view"}
+  #nav{flex-direction:column;justify-content:center;gap:10px;border-top:0;border-right:1px solid var(--line)}
+  #nav button{flex:0;padding:12px 4px}
+}
+.me{display:flex;align-items:center;gap:8px;margin-right:auto;min-width:0;text-align:left}
+.me b{display:block;line-height:1.1;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.me small{color:var(--soft);display:block;white-space:nowrap}
+.pill{display:inline-flex;align-items:center;gap:5px;background:var(--card);border:1px solid var(--line);border-radius:99px;padding:6px 12px;font-weight:800;font-variant-numeric:tabular-nums;white-space:nowrap;min-height:40px}
+.pill.sos{background:var(--bad-soft);border-color:transparent;color:var(--bad)}
+@media (max-width:520px){.pill{padding:5px 8px;font-size:.9rem}.me .txt{display:none}}
+
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;min-height:52px;padding:10px 22px;border-radius:18px;font-weight:800;background:var(--pri);color:var(--on-pri);box-shadow:0 4px 0 var(--pri-d);transition:transform .08s,box-shadow .08s;text-align:center}
+.btn:active:not(:disabled){transform:translateY(3px);box-shadow:0 1px 0 var(--pri-d)}
+.btn.sun{background:var(--sun);color:var(--on-sun);box-shadow:0 4px 0 var(--sun-d)}
+.btn.ghost{background:var(--card);color:var(--ink);box-shadow:0 4px 0 var(--line);border:2px solid var(--line)}
+.btn:disabled{opacity:.45}
+.btn.big{font-size:1.2rem;min-height:62px}
+.btn.wide{width:100%}
+.btn.mini{min-height:40px;padding:6px 14px;font-size:.92rem;border-radius:14px}
+.spk{width:54px;height:54px;border-radius:50%;background:var(--pri-soft);font-size:1.5rem;display:inline-flex;align-items:center;justify-content:center;flex:none}
+.spk.xl{width:104px;height:104px;font-size:2.8rem;background:var(--pri);box-shadow:0 5px 0 var(--pri-d)}
+.spk.s{width:40px;height:40px;font-size:1.1rem}
+.spk.playing{animation:pulse .5s ease infinite alternate}
+@keyframes pulse{to{transform:scale(1.1)}}
+
+.card.row>.grow{flex:1 1 190px}
+.card{background:var(--card);border-radius:24px;padding:18px;box-shadow:var(--shadow);min-width:0}
+.bar{height:14px;background:var(--line);border-radius:99px;overflow:hidden}
+.bar i{display:block;height:100%;background:var(--good);border-radius:99px;transition:width .5s}
+.bar.sun i{background:var(--sun)}
+
+/* Bilder */
+.pic{display:inline-flex;align-items:center;justify-content:center;line-height:1;font-size:var(--s,56px);width:1.5em;height:1.3em;white-space:nowrap}
+.pic.duo{font-size:calc(var(--s,56px)*.7);width:calc(1.5em/.7);height:calc(1.3em/.7)}
+.pic svg{width:1.2em;height:1.2em;display:block}
+.sil{filter:brightness(0) opacity(.28)}
+.misty{filter:grayscale(1) blur(2px);opacity:.55;--s:44px}
+
+/* Start */
+.home{display:grid;gap:18px;grid-template-columns:minmax(0,1fr)}
+@media (min-width:960px){.home{grid-template-columns:minmax(0,1.05fr) minmax(0,1fr);align-items:start}}
+.hero{background:linear-gradient(180deg,var(--sea),var(--card) 78%);border-radius:30px;padding:20px;box-shadow:var(--shadow);display:flex;flex-direction:column;gap:14px;align-items:center;text-align:center}
+.bubble{background:var(--card);border-radius:20px;padding:10px 16px;font-weight:700;position:relative;box-shadow:var(--shadow)}
+.bubble::after{content:"";position:absolute;left:50%;bottom:-7px;width:14px;height:14px;background:var(--card);transform:translateX(-50%) rotate(45deg)}
+.mystery{position:relative;width:150px;height:150px;border-radius:36px;background:var(--card);display:flex;align-items:center;justify-content:center;border:3px dashed var(--sun-d);animation:wob 3.2s ease-in-out infinite}
+.mystery::after{content:"?";position:absolute;font-size:4.4rem;font-weight:900;color:var(--sun);text-shadow:0 3px 0 var(--sun-d)}
+@keyframes wob{0%,100%{transform:rotate(-2deg)}50%{transform:rotate(2deg) translateY(-5px)}}
+.gap{display:inline-block;min-width:3.4em;border-bottom:4px solid var(--sun);margin:0 .15em;color:transparent;vertical-align:baseline}
+.lead{font-size:1.45rem;font-weight:800;line-height:1.3}
+.stats{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:10px}
+.stat{background:var(--card);border-radius:20px;padding:12px 8px;text-align:center;box-shadow:var(--shadow);min-width:0}
+.stat b{display:block;font-size:1.6rem;font-variant-numeric:tabular-nums;line-height:1.15}
+.stat small{color:var(--soft);font-weight:700;display:block;font-size:.76rem}
+.journey{display:grid;grid-template-columns:repeat(auto-fill,minmax(140px,1fr));gap:12px}
+.isle{background:var(--card);border-radius:22px;padding:12px;text-align:center;box-shadow:var(--shadow);display:flex;flex-direction:column;align-items:center;gap:6px;position:relative;min-width:0;border:3px solid transparent}
+.isle .ico{font-size:2.5rem;line-height:1.2}
+.isle b{font-size:.94rem;line-height:1.2}
+.isle .bar{width:100%;height:9px}
+.isle.cur{border-color:var(--pri)}
+.isle.locked .ico{filter:grayscale(1) opacity(.45)}
+.isle .badge{position:absolute;top:6px;right:8px;font-size:1.05rem}
+
+/* Insel */
+.seaview{display:grid;gap:18px;grid-template-columns:minmax(0,1fr)}
+@media (min-width:760px){.seaview{grid-template-columns:repeat(2,minmax(0,1fr))}}
+.zone{border-radius:34px;overflow:hidden;box-shadow:var(--shadow);background:var(--sea);display:flex;flex-direction:column}
+.zone header{display:flex;align-items:center;gap:10px;padding:12px 16px}
+.zone header .ico{font-size:1.8rem}
+.deco{margin-left:auto;font-size:1.6rem;white-space:nowrap}
+.land{background:linear-gradient(180deg,var(--land),var(--land2));margin:0 10px 12px;border-radius:44% 44% 28px 28px/40px 40px 28px 28px;border-bottom:10px solid var(--sand);padding:26px 8px 14px;display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:6px;flex:1;align-content:start}
+.zone.sleep .land{filter:grayscale(.9) opacity(.65)}
+.obj{aspect-ratio:1;display:flex;align-items:center;justify-content:center;border-radius:50%;position:relative;min-width:0;transition:transform .15s}
+.obj .pic{--s:clamp(24px,6vw,38px)}
+.obj:nth-child(2n){transform:translateY(7px)} .obj:nth-child(3n){transform:translateY(-5px)}
+.obj:active{transform:scale(1.25)}
+.obj.q{color:rgba(255,255,255,.75);font-weight:900;font-size:1.2rem;border:2px dashed rgba(255,255,255,.45);transform:scale(.68)}
+.obj.fogged .pic{filter:grayscale(1) blur(1.2px);opacity:.6}
+.obj.fogged::after{content:"☁️";position:absolute;right:-2px;top:-4px;font-size:1.1rem;animation:drift 2.4s ease-in-out infinite alternate}
+@keyframes drift{to{transform:translateX(-6px)}}
+.obj.pop{animation:popin .6s cubic-bezier(.2,1.7,.4,1) both}
+@keyframes popin{from{transform:scale(0) rotate(-30deg)}to{transform:scale(1)}}
+.jump{animation:jump .5s ease}
+@keyframes jump{40%{transform:translateY(-18px) scale(1.15)}}
+
+.tiles{display:grid;gap:14px;grid-template-columns:repeat(auto-fill,minmax(230px,1fr))}
+.gtile{background:var(--card);border-radius:26px;padding:18px;box-shadow:var(--shadow);text-align:left;display:flex;gap:14px;align-items:center;min-width:0}
+.gtile .ico{font-size:3rem;line-height:1.1;flex:none}
+.gtile b{display:block;font-size:1.15rem}
+.gtile small{color:var(--soft)}
+.gtile:disabled{opacity:.55}
+
+/* Overlay (Lektion, Spiel, Gespräch) */
+#layer{position:fixed;inset:0;background:var(--bg);z-index:20;display:flex;flex-direction:column;padding-top:env(safe-area-inset-top,0px)}
+.lhead{display:flex;align-items:center;gap:12px;padding:10px max(16px,env(safe-area-inset-right,0px)) 6px max(16px,env(safe-area-inset-left,0px));width:100%;max-width:820px;margin:0 auto}
+.x{width:44px;height:44px;border-radius:50%;background:var(--card);font-size:1.3rem;font-weight:800;flex:none;box-shadow:var(--shadow)}
+.lbody{flex:1;overflow-y:auto;overflow-x:hidden;padding:10px max(16px,env(safe-area-inset-right,0px)) 24px max(16px,env(safe-area-inset-left,0px))}
+.stage{max-width:720px;margin:0 auto;min-height:100%;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:18px;text-align:center;animation:slide .28s ease}
+@keyframes slide{from{transform:translateX(24px);opacity:.3}}
+.stage.top{justify-content:flex-start}
+.lfoot{padding:12px max(16px,env(safe-area-inset-right,0px)) calc(14px + env(safe-area-inset-bottom,0px)) max(16px,env(safe-area-inset-left,0px));min-height:0}
+.lfoot:empty{display:none}
+.lfoot .in{max-width:720px;margin:0 auto;display:flex;gap:12px;align-items:center;flex-wrap:wrap;justify-content:center}
+.lfoot.good{background:var(--good-soft)} .lfoot.bad{background:var(--bad-soft)}
+.tag{display:inline-block;background:var(--sun-soft);border-radius:99px;padding:5px 14px;font-weight:800;font-size:.86rem}
+.bigpic{background:var(--card);border-radius:40px;padding:14px 22px;box-shadow:var(--shadow);min-width:170px;display:flex;justify-content:center}
+.bigpic .pic{--s:clamp(72px,17vh,150px)}
+.en{font-size:clamp(2rem,6vw,3rem);font-weight:900;line-height:1.1;overflow-wrap:anywhere}
+.say{display:inline-block;background:var(--card);border-radius:12px;padding:3px 12px;font-weight:700;color:var(--soft)}
+.hook{background:var(--sun-soft);border-radius:20px;padding:12px 16px;max-width:520px;text-align:left;display:flex;gap:10px;align-items:flex-start}
+.ex{background:var(--card);border-radius:20px;padding:12px 16px;max-width:520px;width:100%;display:flex;gap:12px;align-items:center;text-align:left}
+.opts{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px;width:100%;max-width:560px}
+.opts.one{grid-template-columns:minmax(0,1fr)}
+.opt{background:var(--card);border:3px solid var(--line);border-radius:22px;padding:12px;font-weight:800;font-size:1.2rem;min-height:68px;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:4px;box-shadow:0 4px 0 var(--line);min-width:0;overflow-wrap:anywhere}
+.opt small{color:var(--soft);font-weight:700;font-size:.9rem}
+.opt .pic{--s:clamp(40px,min(10vh,15vw),92px)}
+.opt small{max-width:100%;hyphens:auto;-webkit-hyphens:auto}
+.opt:active:not(:disabled){transform:translateY(3px);box-shadow:none}
+.opt.ok{border-color:var(--good);background:var(--good-soft);animation:jump .5s}
+.opt.no{border-color:var(--bad);background:var(--bad-soft);animation:shake .4s}
+@keyframes shake{25%{transform:translateX(-8px)}75%{transform:translateX(8px)}}
+.slots{display:flex;flex-wrap:wrap;gap:6px;justify-content:center;min-height:56px}
+.slot{width:46px;height:56px;border-radius:12px;border-bottom:4px solid var(--soft);font-size:1.8rem;font-weight:900;display:flex;align-items:center;justify-content:center;background:var(--card)}
+.slot.space{border:0;background:none;width:18px}
+.letters,.chips{display:flex;flex-wrap:wrap;gap:8px;justify-content:center;max-width:620px}
+.tile{background:var(--card);border:2px solid var(--line);box-shadow:0 4px 0 var(--line);border-radius:14px;min-width:52px;min-height:52px;padding:6px 14px;font-weight:800;font-size:1.35rem}
+.tile:disabled{opacity:.18;box-shadow:none}
+.answerline{min-height:70px;width:100%;max-width:620px;border-bottom:3px dashed var(--soft);display:flex;flex-wrap:wrap;gap:8px;justify-content:center;align-items:center;padding:8px 0}
+.field{width:100%;max-width:460px;font-size:1.5rem;font-weight:800;text-align:center;padding:14px;border-radius:18px;border:3px solid var(--line);background:var(--card);color:var(--ink)}
+.field:focus{border-color:var(--pri);outline:none}
+.bet{border:2px dashed var(--sun-d);border-radius:99px;padding:8px 16px;font-weight:800}
+.bet[aria-pressed="true"]{background:var(--sun);color:var(--on-sun);border-style:solid}
+.match{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px;width:100%;max-width:520px}
+.match .opt{min-height:72px;flex-direction:row;gap:10px}
+.match .opt .pic{--s:40px}
+.opt.sel{border-color:var(--pri);background:var(--pri-soft)}
+.opt.gone{opacity:.22;pointer-events:none}
+.combo{font-weight:900;white-space:nowrap;font-variant-numeric:tabular-nums}
+.chest{font-size:6rem;line-height:1.2;animation:wob 1.4s ease-in-out infinite}
+.list{display:flex;flex-direction:column;gap:8px;width:100%;max-width:560px;text-align:left}
+.line{display:flex;align-items:center;gap:12px;background:var(--card);border-radius:18px;padding:10px 12px;border:1px solid var(--line)}
+.line .grow b{display:block}
+.line.dim{opacity:.55}
+
+/* Gespräch */
+.chat{width:100%;max-width:640px;display:flex;flex-direction:column;gap:12px;margin:0 auto}
+.msg{display:flex;gap:10px;align-items:flex-end;animation:slide .3s}
+.msg .face{font-size:2.6rem;line-height:1.1;flex:none}
+.msg .txt{background:var(--card);border-radius:22px 22px 22px 6px;padding:12px 16px;box-shadow:var(--shadow);font-weight:700;font-size:1.15rem;min-width:0;overflow-wrap:anywhere;text-align:left}
+.msg .txt small{display:block;color:var(--soft);font-weight:600;font-size:.92rem;margin-top:2px}
+.msg.mine{justify-content:flex-end}
+.msg.mine .txt{background:var(--pri);color:var(--on-pri);border-radius:22px 22px 6px 22px}
+.goal{background:var(--sun-soft);border-radius:16px;padding:10px 14px;font-weight:800;text-align:center}
+
+/* Spiele */
+.sky{position:relative;flex:1;width:100%;overflow:hidden;background:linear-gradient(180deg,var(--sea),var(--sea2));border-radius:30px;min-height:360px}
+.balloon{position:absolute;bottom:-150px;width:106px;height:128px;border-radius:50% 50% 48% 48%;display:flex;align-items:center;justify-content:center;animation:rise linear infinite;box-shadow:inset -10px -12px 0 rgba(0,0,0,.12)}
+.balloon::after{content:"";position:absolute;top:100%;left:50%;width:2px;height:34px;background:var(--soft)}
+.balloon .pic{--s:50px;filter:drop-shadow(0 0 5px #fff)}
+.balloon.popped{animation:burst .35s forwards!important}
+@keyframes rise{from{transform:translateY(0)}to{transform:translateY(calc(-1 * var(--h) - 200px))}}
+@keyframes burst{to{opacity:0;scale:1.7}}
+.memo{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:10px;width:100%;max-width:600px}
+@media (min-width:640px){.memo{grid-template-columns:repeat(4,minmax(0,1fr))}}
+.mc{aspect-ratio:1;border-radius:20px;background:var(--pri);box-shadow:0 5px 0 var(--pri-d);display:flex;align-items:center;justify-content:center;font-weight:900;font-size:1.15rem;color:var(--on-pri);padding:4px;overflow-wrap:anywhere;min-width:0}
+.mc.up{background:var(--card);color:var(--ink);box-shadow:0 5px 0 var(--line);animation:flip .25s}
+.mc.up .pic{--s:48px}
+.mc.done{background:var(--good-soft);box-shadow:none}
+@keyframes flip{from{transform:scaleX(.1)}}
+.reels{display:flex;flex-wrap:wrap;gap:10px;justify-content:center;align-items:center;background:var(--card);border-radius:28px;padding:20px;box-shadow:var(--shadow);width:100%;font-size:1.6rem;font-weight:900}
+.reel{background:var(--sun-soft);border:3px solid var(--sun);border-radius:18px;padding:8px 14px;min-width:150px;display:flex;flex-direction:column;align-items:center}
+.reel.spin{animation:spin .12s linear infinite}
+@keyframes spin{50%{transform:translateY(-7px)}}
+.cinema{position:fixed;inset:0;z-index:25;background:#050b14;color:#eaf4ff;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:20px;padding:24px;text-align:center}
+.cinema .pic{--s:110px}
+
+/* Blatt */
+#sheet{position:fixed;inset:0;z-index:30;background:rgba(5,18,33,.55);display:flex;align-items:flex-end;justify-content:center}
+.panel{background:var(--bg);width:100%;max-width:760px;max-height:92%;border-radius:30px 30px 0 0;display:flex;flex-direction:column;animation:up .25s ease}
+@media (min-width:700px){#sheet{align-items:center;padding:20px}.panel{border-radius:30px}}
+@keyframes up{from{transform:translateY(40px);opacity:.4}}
+.panel>header{display:flex;gap:12px;align-items:center;padding:14px 18px 8px}
+.panel>.body{overflow-y:auto;overflow-x:hidden;padding:8px 18px calc(24px + env(safe-area-inset-bottom,0px));display:flex;flex-direction:column;gap:14px}
+.panel>.body>*{flex:none}
+.words{display:grid;grid-template-columns:repeat(auto-fill,minmax(98px,1fr));gap:8px}
+.w{background:var(--card);border-radius:18px;padding:8px 4px;text-align:center;min-width:0;border:2px solid var(--line)}
+.w .pic{--s:34px}
+.w b{display:block;font-size:.95rem;overflow-wrap:anywhere}
+.w small{display:block;color:var(--soft);font-size:.74rem;overflow-wrap:anywhere}
+.strength{display:flex;gap:3px;justify-content:center;margin-top:4px}
+.strength i{width:8px;height:8px;border-radius:50%;background:var(--line)}
+.strength i.on{background:var(--good)}
+.shop{display:grid;grid-template-columns:repeat(auto-fill,minmax(104px,1fr));gap:10px}
+.item{background:var(--card);border:3px solid var(--line);border-radius:20px;padding:10px 6px;display:flex;flex-direction:column;align-items:center;gap:4px;font-weight:800;font-size:.86rem;min-width:0}
+.item.on{border-color:var(--pri);background:var(--pri-soft)}
+.item .big{font-size:2.2rem;line-height:1.2}
+.item.off{opacity:.45}
+.setting{display:flex;justify-content:space-between;align-items:center;gap:12px;flex-wrap:wrap;background:var(--card);border-radius:18px;padding:12px 14px}
+.seg{display:flex;gap:4px;background:var(--card2);padding:4px;border-radius:14px;flex-wrap:wrap}
+.seg button{padding:8px 14px;border-radius:11px;font-weight:800;min-height:38px}
+.seg button[aria-pressed="true"]{background:var(--pri);color:var(--on-pri)}
+select,textarea{background:var(--card);color:var(--ink);border:2px solid var(--line);border-radius:12px;padding:8px;font-size:1rem;max-width:100%}
+textarea{width:100%;min-height:80px;font-size:.8rem}
+.sosbig{position:fixed;inset:0;z-index:40;background:var(--card);display:flex;flex-direction:column;align-items:center;justify-content:center;gap:28px;padding:30px;text-align:center}
+.sosbig .en{font-size:clamp(2.4rem,9vw,5rem)}
+.cert{background:var(--card);border:8px double var(--sun-d);border-radius:20px;padding:28px 20px;text-align:center;display:flex;flex-direction:column;gap:10px;align-items:center;width:100%;max-width:560px}
+
+#toast{position:fixed;left:50%;top:calc(68px + env(safe-area-inset-top,0px));transform:translateX(-50%);z-index:60;display:flex;flex-direction:column;gap:8px;pointer-events:none;width:max-content;max-width:92%}
+#toast div{background:var(--ink);color:var(--bg);border-radius:16px;padding:10px 18px;font-weight:800;box-shadow:var(--shadow);animation:up .25s;text-align:center}
+#fx{position:fixed;inset:0;pointer-events:none;z-index:50;width:100%;height:100%}
+
+.onb{flex:1;overflow-y:auto;overflow-x:hidden;padding:24px max(20px,env(safe-area-inset-right,0px)) 24px max(20px,env(safe-area-inset-left,0px));background:linear-gradient(180deg,var(--sea),var(--bg) 70%)}
+.mo{display:inline-block;line-height:0}
+.mo .eyes{transform-origin:60px 62px;animation:blink 4.5s infinite}
+@keyframes blink{0%,94%,100%{transform:scaleY(1)}97%{transform:scaleY(.08)}}
+.mo.bounce{animation:bob 2.6s ease-in-out infinite}
+@keyframes bob{50%{transform:translateY(-7px)}}
+/* iPad zuerst: größere Schrift und Flächen */
+@media (min-width:700px) and (min-height:700px){
+  html{font-size:19.5px}
+  .opts,.match{max-width:660px} .opt{min-height:84px;font-size:1.35rem} .opt small{font-size:1rem}
+  .btn{min-height:60px} .btn.mini{min-height:44px} .btn.big{min-height:70px}
+  .tile{min-width:62px;min-height:62px;font-size:1.55rem} .slot{width:56px;height:66px;font-size:2.1rem}
+  .hook,.ex{max-width:600px} .memo{max-width:700px} .lhead{max-width:900px}
+}
+@media (max-width:420px){.slots{gap:4px}.slot{width:29px;height:44px;font-size:1.35rem}.slot.space{width:12px}.tile{min-width:46px;min-height:48px;padding:4px 10px;font-size:1.2rem}}
+@media (max-height:700px){.stage{gap:12px}.spk.xl{width:84px;height:84px;font-size:2.2rem}}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation-duration:.01ms!important;animation-iteration-count:1!important;transition-duration:.01ms!important}.balloon{animation:none!important;bottom:20px}}
+</style>
+</head>
+<body>
+<div id="app"></div>
+<div id="toast" aria-live="polite"></div>
+<canvas id="fx" aria-hidden="true"></canvas>
+<noscript>Diese App braucht JavaScript.</noscript>
+<script>
+/* Wort-Zeile: englisch|deutsch|Bild|Aussprache|Beispiel EN|Beispiel DE|Eselsbrücke */
+const CH = [
+{id:'hallo', zone:'Hallo-Hafen', title:'Hallo!', sky:'sea', icon:'⚓',
+ story:'Mo ist im Hafen gestrandet. Der Nebel hat alle Wörter verschluckt. Fang mit einem Hallo an!',
+ words:`
+hello|hallo|👋|he-LOU|Hello, my friend!|Hallo, mein Freund!|Fast wie „Hallo“. Wink dabei mit der Hand!
+goodbye|auf Wiedersehen|🚪👋|gud-BAI|Goodbye, Mo!|Tschüss, Mo!|„Good bye“: Ein gutes „Bai-bai“ an der Tür.
+yes|ja|✅|jess|Yes, please.|Ja, bitte.|„Yes!“ ruft man, wenn man jubelt. Faust ballen!
+no|nein|❌|nou|No, thank you.|Nein, danke.|Wie „Nö“, nur mit O.
+please|bitte|🙏|pliis|Water, please.|Wasser, bitte.|Bitte, bitte: Mach „Pliiis“ mit großen Augen.
+thank you|danke|💐|THÄNK ju|Thank you, Mo.|Danke, Mo.|„Thank“ und „Dank“ sind Geschwister. „you“ = dir.
+sorry|Entschuldigung, tut mir leid|😔|SSO-ri|I am sorry.|Es tut mir leid.|Wer Sorgen hat, sagt „sorry“.
+excuse me|Entschuldigen Sie (darf ich?)|🙋‍♂️❗|iks-KJUUS mi|Excuse me, please.|Entschuldigen Sie, bitte.|Wie eine „Exkursion“: Du musst kurz vorbei.
+good|gut|👍|gud|Good, thank you.|Gut, danke.|Gut – good. Nur ein O mehr.
+morning|Morgen (früh)|🌅|MOOR-ning|Good morning!|Guten Morgen!|„Moin, Morning!“
+night|Nacht|🌙|nait|Good night!|Gute Nacht!|Nacht – night: Das „ch“ wurde zum stummen „gh“.
+I|ich|🙋|ai|I am Mo.|Ich bin Mo.|Klingt wie „Ei“. Zeig auf dich: Ei, das bin ich!
+you|du, Sie|👉|juu|You are good.|Du bist gut.|„Ju-hu, du!“
+am|bin|🙋🟰|äm|I am fine.|Mir geht es gut.|„I am“ gehört zusammen wie „ich bin“.
+my|mein|🎒|mai|My name is Mo.|Mein Name ist Mo.|„My“ klingt wie „Mai“: Der Mai ist mein Monat!
+name|Name|📛|neim|What is my name?|Wie ist mein Name?|Gleich geschrieben, gesprochen „Nejm“.
+your|dein, Ihr|🎁👉|joor|Your name is good.|Dein Name ist gut.|„your“ = you + r: Was zu dir gehört.
+friend|Freund, Freundin|🤝|frend|You are my friend.|Du bist mein Freund.|Freund – friend: Sie sehen sich ähnlich.
+fine|gut, in Ordnung|😊|fain|I am fine, thank you.|Mir geht es gut, danke.|„Fein!“ – fine.
+okay|okay, in Ordnung|👌|ou-KEI|Okay, goodbye!|Okay, tschüss!|Kennst du schon! Daumen und Finger zum Ring.`,
+ phrases:`
+Hello, my friend!|Hallo, mein Freund!
+Good morning!|Guten Morgen!
+Good night!|Gute Nacht!
+I am fine, thank you.|Mir geht es gut, danke.
+Yes, please.|Ja, bitte.
+No, thank you.|Nein, danke.
+Excuse me, please.|Entschuldigen Sie, bitte.
+I am sorry.|Es tut mir leid.
+My name is Mo.|Ich heiße Mo.
+Goodbye, my friend!|Auf Wiedersehen, mein Freund!`,
+ tip:{title:'I am · you are', text:'„Ich bin“ heißt „I am“. „Du bist“ heißt „you are“. „Er oder sie ist“ nimmt „is“. Damit stellst du dich schon vor.', ex:['I am Mo.','You are my friend.','My name is Mo.']},
+ mission:'Begrüße heute jemanden mit „Hello!“ und sag zum Abschied „Goodbye!“.',
+ npc:{name:'Captain Ben', face:'👨‍✈️', turns:[
+  ['Hello! Good morning!','Hallo! Guten Morgen!','Grüß zurück.','Good morning!','Good night!','No, thank you.'],
+  ['I am Ben. What is your name?','Ich bin Ben. Wie heißt du?','Sag deinen Namen.','My name is {name}.','I am sorry.','Yes, please.'],
+  ['How are you today?','Wie geht es dir heute?','Dir geht es gut. Bedank dich.','I am fine, thank you.','My friend is good night.','Excuse me, no.'],
+  ['Water for you?','Wasser für dich?','Ja, bitte.','Yes, please.','Goodbye, please.','I am sorry.'],
+  ['Goodbye, my friend!','Auf Wiedersehen, mein Freund!','Verabschiede dich.','Goodbye!','Good morning!','Yes, I am.']]}},
+
+{id:'hilfe', zone:'Hilfe-Leuchtturm', title:'Ich verstehe nicht', sky:'dusk', icon:'🗼',
+ story:'Im Leuchtturm liegen die Zauberwörter, mit denen du dir immer selbst helfen kannst.',
+ words:`
+help|helfen, Hilfe|🛟|help|Help me, please!|Hilf mir, bitte!|Hilfe – help: „Help!“ kurz und laut.
+can|können|💪|kän|Can you help me?|Kannst du mir helfen?|Wer „kann“, sagt „can“.
+me|mir, mich|🙋👈|mii|Help me!|Hilf mir!|„Mi-r“ ohne r: me.
+understand|verstehen|💡|an-der-STÄND|I understand you.|Ich verstehe dich.|„Under-stand“: Du stehst unter dem Licht und kapierst es.
+don't|nicht (tue nicht)|🚫|dount|I don't understand.|Ich verstehe nicht.|„don't“ ist das Stoppschild vor jedem Tun-Wort.
+speak|sprechen|🗣️|spiik|I can speak.|Ich kann sprechen.|Der „Speak-er“ im Radio spricht.
+English|Englisch|🇬🇧|ING-lisch|You speak English.|Du sprichst Englisch.|Englisch ohne das zweite c.
+German|Deutsch|🇩🇪|DSCHÖR-mən|I speak German.|Ich spreche Deutsch.|Die „Germanen“ sprechen German.
+a little|ein bisschen|🤏|ə LI-tl|I speak a little English.|Ich spreche ein bisschen Englisch.|„Little“ wie in „Stuart Little“: klitzeklein.
+again|noch einmal|🔁|ə-GEN|Again, please.|Noch einmal, bitte.|„A gain“: noch ein Gewinn, noch einmal!
+slowly|langsam|🐢|SLOU-li|Slowly, please.|Langsam, bitte.|Die Schildkröte läuft „slooow“.
+say|sagen|💬|ssei|Say it again, please.|Sag es bitte noch einmal.|Sagen – say: gleicher Anfang.
+what|was|❓|uot|What is that?|Was ist das?|Was – what: W bleibt W.
+how|wie|🤷|hau|How are you?|Wie geht es dir?|„How“ reimt sich auf „Wow“: Wow, wie geht das?
+mean|bedeuten|📖❓|miin|What does that mean?|Was bedeutet das?|Was „meinst“ du? mean.
+word|Wort|🔤|uörd|What is the word?|Wie ist das Wort?|Wort – word: t wird d.
+know|wissen, kennen|🧠|nou|I don't know.|Ich weiß nicht.|Das K ist stumm. Klingt wie „no“.
+show|zeigen|👀|schou|Show me, please.|Zeig es mir, bitte.|Eine „Show“ zeigt dir etwas.
+write|schreiben|✏️|rait|Write it, please.|Schreib es, bitte.|Das W schweigt, du schreibst „right“ so: write.
+learn|lernen|🎓|lörn|I learn English.|Ich lerne Englisch.|Lernen – learn: fast gleich.`,
+ phrases:`
+Can you help me?|Kannst du mir helfen?
+I don't understand.|Ich verstehe nicht.
+I speak a little English.|Ich spreche ein bisschen Englisch.
+Can you say that again?|Kannst du das noch einmal sagen?
+Slowly, please.|Langsam, bitte.
+What does that mean?|Was bedeutet das?
+How do you say that in English?|Wie sagt man das auf Englisch?
+Can you show me, please?|Kannst du es mir zeigen, bitte?
+Can you write it, please?|Kannst du es bitte aufschreiben?
+I don't know.|Ich weiß nicht.`,
+ tip:{title:'Das Zauberwort „Can“', text:'„Can I …?“ heißt „Darf ich …?“. „Can you …?“ heißt „Kannst du …?“. Danach kommt einfach das Tun-Wort. Für „nicht“ setzt du „don\'t“ davor.', ex:['Can you help me?','Can I learn?','I don\'t understand.']},
+ mission:'Lass dir etwas erklären und sag dabei „Slowly, please!“. Zu Hause zählt auch!',
+ npc:{name:'Lia vom Leuchtturm', face:'👩‍🚒', turns:[
+  ['Welcometothelighthouseitisverywindytoday!','(Sie spricht viel zu schnell!)','Bitte sie, langsam zu sprechen.','Slowly, please.','Yes, thank you.','Good night!'],
+  ['Oh, sorry. Do you speak English?','Oh, Entschuldigung. Sprichst du Englisch?','Sag: ein bisschen.','Yes, a little.','No, goodbye.','My name is English.'],
+  ['This is a lantern.','Das ist eine Laterne.','Du verstehst das nicht. Sag es.','I don\'t understand.','I am fine.','Good morning!'],
+  ['Lantern. It gives light.','Laterne. Sie gibt Licht.','Frag, was das bedeutet.','What does that mean?','How are you?','Can you speak?'],
+  ['It means a lamp! Look.','Es bedeutet Lampe! Schau.','Bitte sie, das Wort aufzuschreiben.','Can you write it, please?','I don\'t know you.','Show me your night.'],
+  ['Here you are. Happy now?','Bitte sehr. Zufrieden?','Bedank dich für die Hilfe.','Yes, thank you for your help.','No, I am sorry.','Excuse me, what?']]}},
+
+{id:'menschen', zone:'Familien-Dorf', title:'Du und ich', sky:'day', icon:'🏘️',
+ story:'Die Dorfbewohner sind unsichtbar! Sprich ihre Wörter, damit sie zurückkommen.',
+ words:`
+he|er|👨👈|hii|He is my friend.|Er ist mein Freund.|„Hi, er!“ – he.
+she|sie (eine Frau)|👩👈|schii|She is good.|Sie ist gut.|„Schi“: Sie fährt Ski.
+we|wir|👨‍👩‍👧|uii|We speak German.|Wir sprechen Deutsch.|We – wir: Das r fehlt nur.
+they|sie (mehrere)|👥|THEI|They are my family.|Sie sind meine Familie.|„They“ = die da, alle zwei und mehr.
+man|Mann|👨|män|He is a man.|Er ist ein Mann.|Mann mit einem n.
+woman|Frau|👩|UU-mən|She is a woman.|Sie ist eine Frau.|„Wo ist der Mann?“ – „wo-man“ ist die Frau.
+boy|Junge|👦|beu|The boy is my friend.|Der Junge ist mein Freund.|„Boygroup“ = Jungs-Band.
+girl|Mädchen|👧|görl|The girl is fine.|Dem Mädchen geht es gut.|Das „Girl“ trägt eine Girlande.
+child|Kind|🧒|tschaild|The child can speak.|Das Kind kann sprechen.|Ein „child“ „chillt“ gern.
+family|Familie|👪|FÄ-mi-li|This is my family.|Das ist meine Familie.|Familie – family.
+mother|Mutter|👩‍👦|MA-ther|She is my mother.|Sie ist meine Mutter.|Mutter – mother.
+father|Vater|👨‍👦|FAA-ther|He is my father.|Er ist mein Vater.|Vater – father: Klingt wie „Faaater“.
+brother|Bruder|👦👦|BRA-ther|My brother is good.|Meinem Bruder geht es gut.|Bruder – brother.
+sister|Schwester|👧👧|SSIS-ter|She is my sister.|Sie ist meine Schwester.|„Sis“ – Schwester.
+where|wo, woher|📍❓|uär|Where are you?|Wo bist du?|„Where“ klingt wie „wär“: Wo wär ich gern?
+from|von, aus|📤|from|I am from Germany.|Ich komme aus Deutschland.|From – „von“: F wie vom.
+live|wohnen, leben|🏡|liw|I live here.|Ich wohne hier.|Leben – live.
+Germany|Deutschland|🗺️🇩🇪|DSCHÖR-mə-ni|We live in Germany.|Wir wohnen in Deutschland.|Land der Germanen.
+year|Jahr|📆|jier|A good year!|Ein gutes Jahr!|Jahr – year: J klingt wie Y.
+old|alt|👴|ould|How old are you?|Wie alt bist du?|Old – „Oldtimer“ ist ein altes Auto.`,
+ phrases:`
+Where are you from?|Woher kommst du?
+I am from Germany.|Ich komme aus Deutschland.
+I live in Germany.|Ich wohne in Deutschland.
+This is my family.|Das ist meine Familie.
+She is my mother.|Sie ist meine Mutter.
+He is my father.|Er ist mein Vater.
+This is my brother.|Das ist mein Bruder.
+We are from Germany.|Wir kommen aus Deutschland.
+Where do you live?|Wo wohnst du?
+She is my sister.|Sie ist meine Schwester.`,
+ tip:{title:'am · is · are', text:'I am. He is. She is. We are. They are. You are. Mehr Formen von „sein“ brauchst du für den Anfang nicht.', ex:['He is my brother.','We are a family.','Where are you from?']},
+ mission:'Zeig auf drei Familienmitglieder oder Fotos und sag: „This is my …“.',
+ npc:{name:'Oma Rose', face:'👵', turns:[
+  ['Hello, dear! Where are you from?','Hallo, mein Lieber! Woher kommst du?','Sag, dass du aus Deutschland kommst.','I am from Germany.','I live from sister.','He is my mother.'],
+  ['Germany! Do you live there with your family?','Deutschland! Wohnst du dort mit deiner Familie?','Ja, wir wohnen in Deutschland.','Yes, we live in Germany.','No, she is a boy.','Where is old?'],
+  ['Look at my photo. Who is the woman?','Schau mein Foto an. Wer ist die Frau?','Du weißt es nicht.','I don\'t know.','I am from a woman.','Thank you, man.'],
+  ['She is my sister. And your sister?','Sie ist meine Schwester. Und deine Schwester?','Sag: Meiner Schwester geht es gut.','My sister is fine, thank you.','He is my father.','We are old Germany.'],
+  ['You are a good child! Goodbye!','Du bist ein gutes Kind! Tschüss!','Verabschiede dich.','Goodbye!','Good morning!','Where are you?']]}},
+
+{id:'zahlen', zone:'Zahlen-Brücke', title:'Zahlen', sky:'day', icon:'🌉',
+ story:'Die Brücke hat keine Bretter mehr. Jede Zahl bringt eines zurück.',
+ words:`
+zero|null|#n:0|SIE-rou|My number is zero, one.|Meine Nummer ist null, eins.|Auf dem Ziffernblatt: „Zero“ ist der leere Ring.
+one|eins|#n:1|uan|One, please.|Eins, bitte.|„Wann?“ – Um eins!
+two|zwei|#n:2|tuu|Two, please.|Zwei, bitte.|Zwei – two: tuuut, tuuut, zweimal.
+three|drei|#n:3|THRII|I am three.|Ich bin drei.|Drei – three: d wird th.
+four|vier|#n:4|foor|We are four.|Wir sind vier.|„Vor“ der Fünf kommt four.
+five|fünf|#n:5|faiw|Give me five!|Schlag ein!|„Gimme five!“ mit fünf Fingern.
+six|sechs|#n:6|ssiks|My brother is six.|Mein Bruder ist sechs.|Sechs – six.
+seven|sieben|#n:7|SSE-wən|She is seven years old.|Sie ist sieben Jahre alt.|Sieben – seven.
+eight|acht|#n:8|eit|He is eight.|Er ist acht.|Acht – eight: „ei“ und t.
+nine|neun|#n:9|nain|Nine, please.|Neun, bitte.|Klingt wie „Nein“: Nine mal nein!
+ten|zehn|#n:10|ten|I am ten years old.|Ich bin zehn Jahre alt.|Zehn Zehen: ten.
+eleven|elf|#n:11|i-LE-wən|The boy is eleven.|Der Junge ist elf.|Ein „Elefant“ mit elf Rüsseln.
+twelve|zwölf|#n:12|tuelw|I am twelve.|Ich bin zwölf.|Zwölf – twelve: Beide mit w.
+twenty|zwanzig|#n:20|TUEN-ti|My sister is twenty.|Meine Schwester ist zwanzig.|„two“ + „ty“: zwei Zehner.
+thirty|dreißig|#n:30|THÖR-ti|He is thirty.|Er ist dreißig.|„three“ + „ty“.
+fifty|fünfzig|#n:50|FIF-ti|My father is fifty.|Mein Vater ist fünfzig.|„five“ wird „fif“ + ty. 50/50 = fifty-fifty.
+hundred|hundert|#n:100|HAN-drəd|One hundred, please.|Einhundert, bitte.|Hundert – hundred.
+number|Zahl, Nummer|🔢|NAM-ber|What is your number?|Wie ist deine Nummer?|Nummer – number.
+much|viel|🏔️|matsch|How much is that?|Wie viel kostet das?|Viel „Matsch“: much.
+many|viele (zählbar)|🐝🐝🐝|ME-ni|How many are you?|Wie viele seid ihr?|„Manni“ hat viele Freunde.`,
+ phrases:`
+How old are you?|Wie alt bist du?
+I am ten years old.|Ich bin zehn Jahre alt.
+How much is that?|Wie viel kostet das?
+How many are you?|Wie viele seid ihr?
+We are four.|Wir sind zu viert.
+What is your number?|Wie ist deine Nummer?
+One, two, three!|Eins, zwei, drei!
+My sister is twelve.|Meine Schwester ist zwölf.
+Five or fifty?|Fünf oder fünfzig?
+One hundred, please.|Hundert, bitte.`,
+ tip:{title:'-teen oder -ty?', text:'13 bis 19 enden auf „-teen“ (thirTEEN, lang hinten). Zehner enden auf „-ty“ (THIRty, betont vorne). Zusammengesetzt sagst du erst den Zehner: 25 = twenty-five.', ex:['thirteen','thirty','twenty-five']},
+ mission:'Zähle heute Treppenstufen laut auf Englisch.',
+ npc:{name:'Mr. Bridge', face:'🧔', turns:[
+  ['Stop at my bridge! How many are you?','Halt an meiner Brücke! Wie viele seid ihr?','Sag: Wir sind zwei.','We are two.','I am nine bridge.','How old is stop?'],
+  ['And how old are you?','Und wie alt bist du?','Sag: Ich bin zehn Jahre alt.','I am ten years old.','I have ten much.','My number is old.'],
+  ['What is three and four?','Was ist drei plus vier?','Rechne!','Seven.','Twelve.','Nine.'],
+  ['Good! What is your number?','Gut! Wie ist deine Nummer?','Sag: eins, zwei, drei.','My number is one, two, three.','My name is hundred.','Many, please.'],
+  ['The bridge costs one hundred!','Die Brücke kostet hundert!','Frag nach: Wie viel?','How much?','How old?','How many sisters?'],
+  ['I am joking! Go, my friend.','Nur Spaß! Geh, mein Freund.','Bedank dich.','Thank you!','No, one.','I am zero.']]}},
+
+{id:'essen', zone:'Futter-Markt', title:'Essen & Trinken', sky:'sunny', icon:'🧺',
+ story:'Mo hat Riesenhunger. Ohne die richtigen Wörter bleiben die Marktstände leer.',
+ words:`
+food|Essen|🍱|fuud|The food is good.|Das Essen ist gut.|„Fastfood“ = schnelles Essen.
+eat|essen|😋|iit|I eat a little.|Ich esse ein bisschen.|Essen – eat. Beim Beißen: „Iiit!“
+drink|trinken|🥤|drink|I drink water.|Ich trinke Wasser.|Ein „Drink“ ist etwas zum Trinken.
+hungry|hungrig|🤤|HANG-gri|I am hungry.|Ich habe Hunger.|Hungrig – hungry.
+thirsty|durstig|🥵|THÖRS-ti|I am thirsty.|Ich habe Durst.|Durstig – thirsty: d wird th.
+water|Wasser|💧|UOO-ter|Water, please.|Wasser, bitte.|Wasser – water: ss wird t.
+milk|Milch|🥛|milk|I drink milk.|Ich trinke Milch.|Milch – milk.
+juice|Saft|🧃|dschuus|Apple juice, please.|Apfelsaft, bitte.|„Dschuus“ rinnt aus dem Obst.
+tea|Tee|🍵|tii|Tea, please.|Tee, bitte.|Tee – tea.
+coffee|Kaffee|☕|KO-fi|A coffee, please.|Einen Kaffee, bitte.|Kaffee – coffee.
+bread|Brot|🍞|bred|I eat bread.|Ich esse Brot.|Brot – bread.
+cheese|Käse|🧀|tschiis|Cheese, please.|Käse, bitte.|Beim Foto sagt man „Cheeeese!“
+egg|Ei|🥚|egg|One egg, please.|Ein Ei, bitte.|Ei – egg: Ei mit Ecke.
+apple|Apfel|🍎|Ä-pl|An apple, please.|Einen Apfel, bitte.|Apfel – apple.
+banana|Banane|🍌|bə-NAA-nə|Two bananas, please.|Zwei Bananen, bitte.|Banane – banana.
+meat|Fleisch|🥩|miit|I don't eat meat.|Ich esse kein Fleisch.|Am Grill „meet“ sich alle zum „meat“.
+chicken|Hähnchen|🍗|TSCHI-kən|Chicken and rice.|Hähnchen mit Reis.|Das „Küken“ heißt auch chicken.
+fish|Fisch|🐟|fisch|I like fish.|Ich mag Fisch.|Fisch – fish.
+rice|Reis|🍚|rais|Rice, please.|Reis, bitte.|Reis – rice: klingt gleich.
+vegetables|Gemüse|🥦🥕|WEDSCH-tə-bls|I eat vegetables.|Ich esse Gemüse.|Vegetarier essen „vegetables“.`,
+ phrases:`
+I am hungry.|Ich habe Hunger.
+I am thirsty.|Ich habe Durst.
+Can I drink water?|Darf ich Wasser trinken?
+I don't eat meat.|Ich esse kein Fleisch.
+An apple, please.|Einen Apfel, bitte.
+Two bananas, please.|Zwei Bananen, bitte.
+The food is good.|Das Essen ist gut.
+Can I eat bread?|Darf ich Brot essen?
+I drink a little milk.|Ich trinke ein bisschen Milch.
+Rice and vegetables, please.|Reis mit Gemüse, bitte.`,
+ tip:{title:'a, an & Mehrzahl-s', text:'„Ein“ heißt „a“. Vor A, E, I, O, U wird daraus „an“. Für die Mehrzahl hängst du meistens ein s an.', ex:['a banana','an apple','two bananas']},
+ mission:'Sag beim nächsten Essen, was auf deinem Teller liegt, auf Englisch.',
+ npc:{name:'Händler Sam', face:'🧑‍🌾', turns:[
+  ['Good morning! Are you hungry?','Guten Morgen! Hast du Hunger?','Ja, du hast Hunger.','Yes, I am hungry.','Yes, I am a banana.','No, good night.'],
+  ['I have apples and fish. What do you eat?','Ich habe Äpfel und Fisch. Was isst du?','Du möchtest einen Apfel.','An apple, please.','A milk, bread you.','I drink an egg.'],
+  ['Do you eat meat?','Isst du Fleisch?','Nein, du isst kein Fleisch.','No, I don\'t eat meat.','Yes, meat is thirsty.','I am meat.'],
+  ['Anything to drink? Juice or tea?','Etwas zu trinken? Saft oder Tee?','Nimm Saft.','Juice, please.','Cheese, please.','Rice and chicken.'],
+  ['Here you are. Enjoy!','Bitte sehr. Guten Appetit!','Bedank dich.','Thank you!','I am sorry.','What is hungry?']]}},
+
+{id:'cafe', zone:'Wolken-Café', title:'Bestellen & Bezahlen', sky:'sunny', icon:'☕',
+ story:'Das Café macht erst auf, wenn jemand höflich bestellen und bezahlen kann.',
+ words:`
+would like|möchte(n)|🤩👉|uud LAIK|I would like a tea.|Ich möchte einen Tee.|Die höfliche Schwester von „want“: „I would like …“
+want|wollen|😤|uont|I want water.|Ich will Wasser.|Wer etwas „will“, sagt „want“.
+have|haben|🤲|häw|I have an apple.|Ich habe einen Apfel.|Haben – have.
+like|mögen|👍😊|laik|I like cheese.|Ich mag Käse.|Der „Like“-Knopf: Das mag ich!
+with|mit|➕|uith|Tea with milk.|Tee mit Milch.|Zunge an die Zähne: „with“ = mit.
+without|ohne|➖|uith-AUT|Coffee without milk.|Kaffee ohne Milch.|„with“ + „out“: Das „Mit“ ist raus.
+and|und|🔗|änd|Bread and cheese.|Brot und Käse.|Und – and.
+more|mehr|⏫|moor|More water, please.|Mehr Wasser, bitte.|Mehr – more: Anfang gleich.
+menu|Speisekarte|📜|ME-njuu|The menu, please.|Die Speisekarte, bitte.|Das „Menü“ steht im „menu“.
+bill|Rechnung|🧾|bill|The bill, please.|Die Rechnung, bitte.|„Bill“ zahlt die Rechnung.
+pay|bezahlen|💸|pei|Can I pay?|Kann ich bezahlen?|„PayPal“ = bezahlen.
+money|Geld|💰|MA-ni|I have money.|Ich habe Geld.|„Moneten“ = money.
+card|Karte (Bankkarte)|💳|kard|Can I pay with card?|Kann ich mit Karte zahlen?|Karte – card.
+cash|Bargeld|💵|käsch|I have no cash.|Ich habe kein Bargeld.|Die „Kasse“ will cash.
+cost|kosten|🏷️|kost|How much does it cost?|Wie viel kostet es?|Kosten – cost.
+expensive|teuer|💎|iks-PEN-ssiw|That is expensive.|Das ist teuer.|Hohe „Spesen“: ex-pensive.
+cheap|billig|🪙|tschiip|The bread is cheap.|Das Brot ist billig.|„Cheap“ piepst wie ein Küken: klein und billig.
+shop|Laden|🏪|schop|Where is the shop?|Wo ist der Laden?|Im Shop gehst du „shoppen“.
+open|offen, öffnen|🔓|OU-pən|The shop is open.|Der Laden ist offen.|Offen – open.
+closed|geschlossen|🔒|klousd|The shop is closed.|Der Laden ist zu.|Wie „Klo“ besetzt: closed.`,
+ phrases:`
+I would like a coffee, please.|Ich möchte einen Kaffee, bitte.
+Tea with milk, please.|Tee mit Milch, bitte.
+Water without ice, please.|Wasser ohne Eis, bitte.
+Can I have the menu?|Kann ich die Speisekarte haben?
+The bill, please.|Die Rechnung, bitte.
+Can I pay with card?|Kann ich mit Karte zahlen?
+How much does it cost?|Wie viel kostet das?
+That is expensive.|Das ist teuer.
+Do you have bread?|Haben Sie Brot?
+Is the shop open?|Ist der Laden offen?
+I like fish and rice.|Ich mag Fisch und Reis.
+I want more water.|Ich will mehr Wasser.`,
+ tip:{title:'Höflich: I would like', text:'„I want“ klingt fordernd. „I would like …, please“ klingt freundlich. Fragen mit „Do you have …?“ bringen dich in jedem Laden weiter.', ex:['I would like a juice, please.','Do you have milk?','Can I pay with card?']},
+ mission:'Bestell beim nächsten Essen mit „I would like …, please“.',
+ npc:{name:'Kellner Tom', face:'🤵', turns:[
+  ['Hello! What would you like?','Hallo! Was möchten Sie?','Bestell höflich einen Tee mit Milch.','I would like a tea with milk, please.','I want closed tea.','The bill is hungry.'],
+  ['Would you like something to eat?','Möchten Sie etwas essen?','Frag nach der Speisekarte.','Can I have the menu, please?','Can I pay the menu card shop?','No, I am money.'],
+  ['Here you are. The fish is very good.','Bitte sehr. Der Fisch ist sehr gut.','Du magst Fisch nicht. Sag es.','I don\'t like fish.','I like fish without you.','The fish is open.'],
+  ['Bread and cheese, then?','Dann Brot und Käse?','Ja, bitte.','Yes, please.','No cash, no.','It is closed.'],
+  ['All finished?','Sind Sie fertig?','Bitte um die Rechnung.','The bill, please.','The menu is cheap.','More bill, no.'],
+  ['That is eight pounds.','Das macht acht Pfund.','Frag, ob du mit Karte zahlen kannst.','Can I pay with card?','Can I have eight cheese?','How old does it cost?']]}},
+
+{id:'weg', zone:'Wege-Bahnhof', title:'Unterwegs', sky:'day', icon:'🚉',
+ story:'Alle Schilder sind leer. Bring sie zurück, damit niemand sich verläuft.',
+ words:`
+go|gehen, fahren|🚶|gou|I want to go.|Ich will gehen.|„Go, go, go!“ – Los!
+stop|anhalten|🛑|stop|Stop here, please.|Halten Sie hier, bitte.|Steht auf jedem Stoppschild.
+left|links|⬅️|left|Go left.|Geh links.|Links – left: Beide mit L.
+right|rechts|➡️|rait|Go right.|Geh rechts.|Rechts – right: Beide mit R.
+straight|geradeaus|⬆️|streit|Go straight.|Geh geradeaus.|Eine „Straight“-Straße ist „stracks“ gerade.
+here|hier|👇|hier|I am here.|Ich bin hier.|Hier – here: klingt fast gleich.
+there|dort|👉🏔️|THÄR|The hotel is there.|Das Hotel ist dort.|„There“ = „der“ Ort da.
+near|nah|🧲|nier|Is it near?|Ist es nah?|Nah – near.
+far|weit|🔭|faar|Is it far?|Ist es weit?|Weit „fahr“en: far.
+street|Straße|🛣️|striit|The street is there.|Die Straße ist dort.|Straße – street.
+car|Auto|🚗|kaar|My car is here.|Mein Auto ist hier.|Der „Karren“ ist das car.
+bus|Bus|🚌|bass|Where is the bus?|Wo ist der Bus?|Wie Bus, gesprochen „Bass“.
+train|Zug|🚆|trein|The train is here.|Der Zug ist da.|Der „Trainer“ fährt Zug.
+taxi|Taxi|🚕|TÄK-ssi|A taxi, please.|Ein Taxi, bitte.|Gleich wie bei uns.
+plane|Flugzeug|✈️|plein|The plane is big.|Das Flugzeug ist groß.|Ein „Plan“ zum Fliegen: plane.
+station|Bahnhof, Haltestelle|🚉|STEI-schən|Where is the station?|Wo ist der Bahnhof?|Station.
+airport|Flughafen|🛫|ÄR-poort|Go to the airport.|Fahren Sie zum Flughafen.|„Air“ (Luft) + „port“ (Hafen).
+ticket|Fahrkarte|🎫|TI-kit|One ticket, please.|Eine Fahrkarte, bitte.|Das Ticket kennst du.
+map|Karte, Stadtplan|🗺️|mäp|Show me on the map.|Zeig es mir auf der Karte.|Die „Mappe“ mit dem Plan.
+hotel|Hotel|🏨|hou-TELL|Where is the hotel?|Wo ist das Hotel?|Hotel, betont hinten.
+toilet|Toilette|🚻|TOI-lət|Where is the toilet?|Wo ist die Toilette?|Toilette ohne „te“ am Ende.`,
+ phrases:`
+Where is the toilet?|Wo ist die Toilette?
+Where is the station?|Wo ist der Bahnhof?
+Go straight and then left.|Geh geradeaus und dann links.
+Is it far?|Ist es weit?
+It is near.|Es ist in der Nähe.
+One ticket, please.|Eine Fahrkarte, bitte.
+I want to go to the airport.|Ich will zum Flughafen.
+Where is the bus?|Wo ist der Bus?
+Stop here, please.|Halten Sie hier, bitte.
+Can you show me on the map?|Können Sie es mir auf der Karte zeigen?
+The hotel is on the right.|Das Hotel ist rechts.`,
+ tip:{title:'Where is …?', text:'Mit „Where is …?“ findest du alles. Beginne mit „Excuse me“, dann hilft dir fast jeder.', ex:['Excuse me, where is the station?','Is it far?','Go straight and then right.']},
+ mission:'Beschreibe jemandem den Weg zur Küche: „Go straight, then left …“',
+ npc:{name:'Busfahrerin Dina', face:'👩‍✈️', turns:[
+  ['Hi there! Where do you want to go?','Hallo! Wo willst du hin?','Du willst zum Bahnhof.','I want to go to the station.','I want a station toilet.','The bus goes me.'],
+  ['Okay. Do you have a ticket?','Okay. Hast du eine Fahrkarte?','Nein. Kauf eine.','No. One ticket, please.','Yes, a left plane.','Stop the map.'],
+  ['Two pounds, please.','Zwei Pfund, bitte.','Frag, ob du mit Karte zahlen kannst.','Can I pay with card?','Can I go with car?','Two tickets are far.'],
+  ['Sure. Sit down!','Klar. Setz dich!','Frag, ob es weit ist.','Is it far?','Is it a taxi?','Where is far?'],
+  ['No, it is near. Here is the station.','Nein, es ist nah. Hier ist der Bahnhof.','Bitte sie anzuhalten.','Stop here, please.','Go straight, no.','Here is my airport.'],
+  ['Anything else?','Noch etwas?','Frag nach der Toilette.','Where is the toilet?','Where do you toilet?','The toilet is a train.']]}},
+
+{id:'zeit', zone:'Uhren-Turm', title:'Zeit', sky:'dusk', icon:'🕰️',
+ story:'Alle Uhren stehen still. Nur deine Wörter lassen sie wieder ticken.',
+ words:`
+time|Zeit, Uhrzeit|⏰|taim|What time is it?|Wie spät ist es?|„Timer“ misst die time.
+now|jetzt|⚡|nau|Come now!|Komm jetzt!|„Nau, aber jetzt!“
+later|später|⏳|LEI-ter|See you later!|Bis später!|„Late“ ist spät, „later“ später.
+today|heute|📅|tə-DEI|Today is good.|Heute ist gut.|„to-day“: an diesem Tag.
+tomorrow|morgen|🌄➡️|tə-MO-rou|See you tomorrow!|Bis morgen!|„to-morrow“: zum Morgen.
+yesterday|gestern|⬅️📅|JES-ter-dei|Yesterday was good.|Gestern war gut.|Gestern – yester: g wird y.
+when|wann|⏰❓|uen|When do we go?|Wann gehen wir?|Wann – when. Achtung: „wen“ heißt hier wann.
+day|Tag|☀️|dei|Have a good day!|Einen schönen Tag!|Tag – day.
+week|Woche|🗓️|uiik|One week, please.|Eine Woche, bitte.|Woche – week: W und k.
+hour|Stunde|🕐|AU-er|One hour.|Eine Stunde.|H ist stumm. „Au!“ – schon eine Stunde.
+minute|Minute|⏱️|MI-nit|Wait a minute.|Warte eine Minute.|Minute.
+wait|warten|✋⏳|ueit|Please wait here.|Bitte warte hier.|Warten – wait.
+evening|Abend|🌆|IIW-ning|Good evening!|Guten Abend!|Wird alles „eben“ und ruhig am evening.
+Monday|Montag|🌙1️⃣|MAN-dei|Today is Monday.|Heute ist Montag.|Mond-Tag: Moon-day.
+Tuesday|Dienstag|2️⃣|TJUUS-dei|See you on Tuesday.|Bis Dienstag.|„Two“-sday: der zweite Tag.
+Wednesday|Mittwoch|3️⃣|WENS-dei|It is Wednesday.|Es ist Mittwoch.|Sprich „Wens-day“. Das d versteckt sich.
+Thursday|Donnerstag|⛈️4️⃣|THÖRS-dei|Come on Thursday.|Komm am Donnerstag.|Thor ist der Donnergott: Thor’s day.
+Friday|Freitag|🎉5️⃣|FRAI-dei|Friday is good!|Freitag ist gut!|Frei-day.
+Saturday|Samstag|🪐6️⃣|SÄ-ter-dei|We go on Saturday.|Wir gehen am Samstag.|Saturn-Tag.
+Sunday|Sonntag|🌞7️⃣|SSAN-dei|Sunday is my day.|Sonntag ist mein Tag.|Sonnen-Tag: Sun-day.`,
+ phrases:`
+What time is it?|Wie spät ist es?
+It is five.|Es ist fünf Uhr.
+See you tomorrow!|Bis morgen!
+See you later!|Bis später!
+Wait a minute, please.|Warte eine Minute, bitte.
+When do we go?|Wann gehen wir?
+Not now, later.|Nicht jetzt, später.
+Today is Monday.|Heute ist Montag.
+Good evening!|Guten Abend!
+When is the train?|Wann kommt der Zug?
+The shop is closed on Sunday.|Der Laden ist sonntags zu.`,
+ tip:{title:'on · at', text:'Vor Wochentagen steht „on“, vor Uhrzeiten „at“. Die Uhrzeit sagst du einfach als Zahl.', ex:['on Monday','at five','What time is it?']},
+ mission:'Frag heute jemanden „What time is it?“ oder sag den Wochentag.',
+ npc:{name:'Uhrmacher Otto', face:'👨‍🔧', turns:[
+  ['Good evening! Can I help you?','Guten Abend! Kann ich helfen?','Frag nach der Uhrzeit.','What time is it, please?','What day is your hour?','When help is minute?'],
+  ['It is six. When do you need your clock?','Es ist sechs. Wann brauchst du deine Uhr?','Morgen.','Tomorrow, please.','Yesterday, please.','Now is a week.'],
+  ['Tomorrow is Sunday. We are closed!','Morgen ist Sonntag. Wir haben zu!','Schlag Montag vor.','On Monday?','On yesterday?','Later is closed day?'],
+  ['Monday is good. Can you wait now?','Montag passt. Kannst du jetzt kurz warten?','Ja, eine Minute.','Yes, I can wait a minute.','No, I am Monday.','Yes, wait the time week.'],
+  ['All done. See you on Monday!','Fertig. Bis Montag!','Sag: Bis dann, bis Montag!','Goodbye, see you on Monday!','Good morning, yesterday!','When are you Friday?']]}},
+
+{id:'haus', zone:'Kuschel-Haus', title:'Zuhause & Schlafen', sky:'dusk', icon:'🏠',
+ story:'Mo braucht ein Bett. Richte das Haus ein, Wort für Wort.',
+ words:`
+home|Zuhause|🏡❤️|houm|I go home.|Ich gehe nach Hause.|Heim – home.
+room|Zimmer|🛋️|ruum|My room is here.|Mein Zimmer ist hier.|Raum – room.
+door|Tür|🚪|door|The door is open.|Die Tür ist offen.|Tür – door: T wird d.
+window|Fenster|🪟|UIN-dou|Open the window.|Öffne das Fenster.|Durchs „Wind“-ow weht der Wind.
+bed|Bett|🛏️|bed|Go to bed.|Geh ins Bett.|Bett – bed.
+table|Tisch|🍽️|TEI-bl|It is on the table.|Es ist auf dem Tisch.|Die „Tafel“ ist der Tisch.
+chair|Stuhl|🪑|tschär|The chair is there.|Der Stuhl ist dort.|Der „Chef“ sitzt auf dem „chair“.
+key|Schlüssel|🔑|kii|Where is my key?|Wo ist mein Schlüssel?|Die „Ki“ste braucht einen key.
+bathroom|Badezimmer|🛁|BAATH-ruum|Where is the bathroom?|Wo ist das Bad?|Bad + Raum.
+shower|Dusche|🚿|SCHAU-er|I want a shower.|Ich will duschen.|Ein Regen-„Schauer“.
+kitchen|Küche|🍳|KI-tschin|The kitchen is there.|Die Küche ist dort.|Küche – kitchen.
+phone|Handy, Telefon|📱|foun|Where is my phone?|Wo ist mein Handy?|Tele-fon: phone.
+charger|Ladegerät|🔌|TSCHAAR-dscher|I need a charger.|Ich brauche ein Ladegerät.|Er „chargt“ den Akku auf.
+Wi-Fi|WLAN|📶|UAI-fai|Do you have Wi-Fi?|Haben Sie WLAN?|„Wai-fai“: Klingt wie ein Jubelruf.
+sleep|schlafen|😴|sliip|I want to sleep.|Ich will schlafen.|Schlaf – sleep.
+need|brauchen|🆘|niid|I need help.|Ich brauche Hilfe.|In „Not“ „need“ man etwas.
+in|in|#p:in|in|in the room|im Zimmer|Genau wie bei uns.
+on|auf, an|#p:on|on|on the table|auf dem Tisch|Der Knopf ist „on“: oben drauf.
+under|unter|#p:under|AN-der|under the bed|unter dem Bett|Unter – under.
+next to|neben|#p:next|NEKST tu|next to the door|neben der Tür|Der „Nächste“ steht daneben.`,
+ phrases:`
+Where is my phone?|Wo ist mein Handy?
+My phone is on the table.|Mein Handy liegt auf dem Tisch.
+The key is under the chair.|Der Schlüssel liegt unter dem Stuhl.
+I need a charger.|Ich brauche ein Ladegerät.
+Do you have Wi-Fi?|Haben Sie WLAN?
+The bathroom is next to the kitchen.|Das Bad ist neben der Küche.
+I want to sleep.|Ich will schlafen.
+Can I open the window?|Darf ich das Fenster öffnen?
+I need my key.|Ich brauche meinen Schlüssel.
+I want to go home.|Ich will nach Hause.
+My bed is in the room.|Mein Bett ist im Zimmer.`,
+ tip:{title:'the = der, die, das', text:'Im Englischen gibt es nur ein einziges „the“. Keine Fälle, kein Raten.', ex:['the door','the bed','the kitchen']},
+ mission:'Versteck deinen Schlüssel oder ein Spielzeug und beschreib: „It is under the …“',
+ npc:{name:'Gastgeberin Mrs. Green', face:'👩‍🦳', turns:[
+  ['Welcome! This is your room.','Willkommen! Das ist dein Zimmer.','Bedank dich und frag nach dem Bad.','Thank you. Where is the bathroom?','No room, I am a door.','Where is my sleep?'],
+  ['The bathroom is next to the kitchen.','Das Bad ist neben der Küche.','Frag nach WLAN.','Do you have Wi-Fi?','Do you sleep Wi-Fi?','Is the kitchen on me?'],
+  ['Yes, we do. Do you need more?','Ja, haben wir. Brauchst du noch etwas?','Du brauchst ein Ladegerät.','Yes, I need a charger.','Yes, I need under.','No, I am a phone.'],
+  ['It is on the table. And your key?','Es liegt auf dem Tisch. Und dein Schlüssel?','Frag, wo der Schlüssel ist.','Where is my key?','Where is your bed key?','The key is a window.'],
+  ['Here! Do you want to eat?','Hier! Willst du essen?','Nein danke, du willst schlafen.','No, thank you. I want to sleep.','Yes, I want to table.','No, I eat the shower.'],
+  ['Good night, then!','Dann gute Nacht!','Wünsch ihr auch eine gute Nacht.','Good night!','Good morning!','Open night!']]}},
+
+{id:'notfall', zone:'Helfer-Station', title:'Gesundheit & Notfall', sky:'day', icon:'⛑️',
+ story:'Diese Wörter hofft man nie zu brauchen. Wenn doch, müssen sie sofort da sein.',
+ words:`
+doctor|Arzt, Ärztin|🧑‍⚕️|DOK-ter|I need a doctor.|Ich brauche einen Arzt.|Doktor.
+hospital|Krankenhaus|🏥|HOS-pi-tl|Where is the hospital?|Wo ist das Krankenhaus?|Hospital kennst du als „Spital“.
+pharmacy|Apotheke|⚕️🏪|FAAR-mə-ssi|Where is the pharmacy?|Wo ist die Apotheke?|„Pharma“ = Medizin.
+medicine|Medizin, Medikament|💊|MED-ssən|I need medicine.|Ich brauche Medizin.|Medizin.
+sick|krank|🤒|ssik|I am sick.|Ich bin krank.|Ein „siecher“ Mensch ist sick.
+pain|Schmerz|⚡😣|pein|I have pain here.|Ich habe hier Schmerzen.|Pein – pain.
+hurt|wehtun|🤕|hört|My hand hurts.|Meine Hand tut weh.|„Hört“ auf, das tut weh!
+head|Kopf|🗣️🔴|hed|My head hurts.|Mein Kopf tut weh.|Das „Haupt“ ist der head.
+stomach|Bauch, Magen|🤢|STA-mək|My stomach hurts.|Mein Bauch tut weh.|Der Magen „stampft“: stomach.
+tooth|Zahn|🦷|tuuth|My tooth hurts.|Mein Zahn tut weh.|„Tuut!“ – Zunge an den Zahn: tooth.
+hand|Hand|✋|händ|Give me your hand.|Gib mir deine Hand.|Hand.
+foot|Fuß|🦶|fut|My foot hurts.|Mein Fuß tut weh.|Fuß – foot: ß wird t.
+police|Polizei|👮|pə-LIIS|Call the police!|Ruf die Polizei!|Polizei.
+fire|Feuer|🔥|FAI-er|Fire! Help!|Feuer! Hilfe!|Feuer – fire.
+danger|Gefahr|☠️|DEIN-dscher|Danger! Stop!|Gefahr! Halt!|Ein „Ranger“ warnt vor danger.
+careful|vorsichtig|⚠️|KÄR-ful|Be careful!|Sei vorsichtig!|„care“ + „ful“: voller Acht.
+call|anrufen, rufen|📞|kool|Call a doctor, please.|Rufen Sie bitte einen Arzt.|Das „Callcenter“ ruft an.
+lost|verlaufen, verloren|🧭❓|lost|I am lost.|Ich habe mich verlaufen.|Los und weg: lost.
+allergic|allergisch|🤧|ə-LÖR-dschik|I am allergic to milk.|Ich bin gegen Milch allergisch.|Allergisch.
+emergency|Notfall|🚑|i-MÖR-dschən-ssi|It is an emergency!|Es ist ein Notfall!|Etwas ist plötzlich „emergiert“, also aufgetaucht: Notfall!`,
+ phrases:`
+I need a doctor.|Ich brauche einen Arzt.
+Call the police!|Rufen Sie die Polizei!
+Help! Fire!|Hilfe! Feuer!
+I am sick.|Ich bin krank.
+My head hurts.|Mein Kopf tut weh.
+I am lost.|Ich habe mich verlaufen.
+Be careful!|Sei vorsichtig!
+Where is the pharmacy?|Wo ist die Apotheke?
+I have pain here.|Ich habe hier Schmerzen.
+I am allergic to milk.|Ich bin gegen Milch allergisch.
+It is an emergency!|Es ist ein Notfall!`,
+ tip:{title:'My … hurts', text:'Für alles, was weh tut: „My“ + Körperteil + „hurts“. Im Notfall in Europa gilt die Nummer 112.', ex:['My tooth hurts.','My foot hurts.','Call an ambulance!']},
+ mission:'Spielt Arztpraxis: Einer sagt „My … hurts“, der andere hilft.',
+ npc:{name:'Doktor Kim', face:'👩‍⚕️', turns:[
+  ['Hello. What is wrong?','Hallo. Was fehlt dir?','Sag, dass du krank bist.','I am sick.','I am a pharmacy.','I need fire.'],
+  ['Where is the pain?','Wo tut es weh?','Dein Bauch tut weh.','My stomach hurts.','My pain is lost.','The hand is police.'],
+  ['And your head?','Und dein Kopf?','Ja, der tut auch weh.','Yes, my head hurts too.','No, call my head.','Careful, it is a foot.'],
+  ['Are you allergic?','Hast du Allergien?','Du bist gegen Milch allergisch.','Yes, I am allergic to milk.','Yes, I am danger.','No, milk is a doctor.'],
+  ['Here is a prescription for medicine.','Hier ist ein Rezept für Medizin.','Frag nach der Apotheke.','Where is the pharmacy?','Where is the emergency tooth?','Can you hurt me?'],
+  ['Next to the hospital. Get well!','Neben dem Krankenhaus. Gute Besserung!','Bedank dich.','Thank you, doctor.','Help! Fire!','I am lost, sick you.']]}},
+
+{id:'wie', zone:'Farben-Wiese', title:'Wie ist es?', sky:'sunny', icon:'🎨',
+ story:'Die Welt ist grau. Gib ihr Farben und Gefühle zurück!',
+ words:`
+big|groß|🐘|big|The house is big.|Das Haus ist groß.|„Big Ben“, die große Glocke.
+small|klein|🐜|smool|The room is small.|Das Zimmer ist klein.|„Smal“ wie schmal und klein.
+hot|heiß|🌶️|hot|The tea is hot.|Der Tee ist heiß.|Hot Dog: heißer Hund.
+cold|kalt|🥶|kould|I am cold.|Mir ist kalt.|Kalt – cold.
+new|neu|✨|njuu|My phone is new.|Mein Handy ist neu.|Neu – new.
+fast|schnell|🐆|faast|The train is fast.|Der Zug ist schnell.|„Fast“ food kommt schnell.
+happy|glücklich, froh|😄|HÄ-pi|I am happy.|Ich bin froh.|„Happy Birthday!“
+sad|traurig|😢|ssäd|He is sad.|Er ist traurig.|„Satt“ von Tränen: sad.
+tired|müde|🥱|TAI-ərd|I am tired.|Ich bin müde.|Die Reifen („tires“) sind platt – müde!
+bad|schlecht|👎|bäd|The food is bad.|Das Essen ist schlecht.|Ein „Bösewicht“ ist ein „bad guy“.
+easy|leicht, einfach|🍰|II-si|English is easy!|Englisch ist leicht!|„Take it easy“: Immer locker!
+difficult|schwierig|🧗|DI-fi-kəlt|That is difficult.|Das ist schwierig.|Eine „diffizile“ Sache.
+beautiful|schön|🌺|BJUU-ti-ful|The day is beautiful.|Der Tag ist schön.|„Beauty“ + „ful“: voller Schönheit.
+very|sehr|‼️|WE-ri|Very good!|Sehr gut!|„Wirklich“ sehr: very.
+red|rot|#c:#e5383b|red|a red apple|ein roter Apfel|Rot – red.
+blue|blau|#c:#1d6fe0|bluu|The sky is blue.|Der Himmel ist blau.|Blau – blue. „Blue Jeans“.
+green|grün|#c:#2a9d4a|griin|green vegetables|grünes Gemüse|Grün – green.
+yellow|gelb|#c:#ffcf24|JE-lou|a yellow banana|eine gelbe Banane|Gelb – yellow: g wird y.
+black|schwarz|#c:#15171c|bläk|a black car|ein schwarzes Auto|Ein „Blackout“: alles schwarz.
+white|weiß|#c:#ffffff|uait|white milk|weiße Milch|Weiß – white.`,
+ phrases:`
+It is very hot.|Es ist sehr heiß.
+I am cold.|Mir ist kalt.
+I am very tired.|Ich bin sehr müde.
+I am happy.|Ich bin froh.
+English is easy!|Englisch ist leicht!
+The house is beautiful.|Das Haus ist schön.
+The train is very fast.|Der Zug ist sehr schnell.
+Do you have a small one?|Haben Sie ein kleines?
+The red one, please.|Das rote, bitte.
+That is too big.|Das ist zu groß.
+Not bad!|Nicht schlecht!`,
+ tip:{title:'Eigenschaftswörter bleiben gleich', text:'Egal ob Mann, Frau oder viele: „big“ bleibt „big“. Das Wort steht vor dem Ding. Statt es zu wiederholen sagst du „one“.', ex:['a big house','big apples','the blue one']},
+ mission:'Nenn drei Dinge um dich herum mit Farbe: „a red …“',
+ npc:{name:'Maler Pablo', face:'🧑‍🎨', turns:[
+  ['Hi! How are you today?','Hi! Wie geht es dir heute?','Du bist sehr froh.','I am very happy.','I am very yellow.','I am easy bad.'],
+  ['Look at my picture. Do you like it?','Schau mein Bild an. Magst du es?','Sag, dass es schön ist.','Yes, it is beautiful.','Yes, it is thirsty.','No, it is a tired.'],
+  ['What colour is the sun?','Welche Farbe hat die Sonne?','Gelb!','It is yellow.','It is black.','It is cold.'],
+  ['Painting is difficult. Is English difficult?','Malen ist schwer. Ist Englisch schwer?','Nein, es ist leicht!','No, it is easy!','Yes, it is a banana.','No, I am fast.'],
+  ['Take a brush. Red or blue?','Nimm einen Pinsel. Rot oder blau?','Nimm den blauen.','The blue one, please.','The big sad, please.','White is hot.'],
+  ['You are tired?','Bist du müde?','Ja, sehr müde.','Yes, very tired.','Yes, very new.','No, very table.']]}},
+
+{id:'reden', zone:'Freunde-Park', title:'Smalltalk', sky:'sunny', icon:'🎡',
+ story:'Das letzte Stück Insel! Hier findest du neue Freunde.',
+ words:`
+who|wer|🕵️|huu|Who are you?|Wer bist du?|„Hu-hu, wer da?“ Achtung: who ist „wer“, nicht „wo“.
+why|warum|🤔|uai|Why not?|Warum nicht?|„Wai, oh wai, warum?“
+because|weil|👉💡|bi-KOS|Because I like it.|Weil ich es mag.|„Be-cause“: die Ursache.
+do|tun, machen|🛠️|duu|What do you do?|Was machst du?|Tu es: do it!
+make|herstellen, machen|🧁|meik|I make tea.|Ich mache Tee.|Machen – make.
+come|kommen|🫴|kam|Come here!|Komm her!|Kommen – come.
+see|sehen|👁️|ssii|I see you.|Ich sehe dich.|Sehen – see. Am See sieht man weit.
+give|geben|🎁|giw|Give me the map.|Gib mir die Karte.|Geben – give.
+take|nehmen|🤏📦|teik|Take a photo.|Mach ein Foto.|„Take away“: zum Mitnehmen.
+love|lieben|❤️|law|I love my family.|Ich liebe meine Familie.|Liebe – love.
+play|spielen|🎮|plei|Do you want to play?|Willst du spielen?|Der „Play“-Knopf.
+work|arbeiten, Arbeit|👷|uörk|I work today.|Ich arbeite heute.|Das „Werk“ ist die Arbeit.
+school|Schule|🏫|skuul|I go to school.|Ich gehe zur Schule.|Schule – school.
+read|lesen|📚|riid|I read a book.|Ich lese ein Buch.|Man „redet“ beim Vorlesen: read.
+think|denken, glauben|💭|THINK|I think so.|Ich glaube schon.|Denken – think: d wird th.
+meet|treffen, kennenlernen|🧑‍🤝‍🧑|miit|Nice to meet you.|Freut mich.|Ein „Meeting“ ist ein Treffen.
+nice|nett, schön|🥰|nais|You are very nice.|Du bist sehr nett.|„Nice!“ rufst du, wenn etwas toll ist.
+sun|Sonne|🌞|ssan|The sun is hot.|Die Sonne ist heiß.|Sonne – sun.
+rain|Regen|🌧️|rein|I like rain.|Ich mag Regen.|Der Regen macht alles „rein“.
+weather|Wetter|🌦️|UE-ther|The weather is nice.|Das Wetter ist schön.|Wetter – weather.`,
+ phrases:`
+Nice to meet you!|Freut mich, dich kennenzulernen!
+What do you do?|Was machst du so?
+I go to school.|Ich gehe zur Schule.
+Do you want to play?|Willst du spielen?
+Come with me!|Komm mit mir!
+Can I take a photo?|Darf ich ein Foto machen?
+I love my family.|Ich liebe meine Familie.
+The weather is nice today.|Das Wetter ist heute schön.
+Why not?|Warum nicht?
+I think so.|Ich glaube schon.
+Give me a minute, please.|Gib mir eine Minute, bitte.
+I like it because it is easy.|Ich mag es, weil es leicht ist.`,
+ tip:{title:'Fragen mit „Do you …?“', text:'Willst du etwas fragen, stell „Do you“ davor. So wird aus jedem Satz eine Frage. Das ist dein Schlüssel für jeden Smalltalk.', ex:['Do you play?','Do you like rain?','What do you think?']},
+ mission:'Stell heute jemandem eine Frage mit „Do you like …?“',
+ npc:{name:'Leo', face:'🧢', turns:[
+  ['Hey! I am Leo. Nice to meet you!','Hey! Ich bin Leo. Freut mich!','Sag, dass es dich auch freut.','Nice to meet you too!','Why to see you?','I am a weather.'],
+  ['The weather is great, right?','Tolles Wetter, oder?','Stimm zu: Die Sonne ist schön.','Yes, the sun is nice.','Yes, the sun is a school.','No, I read the rain.'],
+  ['What do you do? Do you work?','Was machst du so? Arbeitest du?','Nein, du gehst zur Schule.','No, I go to school.','No, I come the work.','Yes, I am because.'],
+  ['Cool. Do you want to play football?','Cool. Willst du Fußball spielen?','Ja, warum nicht!','Yes, why not!','Who not yes.','I think a rain you.'],
+  ['Great! Come with me.','Super! Komm mit.','Bitte um eine Minute.','Give me a minute, please.','Take me a minute photo.','Make a come.'],
+  ['You are really nice. See you tomorrow?','Du bist echt nett. Bis morgen?','Sag: Ja, bis morgen!','Yes, see you tomorrow!','Yes, see you yesterday!','No, love the meet.']]}}
+];
+
+const FINAL = {name:'Ankunft in London', face:'🎡', turns:[
+ ['Passport control. Hello! Where are you from?','Passkontrolle. Hallo! Woher kommst du?','Du kommst aus Deutschland.','I am from Germany.','I go to Germany from.','My passport is hungry.'],
+ ['How old are you?','Wie alt bist du?','Du bist zwölf.','I am twelve years old.','I have twelve olds.','I am twenty o’clock.'],
+ ['Hello, taxi! Where to?','Hallo, Taxi! Wohin?','Sag, dass du zum Hotel willst.','I want to go to the hotel, please.','The hotel wants to go me.','Where is your ticket sleep?'],
+ ['Welcome to the hotel. Your name?','Willkommen im Hotel. Ihr Name?','Sag deinen Namen.','My name is {name}.','Your name is hotel.','I am a key.'],
+ ['Here is your key. Do you need something?','Hier ist Ihr Schlüssel. Brauchen Sie etwas?','Frag nach WLAN.','Do you have Wi-Fi?','Do you sleep under Wi-Fi?','I need a yesterday.'],
+ ['In the café: Hi! What would you like?','Im Café: Hi! Was möchtest du?','Bestell Wasser und ein Brot.','I would like water and bread, please.','I am water and bread.','The bill likes bread.'],
+ ['That is ten pounds.','Das macht zehn Pfund.','Frag, ob du mit Karte zahlen kannst.','Can I pay with card?','Can I eat the card?','How much is your family?'],
+ ['Oh no, you look pale. Are you okay?','Oje, du bist ganz blass. Alles okay?','Dein Kopf tut weh, du brauchst eine Apotheke.','My head hurts. Where is the pharmacy?','My pharmacy hurts the head.','I am fine rain.'],
+ ['It is next to the station. Can you find it?','Sie ist neben dem Bahnhof. Findest du sie?','Du verstehst nicht ganz. Bitte um langsames Sprechen.','Sorry, can you say that again slowly?','Yes, it is a slowly.','No, goodbye, never.'],
+ ['Of course! … By the way, your English is very good!','Na klar! … Übrigens, dein Englisch ist sehr gut!','Bedank dich und sag, dass du noch lernst.','Thank you! I learn English.','No, I don’t thank.','Good night, English car.']
+]};
+
+/* Notfall-Karte: immer verfügbar */
+const SOS = [
+['Verständigen','💬',[['I don\'t understand.','Ich verstehe nicht.'],['Slowly, please.','Langsam, bitte.'],['Can you say that again?','Noch einmal, bitte?'],['Do you speak German?','Sprechen Sie Deutsch?'],['Can you write it, please?','Bitte aufschreiben?'],['I speak a little English.','Ich spreche etwas Englisch.']]],
+['Notfall','🚑',[['Help!','Hilfe!'],['Please call an ambulance!','Bitte rufen Sie einen Krankenwagen!'],['Call the police!','Rufen Sie die Polizei!'],['I need a doctor.','Ich brauche einen Arzt.'],['I am lost.','Ich habe mich verlaufen.'],['I am allergic to this.','Ich bin dagegen allergisch.']]],
+['Unterwegs','🧭',[['Excuse me, where is the toilet?','Wo ist die Toilette?'],['Where is the station?','Wo ist der Bahnhof?'],['Can you show me on the map?','Zeigen Sie es mir auf der Karte?'],['I need help, please.','Ich brauche Hilfe.']]],
+['Bezahlen','💳',[['How much is it?','Was kostet das?'],['Can I pay with card?','Kann ich mit Karte zahlen?'],['The bill, please.','Die Rechnung, bitte.'],['No, thank you.','Nein, danke.']]]
+];
+
+/* Klebewörter: kommen in Sätzen vor und werden nebenbei mitgelernt */
+const GLUE = [['the','der, die, das'],['a / an','ein, eine'],['is','ist'],['are','bist, sind, seid'],['it','es'],['this','das hier'],['that','das da'],['to','zu, nach'],['not','nicht'],['do / does','Fragehelfer: „Do you …?“'],['too','auch, zu (sehr)'],['for','für'],['or','oder'],['then','dann'],['so','so']];
+
+'use strict';
+/* ===== Wortschatz aufbereiten ===== */
+const WORDS = [], W = {}, PHRASES = [];
+const rows = s => s.trim().split('\n').map(l => l.split('|'));
+CH.forEach((c, ci) => {
+  c.i = ci;
+  c.list = rows(c.words).map(([en, de, pic, say, ex, exde, hook]) => {
+    const w = { id: en.toLowerCase(), en, de, pic, say, ex, exde, hook, c: ci, n: WORDS.length };
+    WORDS.push(w); W[w.id] = w; return w;
+  });
+});
+const rx = s => s.replace(/[.*+?^${}()|[\]\\]/g, '\\$&');
+const byLen = [...WORDS].sort((a, b) => b.en.length - a.en.length);
+const wordRx = w => new RegExp('(^|[^A-Za-z’\'-])(' + rx(w.en) + '(?:s|es|ing)?)(?![A-Za-z’\'-])', 'i');
+CH.forEach((c, ci) => {
+  c.ph = rows(c.phrases).map(([en, de]) => {
+    let rest = en.replace(/\bdo (you|we)\b/gi, '$1'); // „Do“ als Fragehelfer ist kein Lernwort
+    const need = [];
+    byLen.forEach(w => {
+      if (w.c > ci) return;
+      const r = wordRx(w);
+      if (r.test(rest)) { need.push(w.id); rest = rest.replace(new RegExp(r.source, 'gi'), '$1 '); }
+    });
+    const p = { en, de, c: ci, need, i: PHRASES.length };
+    PHRASES.push(p); return p;
+  });
+});
+
+/* ===== Hilfen ===== */
+const $ = (s, r = document) => r.querySelector(s);
+const $$ = (s, r = document) => [...r.querySelectorAll(s)];
+const esc = s => String(s).replace(/[&<>"']/g, m => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[m]));
+const rnd = n => Math.floor(Math.random() * n);
+const shuffle = a => { a = [...a]; for (let i = a.length - 1; i > 0; i--) { const j = rnd(i + 1); [a[i], a[j]] = [a[j], a[i]]; } return a; };
+const pickOne = a => a[rnd(a.length)];
+const sleep = ms => new Promise(r => setTimeout(r, ms));
+const HOUR = 36e5, DAY = 864e5;
+const IV = [0, 4 * HOUR, DAY, 2 * DAY, 4 * DAY, 8 * DAY, 16 * DAY, 40 * DAY];
+const dayKey = (t = Date.now()) => { const d = new Date(t); return d.getFullYear() + '-' + String(d.getMonth() + 1).padStart(2, '0') + '-' + String(d.getDate()).padStart(2, '0'); };
+
+/* ===== Speicher ===== */
+const KEY = 'wortinsel.v1';
+const fresh = () => ({ v: 1, name: '', started: false, words: {}, coins: 0, days: [], today: { d: '', lessons: 0 }, goal: 2, size: 5,
+  talk: {}, mission: {}, owned: [], hat: '', deco: [], badges: [], final: 0, best: {}, perfect: 0, spoken: 0, correct: 0,
+  set: { accent: 'GB', voice: '', rate: 0.9, sound: true, mic: true }, updated: 0 });
+let S = fresh();
+// Eingelesene Stände werden auf bekannte Werte begrenzt
+function adopt(o) {
+  if (!o || o.v !== 1 || typeof o.words !== 'object' || !o.words) return false;
+  const f = fresh(), n = (v, d = 0) => Number.isFinite(+v) ? +v : d, obj = v => v && typeof v === 'object' ? v : {}, arr = v => Array.isArray(v) ? v : [];
+  S = Object.assign(f, o); S.set = Object.assign(fresh().set, obj(o.set)); S.name = String(S.name || '').slice(0, 20);
+  ['coins', 'perfect', 'spoken', 'correct', 'final', 'updated'].forEach(k => S[k] = n(S[k]));
+  S.goal = n(S.goal, 2) || 2; S.size = n(S.size, 5) || 5; S.set.rate = n(S.set.rate, .9);
+  S.days = arr(S.days).filter(d => /^\d{4}-\d\d-\d\d$/.test(d)); S.owned = arr(S.owned).map(String); S.badges = arr(S.badges).map(String);
+  S.deco = arr(S.deco).filter(d => DECO.some(x => x[0] === d)); S.hat = HATS.some(h => h[0] === S.hat) ? S.hat : '';
+  S.talk = obj(S.talk); Object.keys(S.talk).forEach(k => S.talk[k] = Math.min(3, Math.max(0, n(S.talk[k])))); S.best = obj(S.best); Object.keys(S.best).forEach(k => S.best[k] = n(S.best[k])); S.mission = obj(S.mission);
+  S.today = { d: String(obj(S.today).d || ''), lessons: n(obj(S.today).lessons) };
+  Object.keys(S.words).forEach(k => { const r = obj(S.words[k]); S.words[k] = { lv: Math.min(7, Math.max(0, n(r.lv))), due: n(r.due), ok: n(r.ok), no: n(r.no), slip: n(r.slip), hook: r.hook ? String(r.hook).slice(0, 200) : undefined }; });
+  return true;
+}
+let cloudRef = null, cloudTimer = 0;
+function save() {
+  S.updated = Date.now();
+  try { localStorage.setItem(KEY, JSON.stringify(S)); } catch (e) { /* ignorieren */ }
+  if (cloudRef) { clearTimeout(cloudTimer); cloudTimer = setTimeout(pushCloud, 2500); }
+}
+async function pushCloud() { try { await cloudRef.set({ json: JSON.stringify(S), updated: S.updated }); } catch (e) { /* lokal bleibt alles */ } }
+async function initCloud() {
+  try {
+    if (!window.claude || !window.claude.use) return;
+    const [db, user] = await Promise.all([window.claude.use('db'), window.claude.use('user')]);
+    if (!db || !user) return;
+    const id = await user.id(); if (!id) return;
+    const ref = db.doc('data/users/' + id + '/progress');
+    const snap = await ref.get();
+    const d = snap.exists ? snap.data() : null, o = d ? JSON.parse(d.json) : null;
+    // Neuer ist, wer später gespeichert hat. Ein Gerät ohne gelernten Tag überschreibt nie einen echten Stand.
+    if (o && (d.updated > S.updated || (!S.days.length && o.days && o.days.length))) {
+      if ($('#layer') || $('.cinema')) { setTimeout(initCloud, 15000); return; }
+      cloudRef = ref;
+      if (adopt(o)) { try { localStorage.setItem(KEY, JSON.stringify(S)); } catch (e) {} closeSheet(); boot(); toast('Fortschritt geladen ☁️'); }
+    } else { cloudRef = ref; if (S.started) pushCloud(); }
+  } catch (e) { cloudRef = null; }
+}
+
+/* ===== Gedächtnis (verteilte Wiederholung) ===== */
+const learned = id => !!S.words[id] && S.words[id].lv >= 1;
+const learnedList = () => WORDS.filter(w => learned(w.id));
+const isDue = id => learned(id) && S.words[id].due <= Date.now();
+const dueList = () => learnedList().filter(w => isDue(w.id)).sort((a, b) => S.words[a.id].due - S.words[b.id].due);
+const rec = id => S.words[id] || (S.words[id] = { lv: 0, due: 0, ok: 0, no: 0, slip: 0 });
+function srs(id, ok) {
+  const r = rec(id), now = Date.now();
+  if (ok) { r.ok++; S.correct++; } else r.no++;
+  if (r.lv === 0) { if (ok) { r.lv = 1; r.due = now + IV[1]; } return; }
+  if (!ok) { if (!r.slip) { r.lv = Math.max(1, r.lv - 2); r.slip = 1; } r.due = now; return; }
+  if (r.slip) { r.slip = 0; r.due = now + IV[r.lv]; return; }
+  if (now >= r.due - IV[r.lv] * 0.3) { r.lv = Math.min(7, r.lv + 1); r.due = now + IV[r.lv]; }
+}
+const chLearned = c => c.list.filter(w => learned(w.id)).length;
+const chDone = c => chLearned(c) === c.list.length;
+const chOpen = c => c.i === 0 || chDone(CH[c.i - 1]) || chLearned(c) > 0;
+const curCh = () => CH.find(c => !chDone(c)) || null;
+const phraseOpen = p => p.need.every(learned);
+const openPhrases = () => PHRASES.filter(phraseOpen);
+const nextNew = n => { const c = curCh(); return c ? c.list.filter(w => !learned(w.id)).slice(0, n) : []; };
+
+/* ===== Tage, Münzen, Abzeichen ===== */
+function today() { if (S.today.d !== dayKey()) S.today = { d: dayKey(), lessons: 0 }; return S.today; }
+function markDay() { const k = dayKey(); if (!S.days.includes(k)) S.days.push(k); }
+function streak() {
+  // Ein einzelner Pausentag unterbricht die Serie nicht
+  const set = new Set(S.days); let n = 0, miss = 0; const d = new Date(); d.setHours(12, 0, 0, 0);
+  for (let i = 0; i < 800; i++) { if (set.has(dayKey(d.getTime()))) { n++; miss = 0; } else if (++miss >= (n ? 2 : 3)) break; d.setDate(d.getDate() - 1); }
+  return n;
+}
+const level = () => 1 + Math.floor(learnedList().length / 20);
+const TITLES = ['Strand-Entdecker', 'Wort-Sammler', 'Insel-Kundschafter', 'Satz-Bauer', 'Markt-Profi', 'Plauder-Talent', 'Wege-Kenner', 'Zeit-Meister', 'Insel-Held', 'Sprach-Kapitän', 'Wort-Zauberer', 'Insel-Legende', 'English Star'];
+const title = () => TITLES[Math.min(TITLES.length - 1, level() - 1)];
+const BADGES = [
+  ['first', '🌱', 'Erstes Wort', () => learnedList().length >= 1],
+  ['w25', '🌿', '25 Wörter', () => learnedList().length >= 25],
+  ['w60', '🌳', '60 Wörter', () => learnedList().length >= 60],
+  ['w120', '🏝️', 'Halbe Insel', () => learnedList().length >= 120],
+  ['all', '👑', 'Alle Wörter', () => learnedList().length >= WORDS.length],
+  ['talk1', '💬', 'Erstes Gespräch', () => Object.keys(S.talk).length >= 1],
+  ['talk12', '🎤', 'Alle Gespräche', () => Object.keys(S.talk).length >= CH.length],
+  ['d3', '🔥', '3 Tage dabei', () => streak() >= 3],
+  ['d7', '🚀', '7 Tage dabei', () => streak() >= 7],
+  ['perf', '💯', 'Fehlerfreie Runde', () => S.perfect >= 1],
+  ['c100', '🎯', '100 Treffer', () => S.correct >= 100],
+  ['mouth', '🗣️', '20-mal gesprochen', () => S.spoken >= 20],
+  ['real', '🌍', '5 Echt-Missionen', () => Object.keys(S.mission).length >= 5],
+  ['final', '🎓', 'London geschafft', () => S.final > 0]
+];
+function checkBadges() { BADGES.forEach(([id, ic, name, test]) => { if (!S.badges.includes(id) && test()) { S.badges.push(id); S.coins += 20; toast(ic + ' Abzeichen: ' + name + '  +20 🪙'); sfx('fan'); } }); }
+
+/* ===== Stimme ===== */
+let voices = [];
+const synth = window.speechSynthesis || null;
+function loadVoices() { if (synth) voices = synth.getVoices() || []; }
+loadVoices(); if (synth && 'onvoiceschanged' in synth) synth.onvoiceschanged = loadVoices;
+const GOOD_VOICES = /(samantha|daniel|kate|serena|karen|moira|martha|arthur|ava|allison|google uk english|google us english|libby|sonia|aria|jenny|natural|enhanced|premium)/i;
+const BAD_VOICES = /(albert|bad news|bahh|bells|boing|bubbles|cellos|jester|organ|superstar|trinoids|whisper|wobble|zarvox|grandma|grandpa|rocko|shelley|sandy|reed|eddy|flo|fred|junior|ralph|kathy|good news)/i;
+function voiceFor(lang) {
+  const list = voices.filter(v => v.lang && v.lang.toLowerCase().startsWith(lang.slice(0, 2)) && !BAD_VOICES.test(v.name));
+  if (lang.startsWith('en')) {
+    const chosen = list.find(v => v.name === S.set.voice); if (chosen) return chosen;
+    const reg = list.filter(v => v.lang.replace('_', '-').toLowerCase() === lang.toLowerCase());
+    return reg.find(v => GOOD_VOICES.test(v.name)) || reg[0] || list[0];
+  }
+  return list.find(v => GOOD_VOICES.test(v.name)) || list[0];
+}
+let lastUtter = null;
+function speak(text, opt = {}) {
+  return new Promise(res => {
+    if (!synth || !window.SpeechSynthesisUtterance) return res();
+    try {
+      synth.cancel();
+      const u = new SpeechSynthesisUtterance(text);
+      u.lang = opt.lang || 'en-' + S.set.accent;
+      const v = voiceFor(u.lang); if (v) u.voice = v;
+      u.rate = opt.slow ? 0.55 : (opt.rate || S.set.rate);
+      let done = false; const end = () => { if (!done) { done = true; if (opt.el) opt.el.classList.remove('playing'); res(); } };
+      u.onend = end; u.onerror = end; setTimeout(end, 1500 + text.length * 130);
+      if (opt.el) opt.el.classList.add('playing');
+      lastUtter = u; synth.speak(u);
+    } catch (e) { res(); }
+  });
+}
+const hush = () => { try { synth && synth.cancel(); } catch (e) {} };
+const spk = (text, cls = '') => `<button class="spk ${cls}" data-say="${esc(text)}" aria-label="Anhören">🔊</button>`;
+const spkSlow = text => `<button class="spk s" data-say="${esc(text)}" data-slow="1" aria-label="Langsam anhören">🐢</button>`;
+
+/* ===== Klänge ===== */
+let actx = null;
+function tone(f, t, d, type = 'sine', vol = 0.12) {
+  const o = actx.createOscillator(), g = actx.createGain(), s = actx.currentTime + t;
+  o.type = type; o.frequency.setValueAtTime(f, s); g.gain.setValueAtTime(0.0001, s);
+  g.gain.exponentialRampToValueAtTime(vol, s + 0.02); g.gain.exponentialRampToValueAtTime(0.0001, s + d);
+  o.connect(g); g.connect(actx.destination); o.start(s); o.stop(s + d + 0.05);
+}
+function sfx(kind, n = 0) {
+  if (!S.set.sound) return;
+  try {
+    actx = actx || new (window.AudioContext || window.webkitAudioContext)();
+    if (actx.state === 'suspended') actx.resume();
+    const up = Math.pow(1.06, Math.min(n, 10));
+    if (kind === 'ok') { tone(523 * up, 0, .14, 'triangle'); tone(784 * up, .09, .22, 'triangle'); }
+    else if (kind === 'no') { tone(220, 0, .18, 'sine'); tone(180, .12, .25, 'sine'); }
+    else if (kind === 'pop') { tone(900, 0, .07, 'square', .06); }
+    else if (kind === 'tap') { tone(600, 0, .05, 'sine', .06); }
+    else if (kind === 'fan') { [523, 659, 784, 1047].forEach((f, i) => tone(f, i * .11, .35, 'triangle')); }
+  } catch (e) {}
+}
+
+/* ===== Mikrofon ===== */
+const SR = window.SpeechRecognition || window.webkitSpeechRecognition;
+let micBlocked = false;
+const micOn = () => !!SR && !micBlocked && S.set.mic;
+const NUM = { '0': 'zero', '1': 'one', '2': 'two', '3': 'three', '4': 'four', '5': 'five', '6': 'six', '7': 'seven', '8': 'eight', '9': 'nine', '10': 'ten', '11': 'eleven', '12': 'twelve', '20': 'twenty', '30': 'thirty', '50': 'fifty', '100': 'hundred' };
+const norm = s => String(s).toLowerCase().replace(/[’‘]/g, "'").replace(/\d+/g, d => NUM[d] || d).replace(/\bwifi\b/g, 'wi-fi').replace(/\bok\b/g, 'okay').replace(/\bdo not\b/g, "don't").replace(/\bdont\b/g, "don't").replace(/\bi'm\b/g, 'i am').replace(/\bit's\b/g, 'it is').replace(/[^a-zäöüß' -]/g, ' ').replace(/-/g, '').replace(/\s+/g, ' ').trim();
+function listen() {
+  return new Promise(res => {
+    let r, done = false; const end = v => { if (!done) { done = true; try { r.abort(); } catch (e) {} res(v); } };
+    try {
+      hush(); r = new SR(); r.lang = 'en-' + S.set.accent; r.maxAlternatives = 6; r.interimResults = false;
+      r.onresult = e => end([...e.results[0]].map(a => a.transcript));
+      r.onerror = e => { if (/not-allowed|service-not-allowed|audio-capture|network|language-not-supported/.test(e.error)) { micBlocked = true; end(null); } else end([]); };
+      r.onend = () => end([]);
+      r.start(); setTimeout(() => end([]), 7000);
+    } catch (e) { micBlocked = true; res(null); }
+  });
+}
+function lev(a, b) {
+  const d = Array.from({ length: a.length + 1 }, (_, i) => [i]);
+  for (let j = 1; j <= b.length; j++) d[0][j] = j;
+  for (let i = 1; i <= a.length; i++) for (let j = 1; j <= b.length; j++) d[i][j] = Math.min(d[i - 1][j] + 1, d[i][j - 1] + 1, d[i - 1][j - 1] + (a[i - 1] === b[j - 1] ? 0 : 1));
+  return d[a.length][b.length];
+}
+const HOMO = { one: ['won'], two: ['to', 'too'], four: ['for'], eight: ['ate'], i: ['eye', 'aye'], hi: ['high'], bye: ['buy'], write: ['right'], right: ['write'], know: ['no'], no: ['know'], see: ['sea'], meet: ['meat'], meat: ['meet'], sun: ['son'], would: ['wood'], hour: ['our'], read: ['red', 'reed'], red: ['read'], here: ['hear'], there: ['their'], week: ['weak'] };
+function heardMatches(alts, target) {
+  const t = norm(target);
+  return alts.some(a => { const h = norm(a); return h === t || (' ' + h + ' ').includes(' ' + t + ' ') || (HOMO[t] || []).includes(h) || (t.length > 4 && lev(h, t) <= Math.floor(t.length / 6)); });
+}
+
+/* ===== Bilder ===== */
+function pic(w, cls = '') {
+  const p = w.pic; let inner = p, extra = '';
+  if (p.startsWith('#c:')) {
+    inner = `<svg viewBox="0 0 100 100" aria-hidden="true"><path d="M52 6c24 0 42 17 42 40 0 15-9 17-19 17-9 0-13 5-9 14 4 10-3 17-16 17C26 94 7 74 7 49 7 24 27 6 52 6Z" fill="${p.slice(3)}" stroke="#7b8da3" stroke-width="3"/></svg>`;
+  } else if (p.startsWith('#n:')) {
+    const n = +p.slice(3);
+    let dots = ''; if (n <= 12) for (let i = 0; i < n; i++) { const cols = Math.min(n, 6); const row = Math.floor(i / 6); const inRow = row ? n - 6 : cols; dots += `<circle cx="${50 + (i % 6 - (inRow - 1) / 2) * 15}" cy="${74 + row * 16}" r="6" fill="#ffb300"/>`; }
+    inner = `<svg viewBox="0 0 100 100" aria-hidden="true"><rect x="2" y="2" width="96" height="96" rx="24" fill="#1565e0"/><text x="50" y="${n <= 12 ? 54 : 66}" text-anchor="middle" font-size="${n > 99 ? 44 : 52}" font-weight="900" fill="#fff" font-family="ui-rounded,system-ui,sans-serif">${n}</text>${dots}</svg>`;
+  } else if (p.startsWith('#p:')) {
+    const k = p.slice(3);
+    const at = { in: [50, 62], on: [50, 25], under: [50, 87], next: [86, 66] }[k];
+    const box = k === 'under' ? '<path d="M20 40h60v8H20zM24 48h7v46h-7zM69 48h7v46h-7z" fill="#a9713c"/>' : k === 'next' ? '<rect x="8" y="42" width="52" height="40" rx="6" fill="#a9713c"/>' : '<rect x="22" y="38" width="56" height="46" rx="6" fill="#a9713c"/>';
+    const front = k === 'in' ? '<rect x="22" y="66" width="56" height="18" rx="4" fill="#8a5a2c" opacity=".85"/>' : '';
+    inner = `<svg viewBox="0 0 100 100" aria-hidden="true">${box}<circle cx="${at[0]}" cy="${at[1]}" r="12" fill="#e5383b"/>${front}</svg>`;
+  } else if ([...new Intl.Segmenter().segment(p)].length > 1) extra = ' duo';
+  return `<span class="pic${extra} ${cls}" aria-hidden="true">${inner}</span>`;
+}
+if (!window.Intl || !Intl.Segmenter) { window.Intl = window.Intl || {}; Intl.Segmenter = function () { return { segment: s => [s] }; }; }
+
+/* ===== Mo, der Begleiter ===== */
+const HATS = [
+  ['', 'Ohne', 0, '🙂'], ['cap', 'Mütze', 30, '🧢'], ['flower', 'Blume', 30, '🌸'], ['bow', 'Schleife', 40, '🎀'], ['glasses', 'Brille', 50, '👓'],
+  ['party', 'Partyhut', 60, '🥳'], ['phones', 'Kopfhörer', 90, '🎧'], ['pirate', 'Pirat', 120, '🏴‍☠️'], ['wizard', 'Zauberer', 160, '🧙'], ['crown', 'Krone', 250, '👑']
+];
+const DECO = [['🎈', 'Ballon', 25], ['⛵', 'Boot', 40], ['🌈', 'Regenbogen', 60], ['🦜', 'Papagei', 70], ['🐬', 'Delfin', 90], ['🚁', 'Heli', 110], ['🏰', 'Schloss', 150], ['🚀', 'Rakete', 180], ['🦄', 'Einhorn', 220]];
+const HAT_SVG = {
+  cap: '<path d="M30 34q30-34 60 0z" fill="#e5383b"/><path d="M78 32q24-2 28 8-16 2-30-2z" fill="#b8242a"/>',
+  flower: '<g transform="translate(86 32)"><g fill="#ff7ab6"><circle cy="-9" r="8"/><circle cx="9" cy="-2" r="8"/><circle cx="5" cy="8" r="8"/><circle cx="-5" cy="8" r="8"/><circle cx="-9" cy="-2" r="8"/></g><circle r="6" fill="#ffd23f"/></g>',
+  bow: '<g transform="translate(60 26)" fill="#e5389b"><path d="M0 0-22-12v24zM0 0l22-12v24z"/><circle r="6"/></g>',
+  glasses: '<g fill="none" stroke="#14233a" stroke-width="4"><circle cx="44" cy="62" r="15"/><circle cx="76" cy="62" r="15"/><path d="M59 60h2"/></g>',
+  party: '<path d="M44 30 62-6l16 36z" fill="#7b5cff"/><circle cx="62" cy="-5" r="6" fill="#ffd23f"/><path d="M50 18l22 3" stroke="#ffd23f" stroke-width="4"/>',
+  phones: '<path d="M20 62C18 8 102 8 100 62" fill="none" stroke="#14233a" stroke-width="7"/><rect x="10" y="52" width="17" height="28" rx="8" fill="#e5383b"/><rect x="93" y="52" width="17" height="28" rx="8" fill="#e5383b"/>',
+  pirate: '<path d="M22 36q38-48 76 0-38-12-76 0z" fill="#14233a"/><circle cx="60" cy="19" r="6" fill="#fff"/>',
+  wizard: '<path d="M32 34 66-14l22 48z" fill="#2846b8"/><path d="M22 36q38-14 76 0-38 8-76 0z" fill="#1b2f80"/><path d="m62 6 3 7 7 1-5 5 1 7-6-4-6 4 1-7-5-5 7-1z" fill="#ffd23f"/>',
+  crown: '<path d="m36 33-6-30 18 14L60-4l12 21L90 3l-6 30z" fill="#ffc633" stroke="#d29500" stroke-width="3"/>'
+};
+function mo(mood = 'happy', size = 120, hat = S.hat, bounce = true) {
+  const lv = level();
+  const mouth = mood === 'wow' ? '<ellipse cx="60" cy="86" rx="9" ry="11" fill="#14233a"/>' : mood === 'think' ? '<path d="M49 87h20" stroke="#14233a" stroke-width="4.5" stroke-linecap="round" fill="none"/>' : mood === 'sad' ? '<path d="M47 90q13-11 26 0" stroke="#14233a" stroke-width="4.5" stroke-linecap="round" fill="none"/>' : '<path d="M44 80q16 20 32 0z" fill="#14233a"/><path d="M52 88q8 7 16 0-8-4-16 0z" fill="#ff8f8f"/>';
+  const leaves = hat ? '' : '<path d="M60 26V12" stroke="#2a9d4a" stroke-width="4"/><path d="M60 14q-20 4-20-14 18-2 20 14z" fill="#52c46a"/>' + (lv >= 3 ? '<path d="M60 14q20 4 20-14-18-2-20 14z" fill="#3dae58"/>' : '') + (lv >= 6 ? '<circle cx="60" cy="8" r="7" fill="#ffd23f"/>' : '') + (lv >= 10 ? '<circle cx="60" cy="8" r="3" fill="#ff6b5e"/>' : '');
+  return `<span class="mo ${bounce ? 'bounce' : ''}"><svg width="${size}" height="${size * 1.12}" viewBox="0 -18 120 134" role="img" aria-label="Mo">
+  <ellipse cx="42" cy="108" rx="14" ry="7" fill="#d9533f"/><ellipse cx="78" cy="108" rx="14" ry="7" fill="#d9533f"/>
+  <path d="M60 24c30 0 46 24 46 51 0 24-18 33-46 33S14 99 14 75c0-27 16-51 46-51z" fill="#ff7a63"/>
+  <ellipse cx="60" cy="88" rx="30" ry="19" fill="#ffb29f" opacity=".55"/>
+  <g class="eyes"><circle cx="44" cy="62" r="12" fill="#fff"/><circle cx="76" cy="62" r="12" fill="#fff"/><circle cx="46" cy="64" r="6.5" fill="#14233a"/><circle cx="74" cy="64" r="6.5" fill="#14233a"/><circle cx="48" cy="61" r="2.3" fill="#fff"/><circle cx="76" cy="61" r="2.3" fill="#fff"/></g>
+  ${mouth}${leaves}${HAT_SVG[hat] || ''}</svg></span>`;
+}
+
+/* ===== Meldungen, Konfetti ===== */
+function toast(msg) { const t = $('#toast'); while (t.children.length > 1) t.firstChild.remove(); const d = document.createElement('div'); d.textContent = msg; t.appendChild(d); setTimeout(() => d.remove(), 2800); }
+let parts = [], fxRun = false;
+function confetti(n = 90) {
+  if (matchMedia('(prefers-reduced-motion: reduce)').matches) return;
+  const c = $('#fx'); c.width = innerWidth; c.height = innerHeight;
+  const cols = ['#1565e0', '#ffc633', '#ff7a63', '#52c46a', '#b66dff'];
+  for (let i = 0; i < n; i++) parts.push({ x: innerWidth / 2 + (Math.random() - .5) * 200, y: innerHeight * .4, vx: (Math.random() - .5) * 13, vy: -Math.random() * 12 - 3, s: 6 + Math.random() * 7, c: pickOne(cols), r: Math.random() * 6, life: 110 });
+  if (fxRun) return; fxRun = true;
+  const g = c.getContext('2d');
+  (function step() {
+    g.clearRect(0, 0, c.width, c.height);
+    parts = parts.filter(p => p.life-- > 0 && p.y < c.height + 20);
+    parts.forEach(p => { p.vy += .35; p.vx *= .98; p.x += p.vx; p.y += p.vy; p.r += .2; g.save(); g.translate(p.x, p.y); g.rotate(p.r); g.fillStyle = p.c; g.fillRect(-p.s / 2, -p.s / 4, p.s, p.s / 2); g.restore(); });
+    if (parts.length) requestAnimationFrame(step); else { g.clearRect(0, 0, c.width, c.height); fxRun = false; }
+  })();
+}
+
+/* ===== Gerüst und Ansichten ===== */
+let TAB = 'home';
+const ACT = {};
+const TABS = [['home', '🧭', 'Weiter'], ['island', '🏝️', 'Insel'], ['games', '🎮', 'Spiele'], ['talk', '💬', 'Reden']];
+
+function boot() {
+  if (!S.started) return onboarding(0);
+  const app = $('#app');
+  app.innerHTML = '<header id="top"></header><nav id="nav" aria-label="Bereiche"></nav><main id="view"></main>';
+  render(TAB);
+}
+function render(tab = TAB, keep = false) {
+  TAB = tab; if (!$('#view')) return;
+  today();
+  $('#top').innerHTML = `<button class="me" data-act="me" aria-label="Mein Mo">${mo('happy', 40, S.hat, false)}<span class="txt"><b>${esc(S.name || 'Du')}</b><small>Level ${level()} · ${title()}</small></span></button>
+    <span class="pill" title="Münzen">🪙 ${S.coins}</span><span class="pill" title="Lerntage in Folge">🔥 ${streak()}</span>
+    <button class="pill sos" data-act="sos">SOS</button><button class="pill" data-act="settings" aria-label="Einstellungen">⚙️</button>`;
+  $('#nav').innerHTML = TABS.map(([id, ic, n]) => `<button data-act="tab" data-id="${id}" ${id === TAB ? 'aria-current="page"' : ''}><span>${ic}</span>${n}</button>`).join('');
+  const v = $('#view'), y = keep ? v.scrollTop : 0;
+  v.innerHTML = `<div class="wrap">${{ home: vHome, island: vIsland, games: vGames, talk: vTalk }[TAB]()}</div>`;
+  v.scrollTop = y;
+}
+ACT.tab = el => { sfx('tap'); render(el.dataset.id); };
+
+/* --- Das nächste Wort: ein Satz mit Lücke --- */
+function teaser(w) {
+  const gapify = s => esc(s).replace(new RegExp(wordRx({ en: esc(w.en) }).source, 'i'), (m, a) => a + '<span class="gap">___</span>');
+  const p = PHRASES.find(p => p.need.includes(w.id) && p.need.every(id => id === w.id || learned(id)));
+  if (p) return { html: gapify(p.en), en: p.en, de: p.de, near: true };
+  return { html: gapify(w.ex), en: w.ex, de: w.exde, near: false };
+}
+const talkReady = () => CH.find(c => chDone(c) && !S.talk[c.id]);
+
+function vHome() {
+  const due = dueList(), c = curCh(), nw = nextNew(1)[0], tr = talkReady(), n = learnedList().length, t = today();
+  const lessonBtn = (cls, txt) => `<button class="btn ${cls} wide" data-act="lesson">${txt}</button>`;
+  let hero;
+  const rescue = (cls) => `<button class="btn ${cls} wide" data-act="rescue">☁️ ${due.length} ${due.length === 1 ? 'Wort' : 'Wörter'} aus dem Nebel retten</button>`;
+  if (tr) {
+    hero = `<div class="bubble">${esc(tr.npc.name)} wartet auf dich!</div><div style="font-size:6rem;line-height:1.2">${tr.npc.face}</div>
+      <p class="lead">Du kennst alle Wörter vom ${tr.zone}. Jetzt sprich damit.</p>
+      <button class="btn sun big wide" data-act="startTalk" data-id="${tr.id}">💬 Gespräch beginnen</button>
+      ${nw ? lessonBtn('ghost', 'Erst neue Wörter lernen') : ''}${due.length ? rescue('ghost') : ''}`;
+  } else if (due.length >= 8 || (!nw && due.length)) {
+    hero = `${mo('sad', 110)}<div class="bubble">Oh! Der Nebel kommt zurück.</div>
+      <p class="lead">${due.slice(0, 5).map(w => pic(w, 'misty')).join('')}</p><p class="soft">Genau jetzt wiederholen bringt am meisten: kurz bevor du es vergisst.</p>
+      ${rescue('sun big')}${nw ? lessonBtn('ghost', 'Lieber neue Wörter') : ''}`;
+  } else if (nw) {
+    const q = teaser(nw), left = c.list.filter(w => !learned(w.id)).length;
+    hero = `<div class="row" style="justify-content:center;flex-wrap:nowrap">${mo('wow', 84)}<div class="mystery">${pic(nw, 'sil')}</div></div>
+      <span class="tag">${c.icon} ${c.zone}: noch ${left} ${left === 1 ? 'Wort' : 'Wörter'}</span>
+      <p class="lead" lang="en">„${q.html}“</p><p class="soft">${esc(q.de)}</p>
+      <p><b>${q.near ? 'Dir fehlt nur noch dieses eine Wort!' : 'Welches Wort passt in die Lücke?'}</b></p>
+      ${lessonBtn('sun big', '🔑 Wort freischalten')}${due.length ? rescue('ghost') : ''}`;
+  } else {
+    hero = `${mo('wow', 140)}<div class="bubble">Deine Insel ist komplett! 🎉</div><p class="lead">${S.final ? 'Du hast London geschafft.' : 'Bereit für die große Prüfung?'}</p>
+      <button class="btn sun big wide" data-act="startTalk" data-id="final">🛫 Ankunft in London</button>${lessonBtn('ghost', 'Wörter auffrischen')}`;
+  }
+  const sentences = openPhrases().length;
+  const goalPct = Math.min(100, t.lessons / S.goal * 100);
+  return `<div class="home"><section class="hero">${hero}</section><div class="col" style="gap:16px">
+    <div class="stats">
+      <div class="stat"><b>${n}</b><small>von ${WORDS.length} Wörtern</small></div>
+      <button class="stat" data-act="phrases"><b>${sentences}</b><small>Sätze kannst du ›</small></button>
+      <div class="stat"><b>${goalPct >= 100 ? '✅' : t.lessons + '/' + S.goal}</b><small>Runden heute</small></div>
+    </div>
+    <div class="bar sun" role="progressbar" aria-label="Alle Wörter" aria-valuenow="${n}" aria-valuemax="${WORDS.length}"><i style="width:${n / WORDS.length * 100}%"></i></div>
+    <h3>Deine Reise</h3>
+    <div class="journey">${CH.map(ch => { const k = chLearned(ch), open = chOpen(ch); return `<button class="isle ${c && ch.id === c.id ? 'cur' : ''} ${open ? '' : 'locked'}" data-act="chapter" data-id="${ch.id}">
+      <span class="badge">${S.talk[ch.id] ? '⭐'.repeat(Math.min(3, S.talk[ch.id])) : open ? '' : '🔒'}</span><span class="ico">${ch.icon}</span><b>${ch.title}</b><span class="bar"><i style="width:${k / ch.list.length * 100}%"></i></span><small class="soft">${k}/${ch.list.length}</small></button>`; }).join('')}
+      <button class="isle ${Object.keys(S.talk).length >= CH.length ? 'cur' : 'locked'}" data-act="startTalk" data-id="final"><span class="badge">${S.final ? '🎓' : ''}</span><span class="ico">🛫</span><b>Ankunft in London</b><small class="soft">Abschluss</small></button>
+    </div></div></div>`;
+}
+
+/* --- Insel --- */
+const SKY = { sea: '#bfe6f7,#7fcbe8', dusk: '#ffd9b0,#b9a7ee', day: '#cdeeff,#9ed6ef', sunny: '#fff0b8,#a8def2' };
+function vIsland() {
+  const n = learnedList().length, due = dueList().length;
+  return `<div class="card row">${mo('happy', 70)}<div class="grow"><h2>Deine Insel</h2><p class="soft">${n ? n + ' Dinge leben hier. Tipp sie an!' : 'Noch liegt alles im Nebel. Jedes Wort erschafft etwas.'}</p></div>
+    <button class="btn mini" data-act="find" ${n < 4 ? 'disabled' : ''}>🔎 Suchspiel</button>
+    ${due ? `<button class="btn mini sun" data-act="rescue">☁️ Nebel vertreiben (${due})</button>` : ''}
+    <button class="btn mini ghost" data-act="me">🎁 Schmücken</button></div>
+  <div class="seaview">${CH.map(c => {
+    const open = chOpen(c); const deco = S.deco.filter((d, i) => i % CH.length === c.i).join('');
+    const dark = '';
+    return `<section class="zone ${open ? '' : 'sleep'}" style="background:linear-gradient(180deg,${SKY[c.sky].split(',').join(',')})">
+      <header style="color:#13304d"><span class="ico">${c.icon}</span><div class="grow"><h3>${c.zone}</h3><small>${chLearned(c)}/${c.list.length}</small></div><span class="deco">${deco}</span></header>
+      <div class="land">${c.list.map(w => learned(w.id) ? `<button class="obj ${isDue(w.id) ? 'fogged' : ''}" data-act="obj" data-id="${w.id}" aria-label="${esc(w.en)}">${pic(w)}</button>` : `<span class="obj q">?</span>`).join('')}</div></section>${dark}`;
+  }).join('')}</div>`;
+}
+const strength = id => { const lv = S.words[id] ? S.words[id].lv : 0; const k = isDue(id) ? Math.max(0, Math.ceil(lv / 1.5) - 1) : Math.ceil(lv / 1.5); return `<span class="strength" title="Gedächtnisstärke">${[1, 2, 3, 4, 5].map(i => `<i class="${i <= k ? 'on' : ''}"></i>`).join('')}</span>`; };
+ACT.obj = el => { el.classList.add('jump'); setTimeout(() => el.classList.remove('jump'), 500); wordSheet(el.dataset.id); };
+function wordSheet(id) {
+  const w = W[id]; speak(w.en);
+  openSheet(CH[w.c].zone, `<div class="col center" style="align-items:center">
+    <div class="bigpic">${pic(w)}</div><div class="row" style="justify-content:center"><span class="en" lang="en">${esc(w.en)}</span>${spk(w.en)}${spkSlow(w.en)}</div>
+    <div class="row" style="justify-content:center"><span class="say">sprich: ${w.say}</span><b>${esc(w.de)}</b></div>${strength(id)}
+    ${hookHTML(w)}
+    <div class="ex">${spk(w.ex, 's')}<div class="grow"><b lang="en">${esc(w.ex)}</b><br><span class="soft">${esc(w.exde)}</span></div></div>
+    <div class="row" style="justify-content:center"><button class="btn mini ghost" data-act="myhook" data-id="${id}">✏️ Eigene Eselsbrücke</button>
+    ${micOn() ? `<button class="btn mini" data-act="trysay" data-id="${id}">🎤 Nachsprechen</button>` : ''}</div></div>`);
+}
+const hookHTML = w => `<div class="hook"><span style="font-size:1.4rem">🧠</span><div><b>Merk-Brücke</b><br>${esc((S.words[w.id] && S.words[w.id].hook) || w.hook)}</div></div>`;
+ACT.myhook = el => { const id = el.dataset.id, w = W[id]; openSheet('Deine Eselsbrücke', `<p>Woran denkst du bei <b lang="en">${esc(w.en)}</b> (${esc(w.de)})? Was du dir selbst ausdenkst, bleibt oft besser hängen.</p><textarea id="hooktxt" maxlength="200">${esc((S.words[id] && S.words[id].hook) || '')}</textarea><button class="btn wide" data-act="savehook" data-id="${id}">Speichern</button>`); };
+ACT.savehook = el => { rec(el.dataset.id).hook = $('#hooktxt').value.trim().slice(0, 200); save(); toast('Gespeichert 🧠'); wordSheet(el.dataset.id); };
+ACT.trysay = async el => { const w = W[el.dataset.id]; el.textContent = '👂 Ich höre …'; const a = await listen(); if (a === null) { el.remove(); toast('Mikrofon ist hier nicht verfügbar'); return; } const ok = heardMatches(a, w.en); if (ok) { S.spoken++; save(); sfx('ok'); checkBadges(); } el.textContent = ok ? '✅ Super ausgesprochen!' : '🎤 Noch einmal'; };
+
+/* --- Spiele --- */
+const GAMES = [
+  ['balloon', '🎈', 'Ballon-Jagd', 'Hör zu und zerplatz den richtigen', 5],
+  ['memo', '🃏', 'Paare finden', 'Bild und Wort gehören zusammen', 4],
+  ['blitz', '⚡', 'Blitzrunde', '60 Sekunden. Wie viele schaffst du?', 6],
+  ['slot', '🎰', 'Satz-Maschine', 'Dreh dir echte Sätze und sprich sie', 3],
+  ['find', '🔎', 'Insel-Suche', 'Mo ruft, du findest es', 4],
+  ['cinema', '🎧', 'Hörkino', 'Augen zu und zuhören, ideal am Abend', 3]
+];
+function vGames() {
+  const n = learnedList().length;
+  return `<h2>Spielplatz</h2><p class="soft">Gespielt wird mit deinen eigenen Wörtern. Was wackelt, kommt öfter dran.</p><div class="tiles">${GAMES.map(([id, ic, name, d, min]) => `<button class="gtile" data-act="${id}" ${n < min ? 'disabled' : ''}><span class="ico">${ic}</span><span class="grow"><b>${name}</b><small>${n < min ? '🔒 ab ' + min + ' Wörtern' : d}${S.best[id] ? ' · Rekord ' + S.best[id] : ''}</small></span></button>`).join('')}</div>`;
+}
+
+/* --- Reden --- */
+function vTalk() {
+  const allT = Object.keys(S.talk).length >= CH.length;
+  return `<h2>Gespräche</h2><p class="soft">⭐ antworten wählen · ⭐⭐ Sätze bauen · ⭐⭐⭐ frei sprechen oder schreiben</p><div class="tiles">${CH.map(c => { const done = chDone(c), s = S.talk[c.id] || 0; return `<button class="gtile" data-act="startTalk" data-id="${c.id}" ${done || s ? '' : 'disabled'}><span class="ico">${c.npc.face}</span><span class="grow"><b>${c.npc.name}</b><small>${done || s ? c.title + ' · ' + ('⭐'.repeat(s) || 'neu') : '🔒 lerne ' + (c.list.length - chLearned(c)) + ' Wörter im ' + c.zone}</small></span></button>`; }).join('')}
+    <button class="gtile" data-act="startTalk" data-id="final" ${allT ? '' : 'disabled'}><span class="ico">🛫</span><span class="grow"><b>${FINAL.name}</b><small>${allT ? (S.final ? '🎓 bestanden' : 'Die große Abschlussprüfung') : '🔒 nach allen 12 Gesprächen'}</small></span></button></div>
+    <button class="gtile" data-act="phrases"><span class="ico">📖</span><span class="grow"><b>Mein Satzbuch</b><small>${openPhrases().length} von ${PHRASES.length} Sätzen freigeschaltet</small></span></button>`;
+}
+
+/* ===== Blätter ===== */
+function openSheet(titleTxt, body) {
+  let s = $('#sheet');
+  if (!s) { s = document.createElement('div'); s.id = 'sheet'; document.body.appendChild(s); s.addEventListener('click', e => { if (e.target === s) closeSheet(); }); }
+  s.innerHTML = `<div class="panel" role="dialog" aria-modal="true" aria-label="${esc(titleTxt)}"><header><h2 class="grow">${esc(titleTxt)}</h2><button class="x" data-act="close" aria-label="Schließen">✕</button></header><div class="body">${body}</div></div>`;
+}
+function closeSheet() { const s = $('#sheet'); if (s) s.remove(); }
+ACT.close = () => closeSheet();
+
+const phraseLine = (p, open) => open ? `<div class="line">${spk(p.en, 's')}<div class="grow"><b lang="en">${esc(p.en)}</b><span class="soft">${esc(p.de)}</span></div></div>` : '';
+const glueHTML = () => `<div class="card col"><h3>🧩 Klebewörter</h3><p class="soft small">Diese kleinen Wörter halten Sätze zusammen. Tipp sie an.</p><div class="row">${GLUE.map(([en, de]) => `<button class="tile" style="font-size:1rem" data-say="${en.replace(' / ', ', ')}"><span lang="en">${en}</span><br><small class="soft">${de}</small></button>`).join('')}</div></div>`;
+ACT.phrases = () => openSheet('Mein Satzbuch', `<p class="soft">Jeder Satz öffnet sich, sobald du seine Wörter kennst.</p>${glueHTML()}${CH.map(c => { const l = c.ph.filter(phraseOpen); return l.length ? `<h3>${c.icon} ${c.title} <small class="soft">${l.length}/${c.ph.length}</small></h3><div class="list">${l.map(p => phraseLine(p, true)).join('')}</div>` : ''; }).join('') || '<p>Lerne deine erste Runde, dann stehen hier deine Sätze.</p>'}`);
+
+ACT.chapter = el => chapterSheet(el.dataset.id);
+function chapterSheet(id) {
+  const c = CH.find(x => x.id === id), k = chLearned(c), open = chOpen(c), done = chDone(c), cur = curCh();
+  openSheet(c.icon + ' ' + c.title, `<p>${c.story}</p><div class="bar"><i style="width:${k / c.list.length * 100}%"></i></div>
+    <div class="row">${cur && cur.id === id ? '<button class="btn sun" data-act="lesson">🔑 Weiterlernen</button>' : ''}
+    ${done || S.talk[id] ? `<button class="btn" data-act="startTalk" data-id="${id}">💬 ${c.npc.name}</button>` : ''}
+    ${done ? `<button class="btn ghost" data-act="practice" data-id="${id}">🔁 Üben</button>` : `<button class="btn ghost" data-act="test" data-id="${id}">🚀 Kann ich schon! (Test)</button>`}</div>
+    ${!open ? '<p class="soft">Diese Insel öffnet sich, wenn die vorherige fertig ist. Mit dem Test kannst du abkürzen.</p>' : ''}
+    <h3>Wörter</h3><div class="words">${c.list.map(w => learned(w.id) ? `<button class="w" data-act="obj" data-id="${w.id}">${pic(w)}<b lang="en">${esc(w.en)}</b><small>${esc(w.de)}</small>${strength(w.id)}</button>` : `<div class="w">${pic(w, 'sil')}<b>?</b><small>wartet</small></div>`).join('')}</div>
+    ${k ? `<div class="card col"><h3>💡 Superkraft: ${c.tip.title}</h3><p>${c.tip.text}</p><div class="list">${c.tip.ex.map(e => `<div class="line">${spk(e, 's')}<b lang="en">${esc(e)}</b></div>`).join('')}</div></div>
+    <div class="card col"><h3>🌍 Echt-Mission</h3><p>${c.mission}</p>${S.mission[id] ? '<b>✅ Geschafft!</b>' : `<button class="btn mini" data-act="mission" data-id="${id}">Hab ich gemacht! +25 🪙</button>`}</div>
+    <h3>Sätze</h3><div class="list">${c.ph.map(p => phraseLine(p, phraseOpen(p))).join('') || '<p class="soft">Noch keine.</p>'}</div>` : ''}`);
+}
+ACT.mission = el => { S.mission[el.dataset.id] = dayKey(); S.coins += 25; save(); sfx('fan'); confetti(); checkBadges(); chapterSheet(el.dataset.id); render(TAB, true); };
+
+ACT.me = () => meSheet();
+function meSheet() {
+  const n = learnedList().length, into = n % 20;
+  openSheet('Mein Mo', `<div class="col center" style="align-items:center">${mo('happy', 150)}<h3>Level ${level()} · ${title()}</h3><div class="bar" style="width:100%"><i style="width:${into * 5}%"></i></div><p class="soft">Noch ${20 - into} Wörter bis zum nächsten Level · 🪙 ${S.coins}</p></div>
+    <h3>Anziehen</h3><div class="shop">${HATS.map(([id, name, cost, ic]) => { const own = !id || S.owned.includes(id); return `<button class="item ${S.hat === id ? 'on' : ''} ${own || S.coins >= cost ? '' : 'off'}" data-act="hat" data-id="${id}"><span class="big">${ic}</span>${name}<small>${own ? (S.hat === id ? 'an' : 'dein') : '🪙 ' + cost}</small></button>`; }).join('')}</div>
+    <h3>Für deine Insel</h3><div class="shop">${DECO.map(([ic, name, cost]) => { const own = S.deco.includes(ic); return `<button class="item ${own ? 'on' : S.coins >= cost ? '' : 'off'}" data-act="deco" data-id="${ic}" ${own ? 'disabled' : ''}><span class="big">${ic}</span>${name}<small>${own ? 'steht!' : '🪙 ' + cost}</small></button>`; }).join('')}</div>
+    <h3>Insel-Pass</h3><div class="shop">${CH.map(c => `<div class="item ${S.talk[c.id] ? 'on' : 'off'}"><span class="big">${c.icon}</span>${c.title}<small>${S.talk[c.id] ? '⭐'.repeat(S.talk[c.id]) : 'offen'}</small></div>`).join('')}</div>
+    <h3>Abzeichen</h3><div class="shop">${BADGES.map(([id, ic, name]) => `<div class="item ${S.badges.includes(id) ? 'on' : 'off'}"><span class="big">${ic}</span>${name}</div>`).join('')}</div>
+    ${S.final ? '<button class="btn sun" data-act="cert">🎓 Meine Urkunde</button>' : ''}`);
+}
+ACT.hat = el => { const [id, , cost] = HATS.find(h => h[0] === el.dataset.id); if (id && !S.owned.includes(id)) { if (S.coins < cost) return toast('Noch ' + (cost - S.coins) + ' Münzen sammeln!'); S.coins -= cost; S.owned.push(id); sfx('fan'); confetti(40); } S.hat = id; save(); const b = $('#sheet .body'), y = b.scrollTop; meSheet(); $('#sheet .body').scrollTop = y; render(TAB, true); };
+ACT.deco = el => { const d = DECO.find(x => x[0] === el.dataset.id); if (S.coins < d[2]) return toast('Noch ' + (d[2] - S.coins) + ' Münzen sammeln!'); S.coins -= d[2]; S.deco.push(d[0]); save(); sfx('fan'); confetti(40); const y = $('#sheet .body').scrollTop; meSheet(); $('#sheet .body').scrollTop = y; render(TAB, true); };
+
+ACT.settings = () => settingsSheet();
+function settingsSheet() {
+  const seg = (key, opts, val) => `<div class="seg">${opts.map(([v, n]) => `<button data-act="setv" data-k="${key}" data-v="${v}" aria-pressed="${String(val) === String(v)}">${n}</button>`).join('')}</div>`;
+  const en = voices.filter(v => /^en/i.test(v.lang) && !BAD_VOICES.test(v.name));
+  openSheet('Einstellungen', `
+    <div class="setting"><label for="sname"><b>Name</b></label><input id="sname" class="field" style="max-width:220px;font-size:1.1rem;padding:8px" maxlength="20" value="${esc(S.name)}"></div>
+    <div class="setting"><b>Runden pro Tag</b>${seg('goal', [[1, 'Gemütlich 1'], [2, 'Normal 2'], [4, 'Turbo 4']], S.goal)}</div>
+    <div class="setting"><b>Neue Wörter pro Runde</b>${seg('size', [[3, '3'], [5, '5'], [7, '7']], S.size)}</div>
+    <div class="setting"><b>Aussprache</b>${seg('accent', [['GB', '🇬🇧 Britisch'], ['US', '🇺🇸 Amerikanisch']], S.set.accent)}</div>
+    ${en.length ? `<div class="setting"><label for="svoice"><b>Stimme</b></label><select id="svoice"><option value="">Automatisch</option>${en.map(v => `<option value="${esc(v.name)}" ${v.name === S.set.voice ? 'selected' : ''}>${esc(v.name)} (${esc(v.lang)})</option>`).join('')}</select></div>` : ''}
+    <div class="setting"><b>Sprechtempo</b>${seg('rate', [[0.75, 'Ruhig'], [0.9, 'Normal'], [1.05, 'Flott']], S.set.rate)}</div>
+    <div class="setting"><b>Geräusche</b>${seg('sound', [[true, 'An'], [false, 'Aus']], S.set.sound)}</div>
+    <div class="setting"><b>Mikrofon-Übungen</b>${SR ? seg('mic', [[true, 'An'], [false, 'Aus']], S.set.mic) : '<span class="soft">hier nicht verfügbar, du bewertest dich selbst</span>'}</div>
+    <button class="btn ghost" data-say="Hello! I am Mo. Can you hear me?">🔊 Stimme testen</button>
+    <p class="small soft">Hörst du nichts? Prüf die Lautstärke und den Stummschalter. Bessere englische Stimmen lädst du am iPad unter Einstellungen → Bedienungshilfen → Gesprochene Inhalte → Stimmen.</p>
+    <button class="btn" data-act="parents">👩‍🏫 Für Eltern & Lehrkräfte</button>
+    <div class="row"><button class="btn mini ghost" data-act="backup">💾 Sichern / Übertragen</button><button class="btn mini ghost" data-act="reset">Alles löschen</button></div>`);
+  $('#sname').addEventListener('change', e => { S.name = e.target.value.trim().slice(0, 20); save(); render(TAB, true); });
+  const sv = $('#svoice'); if (sv) sv.addEventListener('change', e => { S.set.voice = e.target.value; save(); speak('Hello! This is my voice.'); });
+}
+ACT.setv = el => {
+  const k = el.dataset.k; let v = el.dataset.v; v = v === 'true' ? true : v === 'false' ? false : isNaN(+v) ? v : +v;
+  if (k === 'goal' || k === 'size') S[k] = v; else S.set[k] = v;
+  if (k === 'accent') { S.set.voice = ''; speak('Hello, my friend!'); }
+  if (k === 'rate') speak('Hello, my friend!');
+  if (k === 'mic') micBlocked = false;
+  save(); const y = $('#sheet .body').scrollTop; settingsSheet(); $('#sheet .body').scrollTop = y; render(TAB, true);
+};
+ACT.backup = () => {
+  const code = btoa(unescape(encodeURIComponent(JSON.stringify(S))));
+  openSheet('Sichern & übertragen', `<p>Dieser Code ist dein ganzer Fortschritt. Kopier ihn und füg ihn auf einem anderen Gerät unten ein.</p><textarea id="bcode" readonly>${code}</textarea><button class="btn mini" data-act="copy">Code kopieren</button><h3>Code einspielen</h3><textarea id="bin" placeholder="Code hier einfügen"></textarea><button class="btn mini ghost" data-act="restore">Fortschritt ersetzen</button>`);
+};
+ACT.copy = () => { const t = $('#bcode'); const fb = () => { t.focus(); t.select(); toast('Markiert. Bitte selbst kopieren.'); }; try { navigator.clipboard.writeText(t.value).then(() => toast('Kopiert ✅'), fb); } catch (e) { fb(); } };
+ACT.restore = () => { try { const o = JSON.parse(decodeURIComponent(escape(atob($('#bin').value.trim())))); if (!adopt(o)) throw 0; save(); closeSheet(); boot(); toast('Fortschritt geladen ✅'); } catch (e) { toast('Der Code ist unvollständig. Bitte ganz kopieren.'); } };
+ACT.reset = () => openSheet('Wirklich alles löschen?', `<p>Wörter, Münzen, Sterne und Abzeichen sind dann weg.</p><button class="btn wide" data-act="close">Nein, behalten</button><button class="btn ghost wide" data-act="reallyReset">Ja, alles löschen</button>`);
+ACT.reallyReset = () => { S = fresh(); save(); closeSheet(); TAB = 'home'; boot(); };
+
+ACT.parents = () => openSheet('Für Eltern & Lehrkräfte', `
+  <div class="card col"><h3>Was die App leisten kann</h3><p>${WORDS.length} Kernwörter, ein paar Klebewörter (the, is, it …) und ${PHRASES.length} Alltagssätze für den Einstieg. Wer sie durcharbeitet, kann grüßen, sich vorstellen, nachfragen, bestellen, bezahlen, nach dem Weg fragen und Hilfe holen. Fließendes Englisch braucht danach viel mehr Wörter, viel Zuhören und echte Gespräche.</p></div>
+  <div class="card col"><h3>So wird gelernt</h3>
+  <p><b>Erst raten.</b> Vor jeder neuen Vokabel wird geraten. Das schafft Neugier, Fehler sind erlaubt.</p>
+  <p><b>Abrufen statt nur ansehen.</b> Fast jede Aufgabe verlangt, das Wort aus dem Gedächtnis zu holen, mit wachsender Schwierigkeit: erkennen, auswählen, schreiben, sprechen, Satz bauen.</p>
+  <p><b>Verteilt wiederholen.</b> Abstände von 4 Stunden, 1, 2, 4, 8, 16 und 40 Tagen. Nach Fehlern wird der Abstand kürzer. Der Nebel auf der Insel zeigt, was fällig ist.</p>
+  <p><b>Gemischt üben.</b> Neue und alte Wörter wechseln sich ab.</p>
+  <p><b>Bild, Klang, Merk-Brücke, Mund.</b> Mehrere Wege führen zum selben Wort. Eigene Eselsbrücken sind möglich.</p>
+  <p><b>Anwenden.</b> Gespräche am Ende jeder Insel und kleine Missionen im echten Leben.</p></div>
+  <div class="card col"><h3>Fair zum Kind</h3><p>Keine Werbung, keine Käufe, keine Leben, die ausgehen. Ein Pausentag bricht die Serie nicht. Nach dem Tagesziel darf Schluss sein. Münzen gibt es nur fürs Lernen.</p></div>
+  <div class="card col"><h3>Tipp</h3><p>Zwei kurze Runden am Tag, eine davon am Abend, sind besser als eine lange Sitzung am Wochenende. Sprecht die Sätze gemeinsam.</p><p class="small soft">Die Lautschrift ist eine Hilfe für deutschsprachige Anfänger. Maßgeblich ist die Sprachausgabe. Die Mikrofon-Prüfung hängt vom Gerät ab und ersetzt kein menschliches Ohr.</p></div>`);
+
+ACT.sos = () => openSheet('SOS-Karte', `<p class="soft">Tipp auf einen Satz: Er wird groß gezeigt und vorgelesen. Du kannst ihn auch jemandem hinhalten.</p>${SOS.map(([n, ic, l]) => `<h3>${ic} ${n}</h3><div class="list">${l.map(([en, de]) => `<button class="line" data-act="sosbig" data-en="${esc(en)}" data-de="${esc(de)}"><span style="font-size:1.4rem">🔊</span><span class="grow"><b lang="en">${esc(en)}</b><span class="soft">${esc(de)}</span></span></button>`).join('')}</div>`).join('')}<p class="small soft">Europaweiter Notruf: 112. In Großbritannien auch 999, in den USA 911.</p>`);
+ACT.sosbig = el => { const d = document.createElement('div'); d.className = 'sosbig'; d.innerHTML = `<div class="en" lang="en">${esc(el.dataset.en)}</div><p class="soft lead">${esc(el.dataset.de)}</p><div class="row">${spk(el.dataset.en, 'xl')}${spkSlow(el.dataset.en)}</div><button class="btn ghost" data-act="sosclose">Zurück</button>`; document.body.appendChild(d); speak(el.dataset.en); };
+ACT.sosclose = el => el.closest('.sosbig').remove();
+
+/* ===== Willkommen ===== */
+function onboarding(step) {
+  const app = $('#app');
+  const screens = [
+    () => `${mo('happy', 170, '')}<h2 style="font-size:2.6rem">Wortinsel</h2><div class="bubble" lang="en">Hello! I am Mo.</div><p class="lead">Hallo! Ich bin Mo. Ich bringe dir das Englisch bei, mit dem du durch den Alltag kommst.</p><button class="btn sun big" data-act="onb" data-s="1">👋 Hello, Mo!</button>`,
+    () => `${mo('wow', 130, '')}<div class="bubble" lang="en">What is your name?</div><p class="lead">Wie heißt du?</p><input id="oname" class="field" maxlength="20" placeholder="Dein Name" autocomplete="off" value="${esc(S.name)}"><button class="btn big" data-act="onb" data-s="2">Weiter</button>`,
+    () => `${mo('sad', 120, '')}<h2>Oh nein, Nebel!</h2><p class="lead">Er hat alle Wörter meiner Insel verschluckt. <br>Jedes Wort, das du lernst, bringt ein Stück zurück.</p><div class="row" style="justify-content:center;font-size:2.4rem">☁️ ➜ 🔑 ➜ 🏝️</div><p><b>${WORDS.length} Wörter. 12 Inseln. Dein Englisch für den Alltag.</b></p><p class="soft">Wie viele Runden pro Tag? Eine dauert ungefähr 5 Minuten.</p><div class="row" style="justify-content:center"><button class="btn ghost" data-act="onbGo" data-g="1">🐢 1 Runde</button><button class="btn sun big" data-act="onbGo" data-g="2">🐇 2 Runden</button><button class="btn ghost" data-act="onbGo" data-g="4">🚀 4 Runden</button></div>`
+  ];
+  app.innerHTML = `<div class="onb" style="grid-row:1/-1;grid-column:1/-1"><div class="stage">${screens[step]()}</div></div>`;
+}
+ACT.onb = el => { const s = +el.dataset.s; if (s === 1) speak('Hello! I am Mo. What is your name?'); if (s === 2) { S.name = $('#oname').value.trim().slice(0, 20); if (S.name) speak('Nice to meet you, ' + S.name + '!'); } sfx('tap'); onboarding(s); };
+ACT.onbGo = el => { S.goal = +el.dataset.g; S.started = true; save(); boot(); startLesson({ first: true }); };
+
+/* ===== Klicks ===== */
+document.addEventListener('click', e => {
+  const s = e.target.closest('[data-say]');
+  if (s) { speak(s.dataset.say, { slow: !!s.dataset.slow, el: s }); return; }
+  const a = e.target.closest('[data-act]');
+  if (a && !a.disabled && ACT[a.dataset.act]) ACT[a.dataset.act](a, e);
+});
+
+/* ===== Overlay ===== */
+let cleanups = [], layerToken = 0;
+function openLayer(onExit) {
+  closeSheet(); stopLayerTasks();
+  let l = $('#layer');
+  if (!l) { l = document.createElement('div'); l.id = 'layer'; document.body.appendChild(l); }
+  l.innerHTML = '<div class="lhead"><button class="x" data-act="exit" aria-label="Beenden">✕</button><div class="grow" id="lmid"></div><div id="lright" class="combo"></div></div><div class="lbody" id="lbody"></div><div class="lfoot" id="lfoot"></div>';
+  l.onExit = onExit || null;
+  $('#app').inert = true;
+  return { body: $('#lbody'), foot: $('#lfoot'), mid: $('#lmid'), right: $('#lright'), token: ++layerToken };
+}
+function stopLayerTasks() { cleanups.forEach(f => f()); cleanups = []; layerToken++; hush(); }
+function closeLayer() { stopLayerTasks(); const l = $('#layer'); if (l) l.remove(); $('#app').inert = false; render(TAB); checkBadges(); }
+const later = (fn, ms) => { const t = setTimeout(fn, ms); cleanups.push(() => clearTimeout(t)); return t; };
+ACT.exit = () => { const l = $('#layer'); if (l && l.onExit) l.onExit(); else closeLayer(); };
+ACT.leave = () => { closeSheet(); closeLayer(); };
+ACT.quit = () => closeLayer();
+const stage = (body, html, cls = '') => { body.innerHTML = `<div class="stage ${cls}">${html}</div>`; body.scrollTop = 0; return body.firstElementChild; };
+const praise = () => pickOne(['Super!', 'Great!', 'Perfect!', 'Well done!', 'Yes!', 'Awesome!', 'Genau!', 'Stark!']);
+
+/* ===== Auswahl-Hilfen ===== */
+function distract(w, n) {
+  const same = shuffle(CH[w.c].list.filter(x => x !== w));
+  const pool = [...same.filter(x => learned(x.id)), ...same.filter(x => !learned(x.id)), ...shuffle(WORDS.filter(x => x.c !== w.c))];
+  const out = [], seen = new Set([w.pic, w.de, w.en]);
+  for (const x of pool.slice(0, 12).sort(() => Math.random() - .5).concat(pool)) { if (out.length >= n) break; if (seen.has(x.pic) || seen.has(x.de) || seen.has(x.en)) continue; seen.add(x.pic); seen.add(x.de); seen.add(x.en); out.push(x); }
+  return out;
+}
+const reviewType = w => {
+  const lv = S.words[w.id] ? S.words[w.id].lv : 1;
+  if (lv <= 1) return pickOne(['hear', 'pick']);
+  if (lv === 2) return pickOne(['hear', 'pick', 'spell']);
+  if (lv === 3) return pickOne(['spell', 'pick', 'say']);
+  if (lv === 4) return pickOne(['say', 'spell', 'type']);
+  return pickOne(['type', 'say']);
+};
+const tokens = s => s.split(' ');
+function sentenceDistractors(en, n) { const have = new Set(tokens(norm(en))); const pool = shuffle(openPhrases().concat(PHRASES.slice(0, 30)).flatMap(p => tokens(p.en))).filter(t => !have.has(norm(t))); return [...new Set(pool)].slice(0, n); }
+/* Bausteine antippen: Satz zusammensetzen */
+function builder(host, answer, extra, onCheck) {
+  const all = shuffle([...tokens(answer), ...extra]);
+  host.innerHTML = `<div class="answerline" aria-live="polite"></div><div class="chips">${all.map((t, i) => `<button class="tile" data-i="${i}" lang="en">${esc(t)}</button>`).join('')}</div><button class="btn wide" style="max-width:360px" disabled>Prüfen</button>`;
+  const line = $('.answerline', host), chips = $$('.chips .tile', host), ok = $('.btn', host), chosen = [];
+  const draw = () => { line.innerHTML = chosen.map(i => `<button class="tile" data-r="${i}" lang="en">${esc(all[i])}</button>`).join(''); chips.forEach(c => c.disabled = chosen.includes(+c.dataset.i)); ok.disabled = !chosen.length; };
+  chips.forEach(c => c.onclick = () => { chosen.push(+c.dataset.i); sfx('tap'); speak(all[+c.dataset.i].replace(/[.,!?]/g, '')); draw(); });
+  line.onclick = e => { const b = e.target.closest('[data-r]'); if (b) { chosen.splice(chosen.indexOf(+b.dataset.r), 1); draw(); } };
+  ok.onclick = () => onCheck(norm(chosen.map(i => all[i]).join(' ')) === norm(answer), host);
+}
+
+/* ===== Lektion ===== */
+let L = null;
+function startLesson(opt = {}) {
+  let kind = opt.kind || 'new', news = [], items = [];
+  if (kind === 'new') { news = nextNew(opt.first ? 3 : S.size); if (!news.length) kind = 'review'; }
+  const it = (t, w, x = {}) => Object.assign({ t, w }, x);
+  if (kind === 'new') {
+    const old = dueList().concat(shuffle(learnedList().filter(w => !isDue(w.id)))).filter(w => !news.includes(w)).slice(0, Math.min(5, news.length + 1));
+    // Neue Wörter versetzt einführen: Abstand zwischen den Abrufen wächst
+    const plan = [];
+    news.forEach((w, i) => {
+      plan.push([i * 4, it('guess', w)], [i * 4 + .1, it('card', w)]);
+      plan.push([i * 4 + (i ? 2.5 : 4.5), it('hear', w)]);
+      plan.push([i * 4 + (i ? 7.5 : 8.5), it('pick', w)]);
+    });
+    old.forEach((w, i) => plan.push([i * 4.3 + 5.2, it(reviewType(w), w, { review: true })]));
+    items = plan.sort((a, b) => a[0] - b[0]).map(p => p[1]);
+    if (news.length >= 3) items.push({ t: 'match', set: news });
+    shuffle(news).slice(0, 3).forEach(w => items.push(it(opt.first ? 'say' : 'spell', w)));
+    if (!opt.first) shuffle(news).slice(0, 2).forEach(w => items.push(it('say', w)));
+    // Sätze, die genau durch diese Runde möglich werden
+    const willKnow = id => learned(id) || news.some(w => w.id === id);
+    shuffle(PHRASES.filter(p => p.need.every(willKnow) && news.some(w => p.need.includes(w.id)))).sort((a, b) => b.need.length - a.need.length).slice(0, 2).forEach(p => items.push({ t: 'sentence', p }));
+  } else if (kind === 'review') {
+    const set = (opt.ids ? opt.ids.map(id => W[id]) : dueList().concat(shuffle(learnedList().filter(w => !isDue(w.id))))).slice(0, 12);
+    if (!set.length) return toast('Lerne zuerst ein paar Wörter.');
+    items = shuffle(set).map(w => it(reviewType(w), w, { review: true }));
+    if (set.length >= 4) items.splice(Math.floor(items.length / 2), 0, { t: 'match', set: shuffle(set).slice(0, 5) });
+    shuffle(openPhrases().filter(p => p.need.some(id => set.some(w => w.id === id)))).slice(0, 2).forEach(p => items.push({ t: Math.random() < .5 ? 'cloze' : 'sentence', p }));
+  } else if (kind === 'test') {
+    items = shuffle(CH.find(c => c.id === opt.ch).list).slice(0, 10).map((w, i) => it(i % 2 ? 'hear' : i % 4 ? 'pick' : 'type', w));
+  }
+  const ui = openLayer(() => openSheet('Pause machen?', '<p>Was du schon richtig hattest, bleibt gespeichert.</p><button class="btn wide" data-act="close">Weiterlernen</button><button class="btn ghost wide" data-act="leave">Runde beenden</button>'));
+  L = { kind, news, items, i: 0, ui, combo: 0, right: 0, wrong: 0, coins: 0, ch: opt.ch, before: new Set(openPhrases().map(p => p.i)), maxPct: 0 };
+  ui.mid.innerHTML = '<div class="bar"><i></i></div>';
+  show();
+}
+ACT.lesson = () => startLesson({ first: !learnedList().length });
+ACT.rescue = () => startLesson({ kind: 'review' });
+ACT.practice = el => startLesson({ kind: 'review', ids: shuffle(CH.find(c => c.id === el.dataset.id).list).map(w => w.id) });
+ACT.test = el => startLesson({ kind: 'test', ch: el.dataset.id });
+
+function show() {
+  if (L.i >= L.items.length) return L.kind === 'test' ? finishTest() : finish();
+  const item = L.items[L.i], ui = L.ui;
+  L.locked = false; ui.foot.className = 'lfoot'; ui.foot.innerHTML = '';
+  L.maxPct = Math.max(L.maxPct, L.i / L.items.length * 100);
+  $('.bar i', ui.mid).style.width = L.maxPct + '%';
+  ui.right.textContent = (L.combo >= 2 ? '⚡' + L.combo + '  ' : '') + '🪙' + L.coins;
+  EX[item.t](item, ui);
+}
+function next() { L.i++; show(); }
+function done(item, ok, info = {}) {
+  if (L.locked) return; L.locked = true;
+  const w = item.w, bet = info.bet;
+  if (w && L.kind !== 'test') {
+    // Neue Wörter steigen in dieser Runde nur auf Stufe 1, Fehler kosten sie nichts
+    if (L.news.includes(w)) { if (ok && !learned(w.id)) srs(w.id, true); } else if (!item.retry || ok) srs(w.id, ok);
+  }
+  if (item.p && ok) S.correct++;
+  if (ok) { L.right++; L.combo++; const c = (bet ? 4 : 1) + (L.combo % 5 === 0 ? 3 : 0); L.coins += c; S.coins += c; sfx('ok', L.combo); if (L.combo % 5 === 0) { confetti(35); toast('⚡ ' + L.combo + ' in Folge! +3 🪙'); } }
+  else { L.wrong++; L.combo = 0; sfx('no'); if ((item.retry || 0) < 2 && L.kind !== 'test') L.items.splice(Math.min(L.items.length, L.i + 4), 0, Object.assign({}, item, { retry: (item.retry || 0) + 1 })); }
+  save();
+  const said = info.say || (item.p ? item.p.en : w ? w.en : '');
+  if (said && !info.silent) later(() => speak(said), ok ? 250 : 500);
+  const sol = info.solution || (item.p ? esc(item.p.en) : w ? `${esc(w.en)} = ${esc(w.de)}` : '');
+  const ui = L.ui; ui.foot.className = 'lfoot ' + (ok ? 'good' : 'bad');
+  ui.foot.innerHTML = `<div class="in"><div class="grow"><b style="font-size:1.2rem">${ok ? '✅ ' + (info.praise || praise()) : '💪 Fast! Das merken wir uns.'}</b><div lang="en">${ok && !info.showSol ? '' : sol}</div>${!ok && w ? `<div class="small">🧠 ${esc((S.words[w.id] && S.words[w.id].hook) || w.hook)}</div>` : ''}</div>${said ? spk(said, 's') : ''}<button class="btn ${ok ? '' : 'sun'}" id="weiter">Weiter ➜</button></div>`;
+  $$('button', L.ui.body).forEach(b => { if (!b.dataset.say) b.disabled = true; });
+  const here = L.i, tok = layerToken; let moved = false;
+  const go = () => { if (!moved && tok === layerToken && L.i === here) { moved = true; next(); } };
+  $('#weiter').onclick = go; $('#weiter').focus({ preventScroll: true });
+  if (ok && !info.showSol) later(go, Math.max(1400, 700 + said.length * 80));
+}
+const smallPic = w => `<div class="bigpic">${pic(w)}</div>`;
+const optHear = (w, opts) => `<div class="opts">${opts.map(o => `<button class="opt" data-id="${o.id}">${pic(o)}<small lang="de">${esc(o.de)}</small></button>`).join('')}</div>`;
+function wireOpts(el, item, correctId, info) {
+  $$('.opt', el).forEach(b => b.onclick = () => { if (L.locked) return; const ok = b.dataset.id === correctId; b.classList.add(ok ? 'ok' : 'no'); if (!ok) { const r = $(`.opt[data-id="${correctId}"]`, el); if (r) r.classList.add('ok'); } done(item, ok, info); });
+}
+
+const EX = {
+  guess(item, ui) {
+    const w = item.w, q = teaser(w), opts = shuffle([w, ...distract(w, 2)]);
+    const el = stage(ui.body, `<span class="tag">✨ Neues Wort. Rate einfach!</span><p class="lead" lang="en">${q.html}</p>
+      <div class="row" style="justify-content:center"><span class="en" lang="en">${esc(w.en)}</span>${spk(w.en)}</div><p class="soft">Was bedeutet das wohl? Falsch raten kostet nichts und hilft beim Merken.</p>
+      <div class="opts" style="grid-template-columns:repeat(3,minmax(0,1fr))">${opts.map(o => `<button class="opt" data-id="${o.id}">${pic(o)}<small lang="de">${esc(o.de)}</small></button>`).join('')}</div>`);
+    speak(w.en);
+    $$('.opt', el).forEach(b => b.onclick = () => { if (L.locked) return; L.locked = true; const ok = b.dataset.id === w.id; b.classList.add(ok ? 'ok' : 'no'); $(`.opt[data-id="${w.id}"]`, el).classList.add('ok'); sfx(ok ? 'ok' : 'tap'); if (ok) { L.coins += 2; S.coins += 2; toast('🔮 Gut geraten! +2 🪙'); } const tok = layerToken; later(() => { if (tok === layerToken) next(); }, 1100); });
+  },
+  card(item, ui) {
+    const w = item.w; rec(w.id);
+    stage(ui.body, `<div class="bigpic" style="animation:popin .5s">${pic(w)}</div>
+      <div class="row" style="justify-content:center"><span class="en" lang="en">${esc(w.en)}</span>${spk(w.en)}${spkSlow(w.en)}</div>
+      <div class="row" style="justify-content:center"><span class="say">sprich: ${w.say}</span><span class="lead">${esc(w.de)}</span></div>
+      ${hookHTML(w)}<div class="ex">${spk(w.ex, 's')}<div class="grow"><b lang="en">${esc(w.ex)}</b><br><span class="soft">${esc(w.exde)}</span></div></div>`);
+    ui.foot.innerHTML = `<div class="in"><button class="btn ghost" id="mic">${micOn() ? '🎤 Sprich nach' : '🗣️ Sag es laut!'}</button><button class="btn sun" id="weiter">Gemerkt ➜</button></div>`;
+    speak(w.en);
+    $('#weiter').onclick = () => next();
+    $('#mic').onclick = async e => {
+      const b = e.currentTarget;
+      if (!micOn()) { b.disabled = true; await speak(w.en, { slow: true }); b.textContent = '👂 Jetzt du …'; const tok = layerToken; later(() => { if (tok === layerToken) { b.textContent = '✅ Stark! +1 🪙'; S.coins++; L.coins++; S.spoken++; save(); sfx('ok'); } }, 1800); return; }
+      b.textContent = '👂 Ich höre …'; const tok = layerToken, a = await listen(); if (tok !== layerToken || !b.isConnected) return;
+      if (a === null) { b.textContent = '🗣️ Sag es laut!'; toast('Mikrofon geht hier nicht. Sprich einfach laut mit.'); return; }
+      if (heardMatches(a, w.en)) { b.textContent = '✅ Perfekt!'; b.disabled = true; S.coins += 2; L.coins += 2; S.spoken++; save(); sfx('ok'); } else b.textContent = '🎤 Noch einmal';
+    };
+  },
+  hear(item, ui) {
+    const w = item.w, el = stage(ui.body, `<span class="tag">👂 Was hörst du?</span><div class="row" style="justify-content:center">${spk(w.en, 'xl')}${spkSlow(w.en)}</div>${optHear(w, shuffle([w, ...distract(w, 3)]))}`);
+    wireOpts(el, item, w.id); speak(w.en);
+    if (!synth) $('.tag', el).textContent = 'Welches Bild ist „' + w.en + '“?';
+  },
+  pick(item, ui) {
+    const w = item.w, el = stage(ui.body, `<span class="tag">Wie heißt das auf Englisch?</span>${smallPic(w)}<p class="lead">${esc(w.de)}</p><div class="opts">${shuffle([w, ...distract(w, 3)]).map(o => `<button class="opt" data-id="${o.id}" lang="en">${esc(o.en)}</button>`).join('')}</div>`);
+    wireOpts(el, item, w.id);
+  },
+  spell(item, ui) {
+    const w = item.w, chars = [...w.en], fixed = c => c === ' ' || c === '-';
+    const need = chars.filter(c => !fixed(c));
+    const el = stage(ui.body, `<span class="tag">🧱 Bau das Wort</span>${smallPic(w)}<div class="row" style="justify-content:center"><span class="lead">${esc(w.de)}</span>${spk(w.en, 's')}</div>
+      <div class="slots" lang="en">${chars.map(c => c === ' ' ? '<span class="slot space"></span>' : `<span class="slot">${c === '-' ? '-' : ''}</span>`).join('')}</div>
+      <div class="letters">${shuffle(need).map(c => `<button class="tile" data-c="${esc(c)}">${esc(c)}</button>`).join('')}</div><button class="btn mini ghost" id="peek">💡 Buchstabe zeigen</button>`);
+    const slots = $$('.slot:not(.space)', el).filter((s, i) => s.textContent !== '-'); let p = 0, miss = 0;
+    const put = btn => { slots[p].textContent = need[p]; btn.disabled = true; p++; sfx('tap'); if (p === need.length) done(item, miss <= 1); };
+    $$('.letters .tile', el).forEach(b => b.onclick = () => { if (L.locked) return; if (b.dataset.c.toLowerCase() === need[p].toLowerCase()) put(b); else { miss++; sfx('no'); b.style.animation = 'shake .4s'; setTimeout(() => b.style.animation = '', 420); if (miss >= 4) done(item, false); } });
+    $('#peek', el).onclick = () => { if (L.locked) return; const b = $$('.letters .tile', el).find(b => !b.disabled && b.dataset.c.toLowerCase() === need[p].toLowerCase()); miss++; if (b) put(b); };
+  },
+  type(item, ui) {
+    const w = item.w; let bet = false;
+    const el = stage(ui.body, `<span class="tag">✍️ Aus dem Kopf schreiben</span>${smallPic(w)}<p class="lead">${esc(w.de)}</p>
+      <input class="field" id="inp" lang="en" autocomplete="off" autocapitalize="off" autocorrect="off" spellcheck="false" placeholder="auf Englisch …" aria-label="Englisches Wort">
+      <button class="bet" aria-pressed="false">🎯 Ich bin mir sicher: vierfache Münzen</button>
+      <div class="row" style="justify-content:center"><button class="btn" id="chk">Prüfen</button><button class="btn ghost" id="dunno">Weiß ich noch nicht</button></div>`);
+    $('.bet', el).onclick = e => { bet = !bet; e.currentTarget.setAttribute('aria-pressed', bet); };
+    const check = () => { const v = norm($('#inp', el).value); if (!v || L.locked) return; const t = norm(w.en), ok = v === t || (t.length >= 5 && lev(v, t) === 1); done(item, ok, { bet, showSol: ok && v !== t, praise: v !== t ? 'Fast perfekt! Achte auf die Schreibweise:' : '' }); };
+    $('#chk', el).onclick = check; $('#inp', el).onkeydown = e => { if (e.key === 'Enter') check(); };
+    $('#dunno', el).onclick = () => done(item, false);
+  },
+  say(item, ui) {
+    const w = item.w;
+    const el = stage(ui.body, `<span class="tag">🗣️ Sag es auf Englisch</span>${smallPic(w)}<p class="lead">${esc(w.de)}</p><div class="col" id="sayarea" style="align-items:center"></div>`);
+    const area = $('#sayarea', el);
+    const selfMode = () => {
+      area.innerHTML = '<p class="soft">Sag das Wort laut. Dann hör nach.</p><button class="btn big sun" id="reveal">🔊 Gesagt! Nachhören</button>';
+      $('#reveal', area).onclick = () => { speak(w.en); area.innerHTML = `<div class="en" lang="en">${esc(w.en)}</div>${spk(w.en)}<p><b>Hattest du es richtig?</b></p><div class="row" style="justify-content:center"><button class="btn ghost" id="n">Noch nicht</button><button class="btn" id="y">Ja, genau so!</button></div>`; $('#y', area).onclick = () => { S.spoken++; done(item, true, { silent: true }); }; $('#n', area).onclick = () => done(item, false); };
+    };
+    if (!micOn()) return selfMode();
+    let tries = 0;
+    area.innerHTML = '<button class="spk xl" id="rec" aria-label="Sprechen">🎤</button><p class="soft" id="heard">Tippen und sprechen</p><button class="btn mini ghost" id="nomic">Ohne Mikrofon</button>';
+    $('#nomic', area).onclick = selfMode;
+    $('#rec', area).onclick = async e => {
+      const b = e.currentTarget, tok = layerToken; b.classList.add('playing'); b.disabled = true; $('#heard', area).textContent = 'Ich höre …';
+      const a = await listen(); if (tok !== layerToken || !b.isConnected || L.locked) return; b.classList.remove('playing'); b.disabled = false;
+      if (a === null) { toast('Mikrofon geht hier nicht.'); return selfMode(); }
+      if (heardMatches(a, w.en)) { S.spoken++; return done(item, true, { praise: 'Klasse Aussprache!' }); }
+      if (++tries >= 3) return selfMode();
+      $('#heard', area).textContent = a[0] ? 'Ich habe „' + a[0] + '“ gehört. Noch einmal!' : 'Nichts gehört. Noch einmal!'; speak(w.en, { slow: true });
+    };
+  },
+  sentence(item, ui) {
+    const p = item.p, el = stage(ui.body, `<span class="tag">🏗️ Bau den Satz</span>${mo('think', 90)}<p class="lead">„${esc(p.de)}“</p><div class="col" id="b" style="width:100%;align-items:center"></div>`);
+    builder($('#b', el), p.en, sentenceDistractors(p.en, 2), ok => done(item, ok, { showSol: true }));
+  },
+  cloze(item, ui) {
+    const p = item.p, w = W[pickOne(p.need)];
+    const html = esc(p.en).replace(new RegExp(wordRx({ en: esc(w.en) }).source, 'i'), (m, a) => a + '<span class="gap">___</span>');
+    const el = stage(ui.body, `<span class="tag">🧩 Welches Wort fehlt?</span><p class="en" lang="en" style="font-size:2rem">${html}</p><p class="soft lead">${esc(p.de)}</p><div class="opts one">${shuffle([w, ...distract(w, 2)]).map(o => `<button class="opt" data-id="${o.id}" lang="en">${esc(o.en)}</button>`).join('')}</div>`);
+    wireOpts(el, item, w.id, { say: p.en, solution: esc(p.en) });
+  },
+  match(item, ui) {
+    const set = item.set, el = stage(ui.body, `<span class="tag">🔗 Verbinde die Paare</span><div class="match"><div class="col">${shuffle(set).map(w => `<button class="opt" data-s="a" data-id="${w.id}">${pic(w)}<small>${esc(w.de)}</small></button>`).join('')}</div><div class="col">${shuffle(set).map(w => `<button class="opt" data-s="b" data-id="${w.id}" lang="en">${esc(w.en)}</button>`).join('')}</div></div>`);
+    let sel = null, found = 0, miss = 0;
+    $$('.opt', el).forEach(b => b.onclick = () => {
+      if (L.locked) return;
+      if (b.dataset.s === 'b') speak(W[b.dataset.id].en);
+      if (!sel || sel.dataset.s === b.dataset.s) { if (sel) sel.classList.remove('sel'); sel = b; b.classList.add('sel'); return; }
+      const a = sel; sel = null; a.classList.remove('sel');
+      if (a.dataset.id === b.dataset.id) { sfx('ok', found); [a, b].forEach(x => x.classList.add('ok', 'gone')); if (a.dataset.s === 'b') speak(W[a.dataset.id].en); if (++found === set.length) done({ t: 'match' }, true, { silent: true }); }
+      else { miss++; sfx('no'); [a, b].forEach(x => { x.classList.add('no'); setTimeout(() => x.classList.remove('no'), 450); }); }
+    });
+  }
+};
+
+/* ===== Abschluss ===== */
+const FACTS = [
+  '„I“ (ich) schreibt man im Englischen immer groß, auch mitten im Satz.',
+  'In England fahren die Autos links. Schau beim Überqueren zuerst nach rechts!',
+  'Engländer sagen sehr oft „sorry“, sogar wenn jemand anderes sie anrempelt.',
+  '„Cheers“ heißt in England auch einfach „danke“.',
+  '„How are you?“ ist oft nur ein Gruß. „Fine, thanks!“ reicht völlig.',
+  'Das englische „th“: Zungenspitze leicht an die oberen Zähne und pusten.',
+  'Das englische „w“ klingt wie ein kurzes „u“: „water“ = „uóter“.',
+  'Vorsicht Falle: „become“ heißt „werden“, nicht „bekommen“.',
+  'Vorsicht Falle: „gift“ heißt „Geschenk“.',
+  'Vorsicht Falle: „handy“ heißt „praktisch“. Das Handy heißt „phone“.',
+  'In den USA heißt die Toilette meist „restroom“ oder „bathroom“.',
+  'Die Rechnung heißt in Großbritannien „bill“, in den USA oft „check“.',
+  'Wenn dir ein Wort fehlt: zeig drauf und frag „What is this in English?“',
+  'Fehler beim Sprechen sind normal. Verstanden werden ist wichtiger als perfekt sein.'
+];
+function finish() {
+  const t = today(), perfect = L.wrong === 0 && L.right >= 5;
+  L.news.forEach(w => { if (!learned(w.id)) { const r = rec(w.id); r.lv = 1; r.due = Date.now() + IV[1]; } });
+  t.lessons++; markDay(); const bonus = 10 + (perfect ? 10 : 0); S.coins += bonus; L.coins += bonus; if (perfect) S.perfect++; save();
+  const fresh_ = openPhrases().filter(p => !L.before.has(p.i));
+  const ui = L.ui; ui.mid.innerHTML = '<div class="bar"><i style="width:100%"></i></div>'; ui.right.textContent = '🪙' + L.coins; ui.foot.className = 'lfoot';
+  $('#layer').onExit = null;
+  const foot = (txt, fn) => { ui.foot.innerHTML = `<div class="in"><button class="btn sun big" id="weiter">${txt}</button></div>`; $('#weiter').onclick = fn; };
+  const page1 = () => {
+    const words = L.news.length ? L.news : [...new Set(L.items.filter(i => i.w).map(i => i.w))];
+    const el = stage(ui.body, `${mo('wow', 120)}<h2>${perfect ? 'Fehlerfrei! 💯' : L.news.length ? 'Runde geschafft!' : 'Nebel vertrieben!'}</h2>
+      <p class="soft">${L.right} Treffer · +${L.coins} 🪙</p><p><b>${L.news.length ? 'Neu auf deiner Insel:' : 'Wieder klar und bunt:'}</b></p>
+      <div class="land" style="width:100%;max-width:560px;flex:none;grid-template-columns:repeat(${Math.min(5, words.length)},minmax(0,1fr))">${words.map((w, i) => `<button class="obj pop" style="animation-delay:${i * .22}s" data-say="${esc(w.en)}" aria-label="${esc(w.en)}">${pic(w)}</button>`).join('')}</div><p class="small soft">Tipp die Dinge an.</p>`);
+    confetti(); sfx('fan'); foot('Weiter ➜', fresh_.length ? page2 : page3);
+  };
+  const page2 = () => {
+    stage(ui.body, `<span class="tag">🦸 Neue Superkraft</span><h2>Das kannst du jetzt sagen:</h2><div class="list">${fresh_.slice(0, 6).map(p => phraseLine(p, true)).join('')}</div>${fresh_.length > 6 ? `<p class="soft">… und ${fresh_.length - 6} weitere im Satzbuch.</p>` : ''}<p class="soft">Hör dir einen Satz an und sprich ihn laut nach.</p>`);
+    speak(fresh_[0].en); foot('Weiter ➜', page3);
+  };
+  const page3 = () => {
+    const el = stage(ui.body, `<h2>Deine Schatzkiste</h2><button class="chest" aria-label="Kiste öffnen">🎁</button><p class="soft">Antippen!</p>`);
+    ui.foot.innerHTML = '';
+    $('.chest', el).onclick = () => { const c = 5 + rnd(16); S.coins += c; save(); sfx('fan'); confetti(60); stage(ui.body, `<div class="chest">💰</div><h2>+${c} Münzen</h2><div class="hook"><span style="font-size:1.4rem">🔍</span><div><b>Entdeckung</b><br>${pickOne(FACTS)}</div></div>`); ui.right.textContent = '🪙' + (L.coins + c); foot('Weiter ➜', page4); };
+  };
+  const page4 = () => {
+    const nw = nextNew(1)[0], tr = talkReady(), goal = today().lessons >= S.goal;
+    const q = nw && teaser(nw);
+    stage(ui.body, `${goal ? `${mo('happy', 90)}<h2>Tagesziel erreicht! 🌟</h2><p class="soft">Du darfst stolz aufhören. Dein Gehirn sortiert die Wörter im Schlaf weiter.</p>` : ''}
+      ${tr ? `<div class="card col" style="align-items:center"><div style="font-size:4rem">${tr.npc.face}</div><h3>${tr.npc.name} möchte mit dir reden!</h3><p class="soft">Du kennst jetzt alle Wörter dieser Insel.</p></div>` : nw ? `<div class="mystery">${pic(nw, 'sil')}</div><p>Im Nebel wartet schon das nächste Wort …</p><p class="lead" lang="en">„${q.html}“</p><p class="soft">${esc(q.de)}</p>` : '<h2>Alle Wörter entdeckt! 👑</h2>'}`);
+    const primary = tr ? ['💬 Gespräch beginnen', () => startTalk(tr.id)] : nw ? ['🔑 Wort freischalten', () => startLesson()] : ['Zur Insel', () => { TAB = 'island'; closeLayer(); }];
+    ui.foot.innerHTML = `<div class="in"><button class="btn ghost" id="home">${goal ? 'Fertig für heute' : 'Zur Insel'}</button><button class="btn ${goal ? '' : 'sun'} big" id="weiter">${goal && !tr && nw ? 'Noch eine Runde' : primary[0]}</button></div>`;
+    $('#home').onclick = () => { TAB = goal ? 'home' : 'island'; closeLayer(); }; $('#weiter').onclick = () => { checkBadges(); primary[1](); };
+    checkBadges();
+  };
+  page1();
+}
+function finishTest() {
+  const c = CH.find(x => x.id === L.ch), pass = L.right >= 9, ui = L.ui; $('#layer').onExit = null; ui.foot.className = 'lfoot';
+  if (pass) { c.list.forEach((w, i) => { const r = rec(w.id); if (r.lv < 3) { r.lv = 3; r.due = Date.now() + DAY * (1 + i % 3); } }); S.coins += 40; markDay(); save(); confetti(); sfx('fan'); }
+  stage(ui.body, `${mo(pass ? 'wow' : 'think', 130)}<h2>${L.right} von 10</h2><p class="lead">${pass ? 'Wahnsinn! Die ganze Insel „' + c.title + '“ gehört dir. +40 🪙' : 'Zum Überspringen brauchst du 9. Lern die Insel in Ruhe, du verlierst nichts.'}</p>`);
+  ui.foot.innerHTML = '<div class="in"><button class="btn sun big" data-act="quit">Weiter ➜</button></div>';
+}
+
+/* ===== Spiele ===== */
+const gamePool = () => { const l = learnedList(), due = l.filter(w => isDue(w.id) || (S.words[w.id].slip)); return { all: l, weighted: l.concat(due, due) }; };
+const record = (id, v) => { const old = S.best[id] || 0; if (v > old) { S.best[id] = v; return true; } return false; };
+function gameEnd(ui, id, headline, detail, coins) {
+  const best = record(id, coins.score); S.coins += coins.n; if (coins.n) markDay(); save();
+  ui.foot.className = 'lfoot'; ui.right.textContent = '';
+  stage(ui.body, `${mo(coins.score ? 'wow' : 'think', 120)}<h2>${headline}</h2><p class="lead">${detail}</p>${best && coins.score ? '<span class="tag">🏆 Neuer Rekord!</span>' : ''}<p>+${coins.n} 🪙</p>`);
+  ui.foot.innerHTML = `<div class="in"><button class="btn ghost" data-act="quit">Fertig</button><button class="btn sun big" data-act="${id}">Noch einmal</button></div>`;
+  if (coins.score) { confetti(); sfx('fan'); }
+}
+
+ACT.balloon = () => {
+  const ui = openLayer(), pool = gamePool(), tok = layerToken; let lives = 3, score = 0, round = 0, target, busy = false, last;
+  ui.mid.innerHTML = '<div class="row" style="justify-content:center"><button class="btn mini" id="rep">🔊 Noch mal hören</button></div>';
+  ui.body.innerHTML = '<div class="stage" style="height:100%;min-height:0"><div class="sky"></div></div>';
+  const sky = $('.sky', ui.body); $('#rep').onclick = () => speak(target.en);
+  const cols = ['#ff7a63', '#ffc633', '#6fcf6a', '#7aa7ff', '#d18cff'];
+  const hud = () => ui.right.textContent = '❤️'.repeat(lives) + '  ' + score + '/12';
+  function nextRound() {
+    if (tok !== layerToken) return;
+    if (round >= 12 || lives <= 0) return gameEnd(ui, 'balloon', lives > 0 ? 'Geschafft!' : 'Gut gekämpft!', score + ' Ballons erwischt', { score, n: score });
+    round++; busy = false; hud();
+    do target = pickOne(pool.weighted); while (target === last && pool.all.length > 1); last = target;
+    const W_ = sky.clientWidth, n = Math.min(pool.all.length, W_ < 520 ? 4 : 5), bw = Math.min(106, W_ / n - 8);
+    const set = shuffle([target, ...shuffle(pool.all.filter(w => w !== target && w.pic !== target.pic)).slice(0, n - 1)]);
+    sky.style.setProperty('--h', sky.clientHeight + 'px');
+    sky.innerHTML = set.map((w, i) => { const d = 7 + Math.random() * 3; return `<button class="balloon" data-id="${w.id}" aria-label="${esc(w.de)}" style="background:${cols[i % 5]};width:${bw}px;height:${bw * 1.2}px;left:${(i + .5) * W_ / set.length - bw / 2}px;animation-duration:${d}s;animation-delay:-${(.2 + Math.random() * .45) * d}s">${pic(w)}</button>`; }).join('');
+    $$('.balloon', sky).forEach(b => b.onpointerdown = () => {
+      if (busy) return;
+      if (b.dataset.id === target.id) { busy = true; score++; b.classList.add('popped'); sfx('pop'); sfx('ok', score); srs(target.id, true); toast(target.en + ' = ' + target.de); hud(); later(nextRound, 1100); }
+      else { lives--; sfx('no'); srs(target.id, false); b.style.opacity = .35; b.style.pointerEvents = 'none'; const w = W[b.dataset.id]; toast('Das ist „' + w.en + '“'); hud(); if (lives <= 0) { busy = true; later(nextRound, 900); } else later(() => speak(target.en), 600); }
+    });
+    speak(target.en);
+  }
+  nextRound();
+};
+
+ACT.memo = () => {
+  const ui = openLayer(), pool = gamePool(), set = shuffle(pool.weighted).filter((w, i, a) => a.indexOf(w) === i).slice(0, 6);
+  let open = [], found = 0, moves = 0;
+  const cards = shuffle(set.flatMap(w => [{ w, k: 'p' }, { w, k: 't' }]));
+  ui.mid.innerHTML = '<h3 class="center">Paare finden</h3>';
+  const el = stage(ui.body, `<div class="memo">${cards.map((c, i) => `<button class="mc" data-i="${i}" aria-label="Karte ${i + 1}">?</button>`).join('')}</div>`);
+  $$('.mc', el).forEach(b => b.onclick = () => {
+    const c = cards[+b.dataset.i];
+    if (open.length === 2 || b.classList.contains('up')) return;
+    b.classList.add('up'); b.innerHTML = c.k === 'p' ? pic(c.w) : `<span lang="en">${esc(c.w.en)}</span>`; b.setAttribute('aria-label', c.w.en); speak(c.w.en); open.push(b);
+    if (open.length < 2) return;
+    moves++; ui.right.textContent = moves + ' Züge';
+    const [a, z] = open;
+    if (cards[a.dataset.i].w === cards[z.dataset.i].w) { later(() => { a.classList.add('done'); z.classList.add('done'); sfx('ok', found); open = []; if (++found === set.length) later(() => gameEnd(ui, 'memo', 'Alle Paare!', moves + ' Züge gebraucht', { score: Math.max(1, 100 - moves * 3), n: set.length }), 700); }, 350); }
+    else later(() => { open.forEach(x => { x.classList.remove('up'); x.textContent = '?'; x.setAttribute('aria-label', 'Karte'); }); open = []; }, 1300);
+  });
+};
+
+ACT.blitz = () => {
+  const ui = openLayer(), pool = gamePool(), tok = layerToken; let t = 60, score = 0, combo = 0, hits = 0, last;
+  ui.mid.innerHTML = '<div class="bar sun"><i style="width:100%"></i></div>';
+  const iv = setInterval(() => { t--; const i = $('.bar i', ui.mid); if (i) i.style.width = t / 60 * 100 + '%'; if (t <= 0) { clearInterval(iv); gameEnd(ui, 'blitz', score + ' Punkte', hits + ' Wörter richtig', { score, n: Math.min(25, hits) }); } }, 1000);
+  cleanups.push(() => clearInterval(iv));
+  function q() {
+    if (tok !== layerToken || t <= 0) return;
+    let w; do w = pickOne(pool.weighted); while (w === last && pool.all.length > 1); last = w;
+    const el = stage(ui.body, `${smallPic(w)}<p class="lead">${esc(w.de)}</p><div class="opts">${shuffle([w, ...shuffle(pool.all.filter(x => x !== w && x.de !== w.de)).slice(0, 3)]).map(o => `<button class="opt" data-id="${o.id}" lang="en">${esc(o.en)}</button>`).join('')}</div>`);
+    let locked = false;
+    $$('.opt', el).forEach(b => b.onclick = () => {
+      if (locked || t <= 0) return; locked = true; const ok = b.dataset.id === w.id;
+      b.classList.add(ok ? 'ok' : 'no'); $(`.opt[data-id="${w.id}"]`, el).classList.add('ok'); srs(w.id, ok);
+      if (ok) { hits++; combo++; score += 10 + Math.min(combo, 10) * 2; sfx('ok', combo); speak(w.en); } else { combo = 0; sfx('no'); }
+      ui.right.textContent = (combo > 1 ? '⚡' + combo + '  ' : '') + score;
+      later(q, ok ? 450 : 1100);
+    });
+  }
+  q();
+};
+
+/* --- Satz-Maschine --- */
+const E = (list) => list.trim().split('\n').map(l => l.split('|')); // Wort-ID|Englisch|Deutsch
+const S_FOOD = E(`water|water|Wasser
+milk|some milk|etwas Milch
+juice|a juice|einen Saft
+tea|a tea|einen Tee
+coffee|a coffee|einen Kaffee
+bread|some bread|etwas Brot
+cheese|some cheese|etwas Käse
+egg|an egg|ein Ei
+apple|an apple|einen Apfel
+banana|a banana|eine Banane
+chicken|some chicken|etwas Hähnchen
+fish|some fish|etwas Fisch
+rice|some rice|etwas Reis`);
+const MACHINE = [
+  { need: [], en: '{0}!', de: '{0}!', s: [E(`hello|Hello|Hallo
+goodbye|Goodbye|Auf Wiedersehen
+yes|Yes|Ja
+no|No|Nein
+please|Please|Bitte
+sorry|Sorry|Entschuldigung
+thank you|Thank you|Danke
+okay|Okay|Okay`)] },
+  { need: ['friend'], en: '{0}, my friend!', de: '{0}, mein Freund!', s: [E(`hello|Hello|Hallo
+goodbye|Goodbye|Tschüss
+sorry|Sorry|Entschuldige
+thank you|Thank you|Danke
+night|Good night|Gute Nacht
+morning|Good morning|Guten Morgen`)] },
+  { need: ['i', 'am'], en: 'I am {0}.', de: '{0}', s: [E(`fine|fine|Mir geht es gut.
+okay|okay|Mir geht es okay.
+hungry|hungry|Ich habe Hunger.
+thirsty|thirsty|Ich habe Durst.
+happy|happy|Ich bin froh.
+sad|sad|Ich bin traurig.
+tired|tired|Ich bin müde.
+sick|sick|Ich bin krank.
+cold|cold|Mir ist kalt.
+lost|lost|Ich habe mich verlaufen.`)] },
+  { need: ['please'], en: '{0}, please.', de: '{0}, bitte.', s: [S_FOOD.map(([id, , de]) => [id, W[id].en[0].toUpperCase() + W[id].en.slice(1), W[id].de]).concat(E(`help|Help|Hilfe
+ticket|One ticket|Eine Fahrkarte`))] },
+  { need: ['would like', 'please'], en: 'I would like {0}, please.', de: 'Ich möchte {0}, bitte.', s: [S_FOOD] },
+  { need: ['where'], en: 'Where is {0}?', de: 'Wo ist {0}?', s: [E(`station|the station|der Bahnhof
+hotel|the hotel|das Hotel
+toilet|the toilet|die Toilette
+airport|the airport|der Flughafen
+bus|the bus|der Bus
+shop|the shop|der Laden
+school|the school|die Schule
+hospital|the hospital|das Krankenhaus
+pharmacy|the pharmacy|die Apotheke
+kitchen|the kitchen|die Küche
+bathroom|the bathroom|das Bad
+taxi|the taxi|das Taxi`)] },
+  { need: ['i', 'need'], en: 'I need {0}.', de: 'Ich brauche {0}.', s: [E(`help|help|Hilfe
+doctor|a doctor|einen Arzt
+key|my key|meinen Schlüssel
+charger|a charger|ein Ladegerät
+medicine|medicine|Medizin
+ticket|a ticket|eine Fahrkarte
+map|a map|eine Karte
+phone|my phone|mein Handy
+money|money|Geld
+water|water|Wasser`)] },
+  { need: ['my', 'hurt'], en: 'My {0} hurts.', de: '{0} tut weh.', s: [E(`head|head|Mein Kopf
+stomach|stomach|Mein Bauch
+tooth|tooth|Mein Zahn
+hand|hand|Meine Hand
+foot|foot|Mein Fuß`)] },
+  { need: [], en: 'The {0} is {1}.', de: '{0} ist {1}.', s: [E(`house|house|Das Haus
+car|car|Das Auto
+bus|bus|Der Bus
+door|door|Die Tür
+key|key|Der Schlüssel
+bed|bed|Das Bett
+room|room|Das Zimmer
+phone|phone|Das Handy
+apple|apple|Der Apfel
+banana|banana|Die Banane
+cheese|cheese|Der Käse
+tea|tea|Der Tee
+fish|fish|Der Fisch
+sun|sun|Die Sonne`).filter(x => W[x[0]]), E(`big|big|groß
+small|small|klein
+new|new|neu
+old|old|alt
+red|red|rot
+blue|blue|blau
+green|green|grün
+yellow|yellow|gelb
+black|black|schwarz
+white|white|weiß
+beautiful|beautiful|schön
+hot|hot|heiß
+cold|cold|kalt
+happy|happy|froh
+tired|tired|müde`)] }
+];
+ACT.slot = () => {
+  const ui = openLayer(); let earned = 0, cur;
+  const avail = () => MACHINE.filter(m => m.need.every(learned)).map(m => ({ m, s: m.s.map(l => l.filter(x => learned(x[0]))) })).filter(a => a.s.every(l => l.length));
+  ui.mid.innerHTML = '<h3 class="center">Satz-Maschine</h3>';
+  const fill = (str, parts, i) => str.replace(/\{(\d)\}/g, (m, k) => parts[+k][i]);
+  const el = stage(ui.body, `${mo('wow', 90)}<div class="reels" lang="en"><span class="soft">Dreh die Walzen!</span></div><div class="col" id="after" style="align-items:center"></div>`);
+  ui.foot.innerHTML = '<div class="in"><button class="btn sun big" id="spin">🎰 Drehen</button></div>';
+  function render_(m, parts, spinning) {
+    const bits = m.en.split(/(\{\d\})/).filter(Boolean);
+    $('.reels', el).innerHTML = bits.map(b => { const k = b.match(/^\{(\d)\}$/); if (!k) return `<span>${esc(b.trim())}</span>`; const p = parts[+k[1]]; return `<span class="reel ${spinning ? 'spin' : ''}">${pic(W[p[0]])}<span>${esc(p[1])}</span></span>`; }).join('');
+  }
+  $('#spin').onclick = () => {
+    const a = avail(); if (!a.length) return toast('Lerne noch ein paar Wörter, dann läuft die Maschine.');
+    const rich = a.filter(x => x.m.need.length || x.m.s.length > 1), use = rich.length ? rich : a;
+    let ch; do ch = pickOne(use); while (use.length > 1 && cur === ch.m); cur = ch.m;
+    $('#spin').disabled = true; $('#after', el).innerHTML = ''; let n = 0;
+    const iv = setInterval(() => {
+      const parts = ch.s.map(pickOne); render_(ch.m, parts, n < 9); sfx('tap');
+      if (++n > 9) {
+        clearInterval(iv); $('#spin').disabled = false;
+        const en = fill(ch.m.en, parts, 1), de = fill(ch.m.de, parts, 2).replace(/^./, c => c.toUpperCase()); speak(en);
+        $('#after', el).innerHTML = `<div class="row" style="justify-content:center">${spk(en)}${spkSlow(en)}<button class="btn mini ghost" id="mean">🇩🇪 Was heißt das?</button><button class="btn mini" id="spoke">${micOn() ? '🎤 Nachsprechen' : '🗣️ Laut gesagt!'}</button></div><p class="lead" id="de"></p>`;
+        $('#mean').onclick = () => $('#de').textContent = de;
+        $('#spoke').onclick = async e => { const b = e.currentTarget; let ok = true; if (micOn()) { b.textContent = '👂 Ich höre …'; const h = await listen(); if (!b.isConnected) return; if (h === null) { b.textContent = '🗣️ Laut gesagt!'; return; } ok = heardMatches(h, en); } if (!ok) { b.textContent = '🎤 Noch einmal'; return; } b.disabled = true; b.textContent = '✅ Klasse!'; S.spoken++; if (earned < 20) { earned += 2; S.coins += 2; markDay(); } save(); sfx('ok'); ui.right.textContent = '🪙+' + earned; };
+      }
+    }, 90);
+    cleanups.push(() => clearInterval(iv));
+  };
+};
+
+ACT.find = () => {
+  const zones = CH.filter(c => chLearned(c) >= 4); if (!zones.length) return toast('Lerne erst 4 Wörter auf einer Insel.');
+  const ui = openLayer(), c = pickOne(zones), list = c.list.filter(w => learned(w.id));
+  const qs = shuffle(list).slice(0, 8); let i = 0, score = 0, miss = 0;
+  ui.mid.innerHTML = `<h3 class="center">${c.icon} ${c.zone}</h3>`;
+  const el = stage(ui.body, `<div class="row" style="justify-content:center;flex-wrap:nowrap">${mo('think', 80)}<div class="bubble" id="ask" lang="en"></div><button class="spk" id="rep" aria-label="Noch mal hören">🔊</button></div>
+    <div class="land" style="width:100%;flex:none">${shuffle(list).map(w => `<button class="obj" data-id="${w.id}" aria-label="${esc(w.de)}">${pic(w)}</button>`).join('')}</div>`);
+  const ask = () => { if (i >= qs.length) return gameEnd(ui, 'find', 'Alles gefunden!', score + ' von ' + qs.length + ' beim ersten Versuch', { score, n: score }); miss = 0; ui.right.textContent = (i + 1) + '/' + qs.length; const q = 'Find: ' + qs[i].en; $('#ask', el).textContent = q; speak(qs[i].en); };
+  $('#rep', el).onclick = () => speak(qs[i].en);
+  let busy = false;
+  $$('.obj', el).forEach(b => b.onclick = () => {
+    if (busy || i >= qs.length) return; const t = qs[i];
+    b.classList.add('jump'); setTimeout(() => b.classList.remove('jump'), 500);
+    if (b.dataset.id === t.id) { busy = true; if (!miss) score++; srs(t.id, !miss); sfx('ok', score); toast(t.en + ' = ' + t.de); later(() => { busy = false; i++; ask(); }, 1000); }
+    else { miss++; sfx('no'); speak(W[b.dataset.id].en); if (miss >= 3) { const r = $(`.obj[data-id="${t.id}"]`, el); r.classList.add('jump'); setTimeout(() => r.classList.remove('jump'), 500); } }
+  });
+  ask();
+};
+
+ACT.cinema = () => {
+  const l = learnedList(); if (!l.length) return;
+  const list = dueList().concat(shuffle(l.filter(w => !isDue(w.id)))).slice(0, 20);
+  const d = document.createElement('div'); d.className = 'cinema'; document.body.appendChild(d); $('#app').inert = true;
+  let alive = true, paused = false;
+  d.innerHTML = `<p style="opacity:.65">🎧 Hörkino: Augen zu, leise mitsprechen</p><div id="cin" class="col" style="align-items:center;min-height:260px;justify-content:center"></div><div class="row"><button class="btn mini ghost" id="cp">⏸ Pause</button><button class="btn mini" id="cx">Beenden</button></div>`;
+  let lock = null; try { navigator.wakeLock && navigator.wakeLock.request('screen').then(x => lock = x, () => {}); } catch (e) {}
+  $('#cp', d).onclick = e => { paused = !paused; e.currentTarget.textContent = paused ? '▶️ Weiter' : '⏸ Pause'; if (paused) hush(); };
+  $('#cx', d).onclick = () => { alive = false; hush(); d.remove(); $('#app').inert = false; if (lock) lock.release().catch(() => {}); };
+  const step = async (fn, gap) => { while (paused && alive) await sleep(200); if (!alive) return; await fn(); await sleep(gap); };
+  (async () => {
+    for (let i = 0; i < list.length && alive; i++) {
+      const w = list[i]; $('#cin', d).innerHTML = `${pic(w)}<div class="en" lang="en">${esc(w.en)}</div><div class="lead" style="opacity:.75">${esc(w.de)}</div><p lang="en">${esc(w.ex)}</p><small style="opacity:.5">${i + 1} / ${list.length}</small>`;
+      await step(() => speak(w.en, { rate: .8 }), 1400);
+      await step(() => speak(w.de, { lang: 'de-DE', rate: .95 }), 900);
+      await step(() => speak(w.en, { slow: true }), 1800);
+      await step(() => speak(w.ex, { rate: .8 }), 2200);
+    }
+    if (alive) $('#cin', d).innerHTML = `${mo('happy', 130)}<div class="lead">Gute Nacht. Good night!</div>`, speak('Good night!');
+  })();
+};
+
+/* ===== Gespräche ===== */
+ACT.startTalk = el => startTalk(el.dataset.id);
+function startTalk(id) {
+  const isFinal = id === 'final', c = isFinal ? null : CH.find(x => x.id === id), npc = isFinal ? FINAL : c.npc;
+  const prev = isFinal ? (S.final ? 3 : 2) : Math.min(3, (S.talk[id] || 0) + 1), mode = prev;
+  const ui = openLayer(() => openSheet('Gespräch verlassen?', '<p>Du kannst jederzeit neu beginnen.</p><button class="btn wide" data-act="close">Weiterreden</button><button class="btn ghost wide" data-act="leave">Verlassen</button>'));
+  const name = S.name || 'Alex';
+  let i = 0, mistakes = 0, turnMiss = 0;
+  ui.mid.innerHTML = `<h3 class="center">${esc(npc.name)} <small class="soft">${'⭐'.repeat(mode)}</small></h3>`;
+  ui.body.innerHTML = '<div class="chat"></div>';
+  const chat = $('.chat', ui.body);
+  const down = () => setTimeout(() => ui.body.scrollTo({ top: ui.body.scrollHeight, behavior: 'smooth' }), 60);
+  const add = (html, mine) => { const d = document.createElement('div'); d.className = 'msg' + (mine ? ' mine' : ''); d.innerHTML = html; chat.appendChild(d); down(); return d; };
+  function turn() {
+    ui.right.textContent = (i + 1) + '/' + npc.turns.length;
+    const [say, de, goal, right, w1, w2] = npc.turns[i], answer = right.replace('{name}', name.split(' ')[0]);
+    turnMiss = 0;
+    add(`<span class="face">${npc.face}</span><div class="txt"><span lang="en">${esc(say)}</span> ${spk(say, 's')}${spkSlow(say)}<small class="tr" ${mode > 1 ? 'hidden' : ''}>${esc(de)}</small>${mode > 1 ? '<button class="btn mini ghost showde">🇩🇪 Übersetzen</button>' : ''}</div>`);
+    const sd = $$('.showde', chat).pop(); if (sd) sd.onclick = () => { $('.tr', sd.parentNode).hidden = false; sd.remove(); };
+    speak(say, { rate: Math.min(S.set.rate, .9) });
+    const box = document.createElement('div'); box.className = 'col'; box.style.alignItems = 'center'; box.innerHTML = `<div class="goal">🎯 ${esc(goal)}</div><div class="col in" style="width:100%;align-items:center"></div>`; chat.appendChild(box); down();
+    const host = $('.in', box);
+    let locked = false;
+    const good = text => {
+      if (locked) return; locked = true; sfx('ok', i); box.remove();
+      add(`<div class="txt" lang="en">${esc(text)}</div><span class="face">${mo('happy', 44, S.hat, false)}</span>`, true);
+      const tok = layerToken;
+      later(async () => { await speak(text); if (tok !== layerToken) return; i++; later(() => i < npc.turns.length ? turn() : end(), 350); }, 300);
+    };
+    const bad = () => { mistakes++; turnMiss++; sfx('no'); };
+    const choose = () => {
+      host.innerHTML = `<div class="opts one">${shuffle([answer, w1, w2]).map(o => `<button class="opt" lang="en" data-o="${esc(o)}">${esc(o)}</button>`).join('')}</div>`;
+      $$('.opt', host).forEach(b => b.onclick = () => { if (b.dataset.o === answer) { b.classList.add('ok'); good(answer); } else { b.classList.add('no'); b.disabled = true; bad(); toast('Nicht ganz. Lies noch einmal das Ziel.'); } });
+      down();
+    };
+    const build = () => {
+      const extra = [...new Set((w1 + ' ' + w2).split(' ').filter(t => !norm(answer).split(' ').includes(norm(t))))];
+      builder(host, answer, shuffle(extra).slice(0, 3), ok => { if (ok) return good(answer); bad(); if (turnMiss >= 2) solution(); else { toast('Fast! Probier die Reihenfolge noch einmal.'); build(); } });
+      down();
+    };
+    const solution = () => { host.innerHTML = `<div class="line">${spk(answer, 's')}<b lang="en">${esc(answer)}</b></div><button class="btn sun">So sage ich es ➜</button>`; $('.btn', host).onclick = () => good(answer); speak(answer); down(); };
+    const free = () => {
+      host.innerHTML = `<input class="field" lang="en" autocomplete="off" autocapitalize="off" autocorrect="off" spellcheck="false" placeholder="Schreib deine Antwort …" aria-label="Deine Antwort"><div class="row" style="justify-content:center">${micOn() ? '<button class="btn sun" id="tm">🎤 Sprechen</button>' : ''}<button class="btn" id="ts">Senden</button><button class="btn ghost" id="th">🧱 Bausteine</button></div><p class="soft small" id="heard"></p>`;
+      const inp = $('input', host);
+      const fits = v => { const a = norm(v), t = norm(answer); if (right.includes('{name}')) return /^(my name is|i am) \S+/.test(a); return a === t || (t.length > 8 && lev(a, t) <= Math.max(1, Math.floor(t.length / 10))); };
+      const send = () => { if (!inp.value.trim()) return; if (fits(inp.value)) return good(answer); bad(); if (turnMiss >= 3) solution(); else $('#heard', host).textContent = 'Noch nicht ganz. Tipp: Der Satz beginnt mit „' + answer.split(' ')[0] + '“.'; };
+      $('#ts', host).onclick = send; inp.onkeydown = e => { if (e.key === 'Enter') send(); }; $('#th', host).onclick = build;
+      const tm = $('#tm', host); if (tm) tm.onclick = async () => { tm.textContent = '👂 Ich höre …'; const h = await listen(); if (!tm.isConnected || locked) return; tm.textContent = '🎤 Sprechen'; if (h === null) { tm.remove(); $('#heard', host).textContent = 'Das Mikrofon geht hier nicht. Schreib die Antwort.'; return; } if (h.some(fits) || heardMatches(h, answer)) { S.spoken++; return good(answer); } $('#heard', host).textContent = h[0] ? 'Gehört: „' + h[0] + '“. Noch einmal!' : 'Nichts gehört.'; };
+      down();
+    };
+    [choose, build, free][mode - 1]();
+  }
+  function end() {
+    $('#layer').onExit = null;
+    const passed = mode === 1 || mistakes <= 2, coins = passed ? 15 * mode : 5;
+    if (passed) { if (isFinal) { if (!S.final) S.final = Date.now(); } else S.talk[id] = Math.max(S.talk[id] || 0, mode); }
+    S.coins += coins; markDay(); save(); confetti(); sfx('fan');
+    if (isFinal && passed) return certificate(ui);
+    stage(ui.body, `<div style="font-size:5rem;line-height:1.2">${npc.face}</div><h2>${passed ? 'Du hast ein echtes Gespräch geführt!' : 'Gut geübt!'}</h2>
+      <div style="font-size:2.6rem">${passed ? '⭐'.repeat(mode) : '💪'}</div><p class="lead">+${coins} 🪙</p>
+      <p class="soft">${passed ? (mode < 3 ? 'Beim nächsten Mal wird es schwerer: ' + (mode === 1 ? 'du baust die Sätze selbst.' : 'du antwortest ganz frei.') : 'Alle drei Sterne. Das sitzt!') : 'Mit höchstens 2 Fehlern gibt es den nächsten Stern.'}</p>
+      ${!isFinal && !S.mission[id] ? `<div class="card col"><h3>🌍 Jetzt in echt</h3><p>${c.mission}</p></div>` : ''}`);
+    ui.foot.innerHTML = `<div class="in"><button class="btn ghost" data-act="startTalk" data-id="${id}">Noch einmal</button><button class="btn sun big" data-act="quit">Weiter ➜</button></div>`;
+    checkBadges();
+  }
+  turn();
+}
+function certificate(ui) {
+  ui.foot.className = 'lfoot';
+  const d = new Date(S.final || Date.now()).toLocaleDateString('de-DE', { day: 'numeric', month: 'long', year: 'numeric' });
+  stage(ui.body, `<div class="cert">${mo('wow', 110)}<p class="soft">Wortinsel-Spielurkunde</p><h2 style="font-size:2.2rem">${esc(S.name || 'Insel-Held')}</h2><p class="lead">hat die Reise nach London bestanden.</p><p>${learnedList().length} Wörter · ${openPhrases().length} Sätze · ${d}</p><p class="lead" lang="en">You can do it!</p></div><p class="soft">Der nächste Schritt: echtes Englisch hören. Kinderserien auf Englisch passen jetzt gut.</p>`);
+  ui.foot.innerHTML = '<div class="in"><button class="btn sun big" data-act="quit">Zurück zur Insel</button></div>';
+  confetti(160); checkBadges();
+}
+ACT.cert = () => certificate(openLayer());
+
+/* ===== Start ===== */
+try { adopt(JSON.parse(localStorage.getItem(KEY))); } catch (e) { /* ohne Speicher läuft die App trotzdem */ }
+boot();
+initCloud();
+document.addEventListener('visibilitychange', () => { if (document.hidden) hush(); else if (S.started && !$('#layer') && !$('#sheet') && $('#view')) render(TAB, true); });
+document.addEventListener('keydown', e => { if (e.key === 'Escape') { if ($('.sosbig')) $('.sosbig').remove(); else if ($('#sheet')) closeSheet(); } });
+
+</script>
+</body>
+</html>
