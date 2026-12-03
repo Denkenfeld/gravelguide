@@ -677,7 +677,7 @@ set();addEventListener('resize',set);addEventListener('orientationchange',functi
  <div class="rngrow" id="lexw"><div class="hd"><span>Überhöhung</span><b id="lexv">1,4×</b></div><input type="range" id="lex" min="1" max="3.5" step="0.1" value="1.4" aria-label="Überhöhung"></div>
  <h3>Linienfarbe</h3><div class="chips" id="lmodes" style="flex-wrap:wrap"></div>
  <div id="lgw"><span id="l0"></span><div id="lg"></div><span id="l1"></span></div>
- <small class="note">Karten: MapTiler (Schlüssel rotieren automatisch) · Ersatz: Esri, OpenTopoMap, OSM · Höhen: MapTiler / Mapzen · © OpenStreetMap-Mitwirkende.</small></div>
+ <small class="note">Karten: MapTiler (Schlüssel rotieren automatisch) · Topo: OpenTopoMap · Ersatz: Esri, OSM · Höhen: MapTiler / Mapzen · © OpenStreetMap-Mitwirkende.</small></div>
 <div class="sheet" id="sh-comp"><div class="grab"></div><h2 id="comp-h">Bauteil</h2>
  <label class="li"><span>Name</span><input id="cp-n" class="w" type="text" placeholder="z. B. Kette" autocomplete="off"></label>
  <label class="li"><span>Wartung nach<small>Kilometer</small></span><input id="cp-l" type="number" inputmode="numeric" min="1" placeholder="km"></label>
@@ -962,27 +962,25 @@ function bdef(b){
  const mt=!mtOff;
  if(b=='d')return mt?['Dunkel',[mtU('maps/dataviz-dark/256/{z}/{x}/{y}.png?')],'© MapTiler © OSM',20,256]:['Dunkel',OSMT,'© OSM',19,256];
  if(b=='o')return mt?['Outdoor',[mtU('maps/outdoor-v2/256/{z}/{x}/{y}.png?')],'© MapTiler © OSM',20,256]:['Outdoor',sub(['a','b','c'],s=>`https://${s}.tile.opentopomap.org/{z}/{x}/{y}.png`),'© OpenTopoMap © OSM',17,256];
- if(b=='t')return mt?['Topo',[mtU('maps/dataviz-light/256/{z}/{x}/{y}.png?')],'© MapTiler © OSM · Höhen: Mapzen/AWS',20,256]:['Topo',sub(['a','b','c'],s=>`https://${s}.tile.opentopomap.org/{z}/{x}/{y}.png`),'© OpenTopoMap © OSM · Höhen: Mapzen/AWS',17,256];
+ if(b=='t')return['Topo',sub(['a','b','c'],s=>`https://${s}.tile.opentopomap.org/{z}/{x}/{y}.png`),'© OpenTopoMap © OSM · Höhen: Mapzen/AWS',17,256];
  if(b=='s')return mt?['Satellit',[mtU('tiles/satellite-v2/{z}/{x}/{y}.jpg?')],'© MapTiler © Maxar',20,256]:['Satellit',ESRI,'Esri, Maxar, Earthstar Geographics',19,256];
  if(b=='h')return mt?['Hybrid',[mtU('tiles/satellite-v2/{z}/{x}/{y}.jpg?')],'© MapTiler © Maxar · Beschriftung © Esri',20,256,1]:['Hybrid',ESRI,'Esri, Maxar, Earthstar Geographics',19,256,1];
  if(b=='og')return mt?['OG Ansicht',[mtU('tiles/satellite-v2/{z}/{x}/{y}.jpg?')],'© MapTiler © Maxar',20,256,2]:['OG Ansicht',ESRI,'Esri, Maxar, Earthstar Geographics',19,256,1];
  return['OSM',OSMT,'© OSM',19,256]}
 const BASEK=['d','o','t','s','h','og','x'];
 const BASES=new Proxy({},{get:(_,k)=>bdef(k),ownKeys:()=>BASEK,has:(_,k)=>BASEK.includes(k),getOwnPropertyDescriptor:(_,k)=>BASEK.includes(k)?{enumerable:true,configurable:true,value:bdef(k)}:undefined});
-const demSrc=()=>mtOff?{type:'raster-dem',tiles:[TERR],tileSize:256,encoding:'terrarium',maxzoom:14,attribution:'Höhen: Mapzen/AWS'}:{type:'raster-dem',url:mtU('tiles/terrain-rgb-v2/tiles.json?'),tileSize:256};
+const demSrc=aws=>aws||mtOff?{type:'raster-dem',tiles:[TERR],tileSize:256,encoding:'terrarium',maxzoom:14,attribution:'Höhen: Mapzen/AWS'}:{type:'raster-dem',url:mtU('tiles/terrain-rgb-v2/tiles.json?'),tileSize:256};
 function styleOf(b,td){td=td===undefined?t3d:td;const B=bdef(BASEK.includes(b)?b:'d');
  const S={version:8,sources:{bm:{type:'raster',tiles:B[1],tileSize:B[4],maxzoom:B[3],attribution:B[2]},dem:demSrc()},
   layers:[{id:'bg',type:'background',paint:{'background-color':isDark()?'#0c0d10':'#e9e7e2'}},{id:'bm',type:'raster',source:'bm'}]};
+ if(b=='t')S.sources.dem=demSrc(true);
  if(B[5]==1){S.sources.lb={type:'raster',tiles:ESRIL,tileSize:256,maxzoom:17,attribution:'Beschriftung © Esri'};S.layers.push({id:'lb',type:'raster',source:'lb'})}
  if(B[5]==2){S.glyphs=mtU('fonts/{fontstack}/{range}.pbf?');S.sources.ogp={type:'vector',url:mtU('tiles/v3/tiles.json?')};S.layers[1].paint={'raster-contrast':.15,'raster-saturation':.2,'raster-fade-duration':150};
   [['country',['in','class','country'],2,13,'Bold'],['state',['in','class','state','region'],5,12,'Bold'],['city',['in','class','city'],6,13,'Bold'],['town',['in','class','town'],9,12,'Regular'],['village',['in','class','village','hamlet'],11,11,'Regular'],['suburb',['in','class','suburb','quarter'],13,10,'Regular']].forEach(([id,f,mz,sz,w])=>S.layers.push({id:'og-'+id,type:'symbol',source:'ogp','source-layer':'place',minzoom:mz,filter:f,layout:{'text-field':['coalesce',['get','name:de'],['get','name:en'],['get','name']],'text-font':['Noto Sans '+w,'Open Sans '+w,'Arial Unicode MS Regular'],'text-size':sz,'text-anchor':'center','text-max-width':8,'text-allow-overlap':false},paint:{'text-color':'#ffffff','text-halo-color':'rgba(0,0,0,0.85)','text-halo-width':1.8,'text-halo-blur':.5}}))}
  if(b=='t'){S.layers[1].paint={'raster-saturation':-.3};S.sources.hy={type:'raster',tiles:['gghyps://{z}/{x}/{y}'],tileSize:256,maxzoom:14,attribution:'Höhen: Mapzen/AWS'};
-  S.layers.push({id:'hy',type:'raster',source:'hy',paint:{'raster-opacity':mtOff?.4:.55,'raster-fade-duration':150}});
+  S.layers.push({id:'hy',type:'raster',source:'hy',paint:{'raster-opacity':.4,'raster-fade-duration':150}});
   S.layers.push({id:'hs',type:'hillshade',source:'dem',layout:{visibility:td?'none':'visible'},paint:{'hillshade-exaggeration':.5,'hillshade-shadow-color':'#2a2118','hillshade-highlight-color':'#ffffff','hillshade-accent-color':'#5a4a3a'}});
-  if(!mtOff){S.glyphs=mtU('fonts/{fontstack}/{range}.pbf?');S.sources.ct={type:'vector',url:mtU('tiles/contours-v2/tiles.json?')};
-   S.layers.push({id:'ct-minor',type:'line',source:'ct','source-layer':'contour',minzoom:11,filter:['!=',['%',['get','ele'],100],0],paint:{'line-color':'rgba(110,70,30,.42)','line-width':.5}});
-   S.layers.push({id:'ct-major',type:'line',source:'ct','source-layer':'contour',minzoom:8,filter:['==',['%',['get','ele'],100],0],paint:{'line-color':'rgba(100,60,25,.8)','line-width':['interpolate',['linear'],['zoom'],8,.5,14,1.4]}});
-   S.layers.push({id:'ct-lbl',type:'symbol',source:'ct','source-layer':'contour',minzoom:11,filter:['==',['%',['get','ele'],100],0],layout:{'symbol-placement':'line','text-field':['concat',['to-string',['get','ele']],' m'],'text-font':['Noto Sans Regular'],'text-size':10},paint:{'text-color':'#5a3a18','text-halo-color':'rgba(255,255,255,.85)','text-halo-width':1.4}})}}
+ }
  if(b=='d'&&mtOff)S.layers[1].paint={'raster-brightness-max':.42,'raster-saturation':-.85,'raster-contrast':.25};
  if(b=='d')S.layers.push({id:'hs',type:'hillshade',source:'dem',layout:{visibility:td?'none':'visible'},paint:{'hillshade-exaggeration':.35,'hillshade-shadow-color':'#000','hillshade-highlight-color':'#8fd','hillshade-accent-color':'#123'}});
  return S}
@@ -993,6 +991,7 @@ function mtProblem(kind){if(mtOff||mtSw)return;mtSw=true;setTimeout(()=>mtSw=fal
  if(kind=='limit'&&i>=0&&i<MKEYS.length-1){mKey=MKEYS[i+1];say('MapTiler-Schlüssel gewechselt');restyle();return}
  mtOff=true;say(kind=='limit'?'MapTiler-Limit erreicht · freie Karten aktiv':'MapTiler nicht erreichbar · freie Karten aktiv');restyle();renderLay()}
 function mapErr(e){const er=e&&e.error;if(!er)return;const st=er.status||er.statusCode,msg=er.message||'';
+ if(/opentopomap|elevation-tiles|gghyps/i.test(er.url||msg))return;/* Topo-Server sind nicht MapTiler: kein Schlüsselwechsel */
  const src=e.sourceId,isMt=/maptiler/i.test(er.url||msg)||src=='bm'||src=='dem';
  if([401,402,403,429].includes(+st)||/\b(401|402|403)\b/.test(msg)){if(isMt||!mtOff)mtProblem('limit');return}
  if(src=='bm'||src=='dem'){tileErr++;if(tileErr==8&&!mtOff&&(base=='d'||base=='o'||base=='s'||base=='h'||base=='og'))mtProblem('net')}}
