@@ -2380,6 +2380,7 @@ function plToggle(v){
  if(PL.on){if(PL.edit)plBuild();else rtEnter();if(!PL.t0u&&el('pl-t0'))el('pl-t0').value=plNowT()}else{plHoverEnd();rtHoverEnd();rtPop(false);hudPnl();plExApply(0)}
  setTimeout(()=>{plChart();rtChart()},60);
  if(PL.on&&!wasOn)plIn();else if(!PL.on&&wasOn)plOut();
+ if(PL.on&&!wasOn&&PL.edit&&PL.pts.length>0)setTimeout(()=>{try{map.resize();plFit()}catch(e){}},280);
 }
 
 /* ===== Neu: Pin-Sheet (Vorschläge + Bearbeiten, Wegwischen), Profilwechsel mit Rückfrage, Rundkurs-Schließen, Anzeige, Radrouten, Export ===== */
@@ -2810,7 +2811,7 @@ function rtEnsure(){if(!map||!map.getStyle)return;try{
 function plVis(){if(!map||!map.getLayer)return;const ed=PL.on&&PL.edit,br=PL.on&&!PL.edit;
  [['pl-case',ed],['pl-line',ed],['rt-all-case',br],['rt-all-line',br],['rt-sel-case',br],['rt-sel-line',br]].forEach(a=>{try{if(map.getLayer(a[0]))map.setLayoutProperty(a[0],'visibility',a[1]?'visible':'none')}catch(e){}})}
 function rtHideRides(on){if(!map||!map.getStyle)return;try{const ly=map.getStyle().layers||[];
- if(on){RT.hid=RT.hid||{};ly.forEach(l=>{if(/^(pl-|rt-)/.test(l.id)||!l.source)return;const s=map.getSource(l.source);if(!s||s.type!='geojson')return;if(!(l.id in RT.hid))RT.hid[l.id]=map.getLayoutProperty(l.id,'visibility')||'visible';map.setLayoutProperty(l.id,'visibility','none')})}
+ if(on){RT.hid=RT.hid||{};ly.forEach(l=>{if(/^(pl-|rt-|ggpin)/.test(l.id)||!l.source)return;const s=map.getSource(l.source);if(!s||s.type!='geojson')return;if(!(l.id in RT.hid))RT.hid[l.id]=map.getLayoutProperty(l.id,'visibility')||'visible';map.setLayoutProperty(l.id,'visibility','none')})}
  else if(RT.hid){Object.keys(RT.hid).forEach(id=>{try{if(map.getLayer(id))map.setLayoutProperty(id,'visibility',RT.hid[id])}catch(e){}});RT.hid=null}}catch(e){}}
 function rtMap(fit){if(!map)return;rtEnsure();
  const feats=[];RT.L.forEach((it,j)=>{if(it.c&&it.c.length>1)feats.push({type:'Feature',properties:{i:j+1},geometry:{type:'LineString',coordinates:it.c.map(p=>[p[0],p[1]])}})});
