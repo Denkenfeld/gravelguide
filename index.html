@@ -13,11 +13,15 @@
 (function(){if(!window.maplibregl||!maplibregl.addProtocol)return;
 const S=[[-5,[120,170,210]],[0,[96,150,88]],[200,[132,170,92]],[500,[190,200,110]],[800,[226,214,130]],[1200,[222,186,120]],[1700,[196,150,104]],[2300,[170,128,100]],[3000,[205,195,190]],[4200,[255,255,255]]],LUT=[];
 for(let i=0;i<=2200;i++){const h=i*2-10;let k=1;while(k<S.length-1&&h>S[k][0])k++;const a=S[k-1],b=S[k],t=Math.max(0,Math.min(1,(h-a[0])/(b[0]-a[0])));LUT.push(a[1].map((v,j)=>Math.round(v+(b[1][j]-v)*t)))}
+/* ein einziges Canvas für alle Kacheln: iOS begrenzt den Canvas-Speicher, neue Canvas je Kachel fallen am Handy aus */
+const C=document.createElement('canvas');C.width=C.height=256;const G=C.getContext('2d',{willReadFrequently:true});
+const load=async(u,sig)=>{for(let n=0;;n++){try{const r=await fetch(u,{signal:sig});if(!r.ok)throw new Error('dem '+r.status);return await r.blob()}catch(e){if(n>=2||sig.aborted)throw e;await new Promise(z=>setTimeout(z,400*(n+1)))}}};
 maplibregl.addProtocol('gghyps',async(p,ac)=>{const m=p.url.match(/gghyps:\/\/(\d+)\/(\d+)\/(\d+)/);
- const r=await fetch(`https://s3.amazonaws.com/elevation-tiles-prod/terrarium/${m[1]}/${m[2]}/${m[3]}.png`,{signal:ac.signal});if(!r.ok)throw new Error('dem');
- const bm=await createImageBitmap(await r.blob()),c=document.createElement('canvas');c.width=c.height=256;const g=c.getContext('2d');g.drawImage(bm,0,0);
- const im=g.getImageData(0,0,256,256),d=im.data;for(let i=0;i<d.length;i+=4){const h=d[i]*256+d[i+1]+d[i+2]/256-32768;if(h<-8){d[i+3]=0;continue}const q=LUT[Math.max(0,Math.min(2200,Math.round((h+10)/2)))];d[i]=q[0];d[i+1]=q[1];d[i+2]=q[2];d[i+3]=255}
- g.putImageData(im,0,0);const bl=await new Promise(z=>c.toBlob(z,'image/png'));return{data:await bl.arrayBuffer()}})})();
+ const bm=await createImageBitmap(await load(`https://s3.amazonaws.com/elevation-tiles-prod/terrarium/${m[1]}/${m[2]}/${m[3]}.png`,ac.signal),{premultiplyAlpha:'none',colorSpaceConversion:'none'});
+ /* ab hier ohne await, damit sich parallele Kacheln das Canvas nicht überschreiben */
+ G.clearRect(0,0,256,256);G.drawImage(bm,0,0);if(bm.close)bm.close();
+ const im=G.getImageData(0,0,256,256),d=im.data;for(let i=0;i<d.length;i+=4){const h=d[i]*256+d[i+1]+d[i+2]/256-32768;if(h<-8){d[i+3]=0;continue}const q=LUT[Math.max(0,Math.min(2200,Math.round((h+10)/2)))];d[i]=q[0];d[i+1]=q[1];d[i+2]=q[2];d[i+3]=255}
+ return{data:await createImageBitmap(im)}})})();
 </script>
 
 <style>:root{--bg:#0c0d10;--bg2:#15171c;--bg3:#1e2128;--glass:rgba(20,22,27,.62);--ln:rgba(255,255,255,.07);--ln2:rgba(255,255,255,.14);--fg:#f4f5f7;--dim:#9aa2ad;--dim2:#6c7480;--ac:#ffb020;--act:#ffbf4d;--onac:#1b1303;--ac-rgb:255,176,32;--fg-rgb:255,255,255;--dim-rgb:154,162,173;--red:#ff5c6c;--org:#ff9a3d;--grn:#34d399;--blu:#4da3ff;--shadow:0 10px 30px rgba(0,0,0,.45);--sat:env(safe-area-inset-top,0px);--sab:env(safe-area-inset-bottom,0px);--mono:inherit;color-scheme:dark}
@@ -485,7 +489,20 @@ body[data-tab=map] #bmore,body[data-tab=more] #bmore{display:grid}body.sx #bmore
 #rhgr .gb i.nv{opacity:.45}
 </style><style>
 #geo-filter{margin-top:18px;padding-top:16px;border-top:1px solid var(--ln)}#geo-filter summary{display:flex;align-items:center;justify-content:space-between;cursor:pointer;font-size:15px;font-weight:700;list-style:none;min-height:36px}#geo-filter summary::-webkit-details-marker{display:none}#geo-badge{font-size:12px;color:var(--act);font-weight:600}#geo-filter .geo-tabs{display:flex;gap:6px;flex-wrap:wrap;margin:12px 0}#geo-filter .geo-tabs button{flex:1;white-space:nowrap;padding:0 9px}#geo-filter .geo-search{display:flex;gap:7px}#geo-q{width:0;min-width:0;flex:1;height:42px;border-radius:12px;background:rgba(var(--fg-rgb),.07);color:var(--fg);padding:0 12px;border:1px solid var(--ln)}#geo-search{height:42px}#geo-results{font-size:13px;color:var(--dim);margin:8px 0}#geo-results:empty{display:none}#geo-results button{width:100%;display:flex;flex-direction:column;text-align:left;gap:3px;border-radius:12px;padding:10px 12px;margin:4px 0;background:rgba(var(--fg-rgb),.05);color:var(--fg)}#geo-results small{color:var(--dim)}#geo-filter .geo-rhead{display:flex;justify-content:space-between;gap:10px;margin-top:14px;font-size:13px}#geo-center{color:var(--dim);min-width:0}#geo-km{white-space:nowrap;color:var(--act)}#geo-range{width:100%;height:34px;accent-color:var(--ac)}#geo-status{font-size:13px;color:var(--act);margin:8px 0;line-height:1.4}#geo-status:empty{display:none}#geo-filter .geo-note{font-size:12px;line-height:1.5;color:var(--dim);margin:8px 0 0}#geo-filter [hidden]{display:none!important}
-</style><style id="gg-patch">
+</style><style id="rof-css">
+#rof{display:none;align-items:center;justify-content:center;gap:8px;width:100%;max-width:640px;height:46px;margin:0 auto;padding:0 14px;color:var(--fg)}
+body[data-tab=map].pl-on:not(.wx-on) #rof,body[data-tab=more].pl-on:not(.wx-on) #rof{display:flex}
+body:has(#plan.edit) #rof{display:none!important}
+#rof b{min-width:0;font-weight:700;font-size:16px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+#rof svg{flex:none;width:17px;height:17px;fill:none;stroke:var(--dim);stroke-width:2;stroke-linecap:round;stroke-linejoin:round}
+#rof.act{border-color:rgba(var(--ac-rgb),.55)}#rof.act b,#rof.act svg{color:var(--act);stroke:var(--act)}#rof.act b{stroke:none}
+#sh-ort .geo-tabs{display:flex;gap:6px;flex-wrap:wrap;margin:4px 0 12px}#sh-ort .geo-tabs button{flex:1;white-space:nowrap;padding:0 9px}
+#sh-ort .geo-search{display:flex;gap:7px}#rg-q{width:0;min-width:0;flex:1;height:42px;border-radius:12px;background:rgba(var(--fg-rgb),.07);color:var(--fg);padding:0 12px;border:1px solid var(--ln)}#rg-search{height:42px}
+#rg-results{font-size:13px;color:var(--dim);margin:8px 0}#rg-results:empty{display:none}#rg-results button{width:100%;display:flex;flex-direction:column;text-align:left;gap:3px;border-radius:12px;padding:10px 12px;margin:4px 0;background:rgba(var(--fg-rgb),.05);color:var(--fg)}#rg-results small{color:var(--dim)}
+#sh-ort .geo-rhead{display:flex;justify-content:space-between;gap:10px;margin-top:14px;font-size:13px}#rg-center{color:var(--dim);min-width:0}#rg-km{white-space:nowrap;color:var(--act)}#rg-range{width:100%;height:34px;accent-color:var(--ac)}
+#rg-status{font-size:13px;color:var(--act);margin:8px 0;line-height:1.4}#rg-status:empty{display:none}#sh-ort .geo-note{font-size:12px;line-height:1.5;color:var(--dim);margin:8px 0 0}
+</style>
+<style id="gg-patch">
 #empty .eico{width:92px;height:92px;border-radius:0;background:none;margin:0 auto 14px}
 #empty .eico img{width:92px;height:92px;display:block;border-radius:22px}
 .gg-lock{opacity:.3;filter:grayscale(1);pointer-events:none;user-select:none;transition:opacity .3s,filter .3s}
@@ -531,6 +548,7 @@ set();addEventListener('resize',set);addEventListener('orientationchange',functi
 <header id="top">
  <button id="bmore" class="ib glass off" aria-label="Konto und Login"><svg class="i" viewBox="0 0 24 24"><circle cx="12" cy="8.5" r="3.7"/><path d="M5 20.2c.9-3.9 3.9-6 7-6s6.1 2.1 7 6"/></svg><span id="tdot" hidden></span></button>
  <div id="fp" class="glass"><button id="fprev" class="ib s" aria-label="Früher" data-ic="l"></button><button id="flab"><b id="ft">Alle Fahrten</b></button><button id="fnext" class="ib s" aria-label="Später" data-ic="r"></button></div>
+ <button id="rof" class="glass" type="button" aria-haspopup="dialog" aria-label="Routen nach Ort eingrenzen"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 21s-7-6.2-7-11.5a7 7 0 0114 0C19 14.8 12 21 12 21z"/><circle cx="12" cy="9.5" r="2.5"/></svg><b id="rof-t">Überall</b><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 9l6 6 6-6"/></svg></button>
  <button id="bmc" class="ib glass" aria-label="Karten-Buttons ein-/ausklappen" aria-expanded="true"></button>
 </header>
 <div id="mc">
@@ -650,6 +668,13 @@ set();addEventListener('resize',set);addEventListener('orientationchange',functi
  <div id="cbody"></div>
  <div class="chips" id="fq2"></div>
  <small class="note" id="chint"></small><details id="geo-filter"><summary>Ort eingrenzen <span id="geo-badge">Überall</span></summary><div class="geo-tabs"><button type="button" class="chip" id="geo-off">Überall</button><button type="button" class="chip" id="geo-loc">Mein Standort</button><button type="button" class="chip" id="geo-map">Kartenausschnitt</button></div><div class="geo-search"><input id="geo-q" type="search" placeholder="Stadt oder Region suchen …" aria-label="Stadt oder Region"><button class="chip" id="geo-search" type="button">Suchen</button></div><div id="geo-results"></div><div id="geo-radius"><div class="geo-rhead"><span id="geo-center">Umkreis</span><b id="geo-km">50 km</b></div><input type="range" id="geo-range" min="5" max="500" step="5" value="50" aria-label="Umkreis in Kilometern"></div><p id="geo-status" role="status"></p><p class="geo-note">Berücksichtigt Fahrten, deren Startpunkt im gewählten Bereich liegt. Zeit- und Ortsfilter gelten gemeinsam. Die Auswahl bleibt auf diesem Gerät gespeichert.</p></details></div>
+<div class="sheet" id="sh-ort"><div class="grab"></div>
+ <div class="fh"><h2>Ort</h2><span id="rg-sum"></span></div>
+ <div class="geo-tabs"><button type="button" class="chip" id="rg-off">Überall</button><button type="button" class="chip" id="rg-loc">Mein Standort</button><button type="button" class="chip" id="rg-map">Kartenausschnitt</button></div>
+ <div class="geo-search"><input id="rg-q" type="search" enterkeyhint="search" placeholder="Stadt oder Region suchen …" aria-label="Stadt oder Region"><button class="chip" id="rg-search" type="button">Suchen</button></div>
+ <div id="rg-results"></div>
+ <div id="rg-radius"><div class="geo-rhead"><span id="rg-center">Umkreis</span><b id="rg-km">50 km</b></div><input type="range" id="rg-range" min="5" max="500" step="5" value="50" aria-label="Umkreis in Kilometern"></div>
+ <p id="rg-status" role="status"></p><p class="geo-note">Zeigt Routen, deren Startpunkt im gewählten Bereich liegt. Die Auswahl gilt nur für Routen und bleibt auf diesem Gerät gespeichert.</p></div>
 <div class="sheet" id="sh-lay"><div class="grab"></div><h2>Karte</h2>
  <h3>Grundkarte</h3><div class="chips" id="lbase"></div>
  <div class="sw"><span>3D-Gelände</span><button class="tg" id="l3d" aria-label="3D"></button></div>
@@ -812,7 +837,8 @@ function plab(k,p){
 const periods=p=>[...new Set(T.map(x=>kd(x.date,p)))].sort((a,b)=>b-a);
 
 var GEO=(()=>{try{const g=JSON.parse(localStorage.getItem('gg_geo_v1')||'null');if(g&&['off','circle','box'].includes(g.mode)&&(g.mode=='off'||(g.mode=='circle'&&Array.isArray(g.center)&&g.center.length==2&&g.center.every(Number.isFinite))||(g.mode=='box'&&Array.isArray(g.box)&&g.box.length==4&&g.box.every(Number.isFinite))))return {...g,radius:Math.max(5,Math.min(500,+g.radius||50))}}catch(e){}return{mode:'off',radius:50,center:null,box:null,label:''}})();
-function geoPass(t){if(GEO.mode=='off')return true;const lat=t.lat&&t.lat[0],lon=t.lon&&t.lon[0];if(!Number.isFinite(lat)||!Number.isFinite(lon))return false;if(GEO.mode=='circle'){const [x,y]=GEO.center,r=Math.PI/180,a=(lat-y)*r,b=(lon-x)*r,h=Math.sin(a/2)**2+Math.cos(y*r)*Math.cos(lat*r)*Math.sin(b/2)**2;return 6371*2*Math.atan2(Math.sqrt(Math.min(1,h)),Math.sqrt(Math.max(0,1-h)))<=GEO.radius}const [w,so,e,n]=GEO.box;return lat>=so&&lat<=n&&(w<=e?(lon>=w&&lon<=e):(lon>=w||lon<=e))}
+function geoPass(t){return geoIn(GEO,t.lon&&t.lon[0],t.lat&&t.lat[0])}
+function geoIn(GEO,lon,lat){if(GEO.mode=='off')return true;if(!Number.isFinite(lat)||!Number.isFinite(lon))return false;if(GEO.mode=='circle'){const [x,y]=GEO.center,r=Math.PI/180,a=(lat-y)*r,b=(lon-x)*r,h=Math.sin(a/2)**2+Math.cos(y*r)*Math.cos(lat*r)*Math.sin(b/2)**2;return 6371*2*Math.atan2(Math.sqrt(Math.min(1,h)),Math.sqrt(Math.max(0,1-h)))<=GEO.radius}const [w,so,e,n]=GEO.box;return lat>=so&&lat<=n&&(w<=e?(lon>=w&&lon<=e):(lon>=w||lon<=e))}
 function geoLabel(){return GEO.mode=='circle'?GEO.radius+' km Umkreis':GEO.mode=='box'?'Kartengebiet':''}
 function geoUI(){if(!$('geo-badge'))return;const on=GEO.mode!='off';$('geo-badge').textContent=on?geoLabel():'Überall';$('geo-off').classList.toggle('on',!on);$('geo-map').classList.toggle('on',GEO.mode=='box');$('geo-loc').classList.toggle('on',GEO.mode=='circle'&&GEO.origin=='gps');$('geo-radius').hidden=GEO.mode!='circle';$('geo-range').value=GEO.radius;$('geo-km').textContent=GEO.radius+' km';$('geo-center').textContent=GEO.label||'Umkreis';$('geo-status').textContent=on?(GEO.label?GEO.label+' · ':'')+V.length+(V.length==1?' passende Fahrt':' passende Fahrten')+(!V.length?' – Zeitraum oder Bereich erweitern.':''):''}
 function geoApply(){try{localStorage.setItem('gg_geo_v1',JSON.stringify(GEO))}catch(e){}CALD=null;tileAll=null;tileSq=null;CLU=null;rpStop();render();calDraw();geoUI();fitAll()}
@@ -948,6 +974,7 @@ function bdef(b){
 const BASEK=['d','o','t','s','h','og','x'];
 const BASES=new Proxy({},{get:(_,k)=>bdef(k),ownKeys:()=>BASEK,has:(_,k)=>BASEK.includes(k),getOwnPropertyDescriptor:(_,k)=>BASEK.includes(k)?{enumerable:true,configurable:true,value:bdef(k)}:undefined});
 const demSrc=()=>mtOff?{type:'raster-dem',tiles:[TERR],tileSize:256,encoding:'terrarium',maxzoom:14,attribution:'Höhen: Mapzen/AWS'}:{type:'raster-dem',url:mtU('tiles/terrain-rgb-v2/tiles.json?'),tileSize:256};
+const TOUCH=matchMedia('(pointer:coarse)').matches;
 function styleOf(b,td){td=td===undefined?t3d:td;const B=bdef(BASEK.includes(b)?b:'d');
  const S={version:8,sources:{bm:{type:'raster',tiles:B[1],tileSize:B[4],maxzoom:B[3],attribution:B[2]},dem:demSrc()},
   layers:[{id:'bg',type:'background',paint:{'background-color':isDark()?'#0c0d10':'#e9e7e2'}},{id:'bm',type:'raster',source:'bm'}]};
@@ -956,7 +983,11 @@ function styleOf(b,td){td=td===undefined?t3d:td;const B=bdef(BASEK.includes(b)?b
   [['country',['in','class','country'],2,13,'Bold'],['state',['in','class','state','region'],5,12,'Bold'],['city',['in','class','city'],6,13,'Bold'],['town',['in','class','town'],9,12,'Regular'],['village',['in','class','village','hamlet'],11,11,'Regular'],['suburb',['in','class','suburb','quarter'],13,10,'Regular']].forEach(([id,f,mz,sz,w])=>S.layers.push({id:'og-'+id,type:'symbol',source:'ogp','source-layer':'place',minzoom:mz,filter:f,layout:{'text-field':['coalesce',['get','name:de'],['get','name:en'],['get','name']],'text-font':['Noto Sans '+w,'Open Sans '+w,'Arial Unicode MS Regular'],'text-size':sz,'text-anchor':'center','text-max-width':8,'text-allow-overlap':false},paint:{'text-color':'#ffffff','text-halo-color':'rgba(0,0,0,0.85)','text-halo-width':1.8,'text-halo-blur':.5}}))}
  if(b=='t'){S.layers[1].paint={'raster-saturation':-.3};S.sources.hy={type:'raster',tiles:['gghyps://{z}/{x}/{y}'],tileSize:256,maxzoom:14,attribution:'Höhen: Mapzen/AWS'};
   S.layers.push({id:'hy',type:'raster',source:'hy',paint:{'raster-opacity':mtOff?.4:.55,'raster-fade-duration':150}});
-  S.layers.push({id:'hs',type:'hillshade',source:'dem',layout:{visibility:td?'none':'visible'},paint:{'hillshade-exaggeration':.5,'hillshade-shadow-color':'#2a2118','hillshade-highlight-color':'#ffffff','hillshade-accent-color':'#5a4a3a'}});
+  const hp={'hillshade-exaggeration':.5,'hillshade-shadow-color':'#2a2118','hillshade-highlight-color':'#ffffff','hillshade-accent-color':'#5a4a3a'};
+  /* Handy: eigene Quelle + eigener Name, damit die Schummerung auch auf dem 3D-Gelände liegen bleibt */
+  if(TOUCH){S.sources.demh=demSrc();S.layers.push({id:'hs-m',type:'hillshade',source:'demh',paint:hp})}
+  else S.layers.push({id:'hs',type:'hillshade',source:'dem',layout:{visibility:td?'none':'visible'},paint:hp});
+  if(TOUCH&&!mtOff&&devicePixelRatio>1.5)S.sources.bm.tiles=[mtU('maps/dataviz-light/256/{z}/{x}/{y}@2x.png?')];
   if(!mtOff){S.glyphs=mtU('fonts/{fontstack}/{range}.pbf?');S.sources.ct={type:'vector',url:mtU('tiles/contours-v2/tiles.json?')};
    S.layers.push({id:'ct-minor',type:'line',source:'ct','source-layer':'contour',minzoom:11,filter:['!=',['%',['get','ele'],100],0],paint:{'line-color':'rgba(110,70,30,.42)','line-width':.5}});
    S.layers.push({id:'ct-major',type:'line',source:'ct','source-layer':'contour',minzoom:8,filter:['==',['%',['get','ele'],100],0],paint:{'line-color':'rgba(100,60,25,.8)','line-width':['interpolate',['linear'],['zoom'],8,.5,14,1.4]}});
@@ -2744,9 +2775,41 @@ function rtItems(){const hh=(PL.hr&&PL.hr.l)||[],recs=rtRecs(),o=[];
  hh.forEach(h=>{const rec=recs.find(r=>r.sent===h.id)||null;o.push({key:h.id,name:(rec&&rec.ln&&rec.name)||h.name||(rec&&rec.name)||'Route',km:(h.distance||0)/1000,up:h.gain||0,date:h.createdAt?Date.parse(h.createdAt):(rec?rec.t:0),hh:h.id,hhName:h.name,rec,poly:h.polyline||null,c:rec&&rec.c||null})});
  recs.forEach(r=>{if(r.sent&&hh.some(h=>h.id===r.sent))return;o.push({key:r.id,name:r.name,km:r.km||0,up:r.up||0,date:r.t||0,hh:null,rec:r,c:r.c||null})});
  return o.sort((a,b)=>b.date-a.date)}
+/* Ortsfilter der Routen-Seite (unabhängig vom Filter der Fahrten) */
+const RG_OFF=()=>({mode:'off',radius:50,center:null,box:null,label:'',origin:''});
+let RGEO=(()=>{try{const g=JSON.parse(localStorage.getItem('gg_rt_geo'));const ok=a=>Array.isArray(a)&&a.every(Number.isFinite);if(g&&((g.mode=='circle'&&ok(g.center))||(g.mode=='box'&&ok(g.box))))return{...RG_OFF(),...g,radius:Math.max(5,Math.min(500,+g.radius||50))}}catch(e){}return RG_OFF()})();
+const rgSave=()=>{try{localStorage.setItem('gg_rt_geo',JSON.stringify(RGEO))}catch(e){}};
+function rtStart(it){if(it.c&&it.c.length)return it.c[0];if(it.rec&&it.rec.p&&it.rec.p.length)return it.rec.p[0];
+ if(it.poly)try{const c=window.HammerheadSync.decodePolyline(it.poly);if(c&&c.length)return c[0]}catch(e){}return null}
+function rtGeoPass(it){if(RGEO.mode=='off')return true;const p=rtStart(it);return!!p&&geoIn(RGEO,+p[0],+p[1])}
+function rgUI(){const on=RGEO.mode!='off',lb=!on?'Überall':RGEO.mode=='box'?'Kartenausschnitt':(RGEO.label||'Umkreis').split(',')[0]+' · '+RGEO.radius+' km';
+ el('rof-t').textContent=lb;el('rof').classList.toggle('act',on);el('rg-sum').textContent=lb;
+ el('rg-off').classList.toggle('on',!on);el('rg-map').classList.toggle('on',RGEO.mode=='box');el('rg-loc').classList.toggle('on',RGEO.mode=='circle'&&RGEO.origin=='gps');
+ el('rg-radius').hidden=RGEO.mode!='circle';el('rg-range').value=RGEO.radius;el('rg-km').textContent=RGEO.radius+' km';el('rg-center').textContent=RGEO.label||'Umkreis';
+ if(!on){el('rg-status').textContent='';return}
+ const all=rtItems(),n=all.filter(rtGeoPass).length,u=all.filter(x=>!rtStart(x)).length;
+ el('rg-status').textContent=n+' von '+all.length+(all.length==1?' Route':' Routen')+' in diesem Bereich'+(u?' · '+u+' ohne Streckendaten ausgeblendet':'')+(!n&&all.length?' – Umkreis vergrößern oder „Überall“ wählen.':'')}
+function rgFit(){if(!map||RT.L.some(x=>x.c)||RGEO.mode=='off')return;try{if(RGEO.mode=='circle'){const[x,y]=RGEO.center,d=RGEO.radius/111.32,dx=d/Math.max(.1,Math.cos(y*Math.PI/180));map.fitBounds([[x-dx,Math.max(-85,y-d)],[x+dx,Math.min(85,y+d)]],{padding:60,duration:650,maxZoom:14})}else{const[w,so,e,n]=RGEO.box;map.fitBounds([[w,so],[e<w?e+360:e,n]],{padding:40,duration:650,maxZoom:15})}}catch(e){}}
+function rgApply(){rgSave();RT.i=0;RT.sk=null;RT.sr=null;RT.barKey=null;RT.fk=null;RT.sig='';if(PL.on&&!PL.edit){rtRebuild();rgFit()}rgUI()}
+{let res=[],req=0,tm=0;const st=t=>el('rg-status').textContent=t;
+ el('rof').onclick=()=>{openSheet('sh-ort');rgUI()};
+ el('rg-off').onclick=()=>{RGEO={...RG_OFF(),radius:RGEO.radius};el('rg-results').innerHTML='';rgApply()};
+ el('rg-loc').onclick=()=>{if(!navigator.geolocation)return st('Standort wird von diesem Browser nicht unterstützt.');const b=el('rg-loc');b.disabled=true;st('Standort wird ermittelt …');navigator.geolocation.getCurrentPosition(p=>{b.disabled=false;RGEO={...RGEO,mode:'circle',center:[p.coords.longitude,p.coords.latitude],label:'Mein Standort',origin:'gps'};rgApply()},e=>{b.disabled=false;st(e.code==1?'Standortzugriff nicht erlaubt. Alternativ Ort suchen.':'Standort nicht verfügbar. Bitte erneut versuchen oder Ort suchen.')},{enableHighAccuracy:false,timeout:15000,maximumAge:60000})};
+ el('rg-map').onclick=()=>{if(!map)return;const b=map.getBounds(),w=b.getWest(),e=b.getEast(),nm=x=>((x+180)%360+360)%360-180;RGEO={...RGEO,mode:'box',box:[e-w>=360?-180:nm(w),b.getSouth(),e-w>=360?180:nm(e),b.getNorth()],label:'Gewählter Kartenausschnitt',origin:'map'};rgApply()};
+ el('rg-range').oninput=e=>{RGEO.radius=+e.target.value;el('rg-km').textContent=RGEO.radius+' km';clearTimeout(tm);tm=setTimeout(rgApply,200)};
+ const search=async()=>{const q=el('rg-q').value.trim();if(q.length<2)return;const n=++req,b=el('rg-search'),out=el('rg-results');b.disabled=true;out.textContent='Suche …';
+  try{const r=await fetch('https://geocoding-api.open-meteo.com/v1/search?name='+encodeURIComponent(q)+'&count=6&language=de&format=json');if(!r.ok)throw 0;const j=await r.json();if(n!=req)return;res=j.results||[];out.innerHTML=res.length?res.map((o,i)=>'<button type="button" data-i="'+i+'"><b>'+esc(o.name)+'</b><small>'+esc([o.admin1,o.country].filter(Boolean).join(', '))+'</small></button>').join(''):'Kein Ort gefunden.'}
+  catch(e){if(n==req)out.textContent='Suche nicht erreichbar. Bitte erneut versuchen.'}finally{if(n==req)b.disabled=false}};
+ el('rg-search').onclick=search;el('rg-q').onkeydown=e=>{if(e.key=='Enter'){e.preventDefault();search()}};
+ el('rg-results').onclick=e=>{const b=e.target.closest('[data-i]');if(!b)return;const r=res[+b.dataset.i];if(!r)return;RGEO={...RGEO,mode:'circle',center:[r.longitude,r.latitude],label:[r.name,r.country].filter(Boolean).join(', '),origin:'search'};el('rg-results').innerHTML='';document.activeElement.blur();rgApply()};
+ rgUI()}
 const rtFind=(L,key,rid)=>L.findIndex(x=>(key&&x.key==key)||(rid&&x.rec&&x.rec.id==rid));
 function rtRebuild(){const w=el('rwh');if(!w)return;
- const L=rtItems(),sig=L.map(x=>x.key+'|'+x.name+'|'+Math.round(x.km*10)+'|'+(x.c?x.c.length:0)).join(';');
+ const all=rtItems();
+ /* eine gerade gespeicherte/umbenannte Route darf nicht unsichtbar bleiben */
+ if(RT.want){const w0=all[rtFind(all,RT.want,RT.want)];if(w0&&!rtGeoPass(w0)){RGEO={...RG_OFF(),radius:RGEO.radius};rgSave();warn('Ortsfilter auf „Überall“ gesetzt')}}
+ const L=all.filter(rtGeoPass);rgUI();
+ const sig=L.map(x=>x.key+'|'+x.name+'|'+Math.round(x.km*10)+'|'+(x.c?x.c.length:0)).join(';');
  if(sig==RT.sig&&!RT.want){RT.L=L;rtSel(RT.i);return}
  RT.sig=sig;RT.L=L;
  w.innerHTML='<div class="wi" data-i="0">'+ALLSVG+'<span><b>Alle</b></span></div>'+L.map((it,j)=>'<div class="wi'+(it.hh?'':' loc')+'" data-i="'+(j+1)+'">'+rtThumb(it.c)+(it.hh?'':'<i class="lcd" title="nur im Browser"></i>')+'<span><b>'+rtDate(it.date)+'</b></span></div>').join('');
@@ -2777,7 +2840,7 @@ function rtHead(){const it=rtCur(),f=(v,u)=>'<div><b>'+v+'<small>'+u+'</small></
  else{el('rhst').innerHTML=rtStatsOv();rtGraph();rtBarUpdate()}
  rtMsg()}
 function rtMsg(){const s=el('rhsub');if(!s)return;const L=RT.L,nh=L.filter(x=>x.hh).length;
- s.textContent=PL.hrMsg||(L.length?nh+' auf dem Karoo'+(L.filter(x=>rtState(x)=='mod'||rtState(x)=='nm').length?' · '+L.filter(x=>rtState(x)=='mod'||rtState(x)=='nm').length+' geändert':'')+(L.length-nh?' · '+(L.length-nh)+' nur in der App':''):'Noch keine Routen');
+ s.textContent=PL.hrMsg||(L.length?nh+' auf dem Karoo'+(L.filter(x=>rtState(x)=='mod'||rtState(x)=='nm').length?' · '+L.filter(x=>rtState(x)=='mod'||rtState(x)=='nm').length+' geändert':'')+(L.length-nh?' · '+(L.length-nh)+' nur in der App':''):RGEO.mode!='off'?'Keine Routen in diesem Bereich':'Noch keine Routen');
  const m=el('rb-msg');if(m)m.textContent=PL.hrMsg||''}
 function rtSel(i){RT.barKey=null;RT.i=i;const it=rtCur();RT.sk=it?it.key:null;RT.sr=it&&it.rec?it.rec.id:null;
  RT.A=it&&it.c&&it.c.length>1?rtA(it.c):null;
@@ -2916,11 +2979,11 @@ function rtRow(x,j){const loc=!x.hh,can=!!(x.c||(x.rec&&x.rec.p&&x.rec.p.length>
   +(!x.c&&x.hh?'<button class="chip rgp" data-a="ras" data-i="'+(j+1)+'">GPX +</button>':'')
   +'<button class="rbt" data-a="rel" data-i="'+(j+1)+'" aria-label="Bearbeiten"'+(can?'':' disabled')+'>'+PEN+'</button>'
   +(loc?'<button class="rbt" data-a="rdl" data-i="'+(j+1)+'" aria-label="Aus dem Browser entfernen">'+XSV+'</button>':'')+'</div>'}
-function rtListHtml(){const L=RT.L;if(!L.length)return'<h4>Routen</h4><div class="plhint">Noch keine Routen. Plane eine neue Route oder sende eine Fahrt als Route.</div>';
+function rtListHtml(){const L=RT.L;if(!L.length)return'<h4>Routen</h4><div class="plhint">'+(RGEO.mode!='off'?'Keine Routen in diesem Bereich. Oben auf den Ort tippen und „Überall“ wählen.':'Noch keine Routen. Plane eine neue Route oder sende eine Fahrt als Route.')+'</div>';
  const k=[],l=[];L.forEach((x,j)=>(x.hh?k:l).push(rtRow(x,j)));
  let h='<h4>Auf dem Karoo ('+k.length+')</h4>'+(k.length?k.join(''):'<div class="plhint">'+(PL.hrMsg||'Keine Routen im Dashboard.')+'</div>');
  if(l.length)h+='<h4>Nur in der App ('+l.length+')</h4><div class="plhint">Diese Routen liegen nicht auf dem Karoo.</div>'+l.join('')+'<div class="plbtns" style="margin-top:8px"><button class="chip" data-a="rcl2">Alle entfernen</button></div>';
- const op=L.filter(rtOpen).length;if(op)h+='<div class="plbtns" style="margin-top:10px"><button class="chip on" data-a="rsl">→ '+op+(op==1?' offene Route':' offene Routen')+' an Karoo senden</button></div>';
+ const op=rtItems().filter(rtOpen).length;if(op)h+='<div class="plbtns" style="margin-top:10px"><button class="chip on" data-a="rsl">→ '+op+(op==1?' offene Route':' offene Routen')+' an Karoo senden</button></div>';
  return h}
 function rtDelRow(x,b){if(!x||x.hh||!x.rec)return;
  if(!b.classList.contains('arm')){b.classList.add('arm');const old=b.innerHTML;b.textContent='Entfernen?';b.style.cssText='width:auto;padding:0 10px;font-size:12px';setTimeout(()=>{if(b.isConnected){b.classList.remove('arm');b.innerHTML=old;b.style.cssText=''}},3200);return}
@@ -3938,7 +4001,7 @@ function mapBind(){if(WX.bound||!map)return;WX.bound=1;
 function placePin(){if(!map||!window.maplibregl||!WX.on)return;const p=state.place||DEFAULT_PLACE;
  if(!WX.pin){const e=document.createElement('div');e.className='wxpin';WX.pin=new maplibregl.Marker({element:e}).setLngLat([p.lon,p.lat]).addTo(map)}else WX.pin.setLngLat([p.lon,p.lat])}
 function flyToPlace(first){if(!map)return;const p=state.place||DEFAULT_PLACE,h=(Q('#wx')?Q('#wx').offsetHeight:176);
- const z=map.getZoom();map.easeTo({center:[p.lon,p.lat],zoom:(first&&(z<4||z>9))?6.5:(first?z:Math.max(z,5)),pitch:0,bearing:0,offset:[0,-h/2+30],duration:900});placePin()}
+ const z=map.getZoom();map.easeTo({center:[p.lon,p.lat],zoom:!first?Math.max(z,5):z<4?6.5:z>9?clamp(z-1.5,9,10.5):z,pitch:0,bearing:0,offset:[0,-h/2+30],duration:900});placePin()}
 
 /* ---------- Orte ---------- */
 function setPlace(p,fly=true){state.place={name:p.name,lat:+(+p.lat).toFixed(4),lon:+(+p.lon).toFixed(4)};store.set('gg_wx_place',state.place);
