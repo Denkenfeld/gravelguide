@@ -888,12 +888,23 @@ const smn=(a,k)=>a.map((x,i)=>{if(x==null)return null;let s=0,c=0;for(let j=i-k;
 function prep(o){
  const n=o.lat.length,I=o.info||{},r={raw:o,n,date:o.t,lat:o.lat,lon:o.lon,info:o.info,indoor:!!o.indoor};
  r.alt=sm(o.alt,2);const alt=r.alt;
- r.cdist=new Float64Array(n);if(!r.indoor)for(let i=1;i<n;i++)r.cdist[i]=r.cdist[i-1]+hv(o.lat[i-1],o.lon[i-1],o.lat[i],o.lon[i]);
- r.km=r.indoor?0:r.cdist[n-1];
- r.gr=alt.map((_,i)=>{const a=Math.max(0,i-2),b=Math.min(n-1,i+2),d=(r.cdist[b]-r.cdist[a])||.02;return clamp((alt[b]-alt[a])/(d*10),-25,25)});
- r.v=sm(o.v,1);r.est=o.w.every(w=>w==null);
  const mass=WT+BW;
- r.w=sm(o.w.map((w,i)=>w!=null?w:clamp(.5*1.2*.4*(r.v[i]/3.6)**3+mass*9.81*(.007+r.gr[i]/100)*r.v[i]/3.6,0,500)),1);
+ r.est=o.w.every(w=>w==null);
+ r.cdist=new Float64Array(n);
+ if(!r.indoor){
+  for(let i=1;i<n;i++)r.cdist[i]=r.cdist[i-1]+hv(o.lat[i-1],o.lon[i-1],o.lat[i],o.lon[i]);
+  r.km=r.cdist[n-1];
+  r.gr=alt.map((_,i)=>{const a=Math.max(0,i-2),b=Math.min(n-1,i+2),d=(r.cdist[b]-r.cdist[a])||.02;return clamp((alt[b]-alt[a])/(d*10),-25,25)});
+  r.v=sm(o.v,1);
+  r.w=sm(o.w.map((w,i)=>w!=null?w:clamp(.5*1.2*.4*(r.v[i]/3.6)**3+mass*9.81*(.007+r.gr[i]/100)*r.v[i]/3.6,0,500)),1);
+ }else{
+  const cr=mass*9.81*.007,p2v=w=>{if(!(w>0))return 0;let v=Math.max(1,Math.cbrt(w/.24));for(let k=0;k<8;k++)v-=(.24*v*v*v+cr*v-w)/(.72*v*v+cr);return Math.max(0,v*3.6)};
+  r.gr=alt.map(()=>0);
+  r.w=sm(o.w.map(w=>w!=null?w:0),1);
+  r.v=sm(r.w.map(p2v),1);
+  for(let i=1;i<n;i++)r.cdist[i]=r.cdist[i-1]+r.v[i]*(o.dt[i]||0)/3600;
+  r.km=r.cdist[n-1];
+ }
  r.hr=o.hr?smn(o.hr,2):null;r.cad=o.cd?smn(o.cd,2):null;
  r.ce=new Float64Array(n);r.cm=new Float64Array(n);
  let sw=0,sd=0,up=0,dn=0,ref=alt[0],lo=1e9,hi=-1e9,vm=0,wm=0,lat0=1e9,lat1=-1e9,lon0=1e9,lon1=-1e9;
@@ -910,7 +921,7 @@ function prep(o){
  r.up=I.up??up;r.dn=I.down??dn;
  r.pwE=sd?sw/sd:0;r.pw=I.wavg!=null?I.wavg:(r.est?0:r.pwE);
  r.kc=o.kc||I.kcal||(sd?r.pwE*sd/1004:r.km*28);
- r.vmax=I.vmax!=null?I.vmax*3.6:vm;r.wmax=I.wmax!=null?I.wmax:(r.est?null:wm);
+ r.vmax=!r.indoor&&I.vmax!=null?I.vmax*3.6:vm;r.wmax=I.wmax!=null?I.wmax:(r.est?null:wm);
  return r}
 function rebuild(){
  rpStop(true);
@@ -1252,7 +1263,7 @@ function renderRides(){const R=listData(),vis=R.slice(0,shown),byDate=sortK=='da
  for(const t of vis){
   if(byDate){const d=new Date(t.date),g=d.getFullYear()*12+d.getMonth();if(g!==grp){grp=g;const L=R.filter(x=>{const e=new Date(x.date);return e.getFullYear()*12+e.getMonth()==g});h+=`<div class="mg"><b>${d.toLocaleDateString('de-DE',{month:'long',year:'numeric'})}</b><span>${L.length} · ${f0(sum(L,x=>x.km))} km</span></div>`}}
   const d=new Date(t.date);
-  h+=`<button class="rd${t.indoor?' in':''}" data-id="${esc(t.id)}">${thumb(t)}<div style="min-width:0"><div class="rt"><b>${t.raw.fav?'★ ':''}${esc(rname(t))}${t.indoor?'<i class="tagin">Indoor</i>':''}</b><span class="mono">${t.indoor?(t.pw?f0(t.pw)+'<small> W</small>':fHm(t.h)+'<small> h</small>'):f0(t.km,1)+'<small> km</small>'}</span></div><small>${d.toLocaleDateString('de-DE',{weekday:'short',day:'2-digit',month:'short',year:'numeric'})}, ${fTm(t.date)}</small>
+  h+=`<button class="rd${t.indoor?' in':''}" data-id="${esc(t.id)}">${thumb(t)}<div style="min-width:0"><div class="rt"><b>${t.raw.fav?'★ ':''}${esc(rname(t))}${t.indoor?'<i class="tagin">Indoor</i>':''}</b><span class="mono">${t.indoor?'≈ '+f0(t.km,1)+'<small> km</small>':f0(t.km,1)+'<small> km</small>'}</span></div><small>${d.toLocaleDateString('de-DE',{weekday:'short',day:'2-digit',month:'short',year:'numeric'})}, ${fTm(t.date)}</small>
   <div class="rs">${t.indoor?`<span><u>${fHm(t.h)}</u>h</span>${t.pw?`<span><u>${f0(t.pw)}</u>W</span>`:''}${t.raw.info&&t.raw.info.cavg?`<span><u>${f0(t.raw.info.cavg)}</u>rpm</span>`:''}<span><u>${f0(t.kc)}</u>kcal</span>`:`<span><u>${f0(t.up)}</u>hm</span><span><u>${fHm(t.h)}</u>h</span><span><u>${f0(t.vavg,1)}</u>km/h</span>${t.pw?`<span><u>${f0(t.pw)}</u>W</span>`:''}`}${t.raw.info&&t.raw.info.hravg?`<span><u>${f0(t.raw.info.hravg)}</u>bpm</span>`:''}</div></div></button>`}
  $('cards').innerHTML=h||`<div class="none"><b>${T.length?(qry?'Keine Treffer':'Keine Fahrten im Zeitraum'):'Noch keine Fahrten'}</b>${T.length?'':'Importiere Fahrten unter „Einstellungen“ oder verbinde dein Karoo.'}</div>`;
  const rest=R.length-vis.length;$('more').hidden=rest<=0;$('more').textContent='Mehr anzeigen ('+rest+' weitere)'}
@@ -1789,7 +1800,7 @@ function whMap(r){if(r&&r.indoor)r=null;if(!map||!map.getSource||!map.getSource(
 function whSel(i){WH.i=i;HE.hs=null;try{window.hwx&&hwx(i?WH.L[i-1]:null)}catch(e){}const r=i?WH.L[i-1]:null,f=(v,u,l)=>'<div><b>'+v+'<small>'+u+'</small></b><span>'+l+'</span></div>';
  shEl.classList.toggle("indoor",!!(r&&r.indoor));
  if(r){$("hnm").innerHTML=esc(rname(r))+" · "+new Date(r.date).toLocaleDateString("de-DE",{day:"numeric",month:"short"})+(r.indoor?'<i class="tagin">Indoor</i>':'');
-  $("hst").innerHTML=r.indoor?(f(f0(r.pw),"W","Ø Leistung")+f(fHm(r.h),"h","Zeit")+f(f0(r.kc),"kcal","Kalorien")+f(r.info&&r.info.cavg?f0(r.info.cavg):'–',"rpm","Ø Tritt")+f(r.wmax?f0(r.wmax):'–',"W","Max W")):(f(f0(r.km,1),"km","Strecke")+f(f0(r.up),"hm","Höhe")+f(fHm(r.h),"h","Zeit")+f(f0(r.kc),"kcal","Kalorien")+f(f0(r.vavg,1),"km/h","Ø Tempo"))}
+  $("hst").innerHTML=r.indoor?(f("≈ "+f0(r.km,1),"km","Virtuell")+f(f0(r.pw),"W","Ø Leistung")+f(fHm(r.h),"h","Zeit")+f(f0(r.kc),"kcal","Kalorien")+f(f0(r.vavg,1),"km/h","Ø Tempo")):(f(f0(r.km,1),"km","Strecke")+f(f0(r.up),"hm","Höhe")+f(fHm(r.h),"h","Zeit")+f(f0(r.kc),"kcal","Kalorien")+f(f0(r.vavg,1),"km/h","Ø Tempo"))}
  else{$("hst").innerHTML=whStatsOv();HB=null;wlCount();whGraph()}
  if(r||WH.hl){WH.hl=!!r;whMap(r)}}
 function whTick(){const w=$("wh"),y=w.scrollTop,n=w.children.length,lgo=$("wlogo");whDots(y);lgo.style.transform="translateY("+(-y)+"px)";lgo.style.opacity=Math.max(0,1-y/24);c=Math.max(0,Math.min(n-1,Math.round(y/WIT)));
