@@ -26,7 +26,8 @@
     pollMs: 5 * 60 * 1000, // alle 5 Minuten nach neuen Fahrten schauen
     earliestDate: "2026-10-01", // nichts laden, was vor diesem Datum liegt (JJJJ-MM-TT)
     minMinutes: 3, // Fahrten unter dieser Dauer (Minuten) werden nicht geladen
-    minKm: 1, // Fahrten unter dieser Strecke (km) werden nicht geladen
+    minIndoorMinutes: 5, // Indoor-Fahrten ohne GPS erst ab dieser Dauer (Minuten) laden
+    minKm: 1, // Outdoor-Fahrten unter dieser Strecke (km) werden nicht geladen
     perPage: 100, // Maximum der API
     // Datei-Eingabefeld deiner App; "" = nichts automatisch übergeben.
     // Besser eine eindeutige Auswahl, z. B. "#fitUpload"
@@ -297,6 +298,11 @@
       }
       const got = new Set(); // neu heruntergeladene Fahrten
       const have = new Set(await tx("fits", "readonly", (s) => s.getAllKeys()));
+      // Einmalig alte Skip-Liste leeren, damit bereits übersprungene Indoor-Fahrten nachgeladen werden
+      if (!(await kvGet("skippedIndoorV1"))) {
+        await kvSet("skipped", []);
+        await kvSet("skippedIndoorV1", 1);
+      }
       // Fahrten, die vor dem Stichtag liegen (oder die die App nicht lesen kann), merken wir uns
       const skipped = new Set((await kvGet("skipped")) || []);
       let newSkipped = 0;
@@ -339,8 +345,9 @@
             if (
               !info ||
               info.t < cutoff ||
-              info.min < CONFIG.minMinutes ||
-              info.km < CONFIG.minKm
+              (info.indoor
+                ? info.min < CONFIG.minIndoorMinutes
+                : info.min < CONFIG.minMinutes || info.km < CONFIG.minKm)
             ) {
               skipped.add(id);
               newSkipped++;
